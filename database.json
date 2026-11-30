@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "savedAt": "2026-11-30T07:46:35.520Z",
-    "savedAtLabel": "30 Nov 2026 07:46",
+    "savedAt": "2026-11-30T08:54:21.059Z",
+    "savedAtLabel": "30 Nov 2026 08:54",
     "source": "github-sync"
   },
   "scorecards": [
@@ -234546,6 +234546,605 @@
         ]
       },
       "entryPrice": 199.69
+    },
+    {
+      "id": "NEWS_2026_11_30",
+      "ticker": "NEWS",
+      "score": 94,
+      "company": "Pathos Communications PLC",
+      "verdict": "Upgrade cycle",
+      "date": "2026-11-30",
+      "rnsType": "Pre-FY TU",
+      "mode": "Q2",
+      "index": "AIM All-Share",
+      "signals": [
+        {
+          "pill": "BEAT",
+          "type": "green",
+          "textHTML": "FY26 revenue at least $16.5m (+10% vs cons), adj EBITDA at least $4.5m (+13%) and adj PBT at least $3.2m (+19%), with year-end cash at least $3.0m, 50% above consensus.",
+          "textPlain": "FY26 revenue at least $16.5m (+10% vs cons), adj EBITDA at least $4.5m (+13%) and adj PBT at least $3.2m (+19%), with year-end cash at least $3.0m, 50% above consensus."
+        },
+        {
+          "pill": "H2 🔥",
+          "type": "green",
+          "textHTML": "H2 revenue at least $9.2m, up 37% on last H2's $6.7m versus +15.5% a year ago, a +21.8pp step-up; implied H2 EPS about 2.8c roughly doubles the 1.4c of the prior H2.",
+          "textPlain": "H2 revenue at least $9.2m, up 37% on last H2's $6.7m versus +15.5% a year ago, a +21.8pp step-up; implied H2 EPS about 2.8c roughly doubles the 1.4c of the prior H2."
+        },
+        {
+          "pill": "EOF DEAL",
+          "type": "amber",
+          "textHTML": "EOF podcast bought for $3.0m cash plus up to $6.0m earn-out over three years; about six weeks are in FY26 and FY27 consensus was raised on 20 Nov to 4.9c EPS.",
+          "textPlain": "EOF podcast bought for $3.0m cash plus up to $6.0m earn-out over three years; about six weeks are in FY26 and FY27 consensus was raised on 20 Nov to 4.9c EPS."
+        },
+        {
+          "pill": "HISTORY",
+          "type": "grey",
+          "textHTML": "Guidance has firmed every update since IPO: in line (May), at least meeting (Aug), slightly ahead (Sep), now 10–19% ahead; record 3 raised, 0 missed since Dec 2025.",
+          "textPlain": "Guidance has firmed every update since IPO: in line (May), at least meeting (Aug), slightly ahead (Sep), now 10–19% ahead; record 3 raised, 0 missed since Dec 2025."
+        },
+        {
+          "pill": "PRIOR CARD",
+          "type": "grey",
+          "textHTML": "Earlier card 27 Jul 2026 (Trading Update, 68) had H1 revenue ✓ +3.0pp ahead of seasonal norm; today H2 revenue growth accelerates +21.8pp to at least 37% — 📈🔥 double.",
+          "textPlain": "Earlier card 27 Jul 2026 (Trading Update, 68) had H1 revenue ✓ +3.0pp ahead of seasonal norm; today H2 revenue growth accelerates +21.8pp to at least 37% — 📈🔥 double."
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY26 EPS",
+          "val": "+18–25%",
+          "sub": "3.6c → 4.25–4.50c",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY27 EPS",
+          "val": "+8–15%",
+          "sub": "4.9c → 5.29–5.64c",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY26 Revenue",
+          "val": "+10–12%",
+          "sub": "$15.0m → $16.5–16.8m",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "+5–10%",
+          "sub": "$17.6m → $18.5–19.4m",
+          "color": "var(--green)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "0.0%",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "+7.1%",
+          "style": "color:var(--green)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "+48.8%",
+          "style": "color:var(--green)"
+        }
+      ],
+      "sparkLabel": "Year End: Dec 2026 · 30 weeks",
+      "sparkSVG": "<svg id=\"spark-NEWS\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-NEWS\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV H2",
+          "mark": "🔥",
+          "dev": "+21.8pp",
+          "state": "pos"
+        },
+        {
+          "lbl": "EPS H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "✓",
+          "dev": "",
+          "state": "pos"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "✓",
+          "dev": "",
+          "state": "pos"
+        }
+      ],
+      "importedAt": "2026-11-30T08:54:21.059Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "08 May 26",
+          "eps": 3.6,
+          "price": 32
+        },
+        {
+          "d": "15 May 26",
+          "eps": 3.6,
+          "price": 32
+        },
+        {
+          "d": "22 May 26",
+          "eps": 3.6,
+          "price": 32
+        },
+        {
+          "d": "02 Jun 26",
+          "eps": 3.6,
+          "price": 33
+        },
+        {
+          "d": "05 Jun 26",
+          "eps": 3.6,
+          "price": 33
+        },
+        {
+          "d": "12 Jun 26",
+          "eps": 3.6,
+          "price": 33
+        },
+        {
+          "d": "19 Jun 26",
+          "eps": 3.6,
+          "price": 32.5
+        },
+        {
+          "d": "26 Jun 26",
+          "eps": 3.6,
+          "price": 32
+        },
+        {
+          "d": "03 Jul 26",
+          "eps": 3.6,
+          "price": 32
+        },
+        {
+          "d": "10 Jul 26",
+          "eps": 3.6,
+          "price": 31.5
+        },
+        {
+          "d": "17 Jul 26",
+          "eps": 3.6,
+          "price": 31.5
+        },
+        {
+          "d": "24 Jul 26",
+          "eps": 3.6,
+          "price": 27.5
+        },
+        {
+          "d": "31 Jul 26",
+          "eps": 3.6,
+          "price": 21.5
+        },
+        {
+          "d": "07 Aug 26",
+          "eps": 3.6,
+          "price": 26
+        },
+        {
+          "d": "14 Aug 26",
+          "eps": 3.6,
+          "price": 26.5
+        },
+        {
+          "d": "21 Aug 26",
+          "eps": 3.6,
+          "price": 26.5
+        },
+        {
+          "d": "28 Aug 26",
+          "eps": 3.6,
+          "price": 26.5
+        },
+        {
+          "d": "07 Sep 26",
+          "eps": 3.6,
+          "price": 26
+        },
+        {
+          "d": "11 Sep 26",
+          "eps": 3.6,
+          "price": 27.5
+        },
+        {
+          "d": "18 Sep 26",
+          "eps": 3.6,
+          "price": 27
+        },
+        {
+          "d": "25 Sep 26",
+          "eps": 3.6,
+          "price": 25
+        },
+        {
+          "d": "02 Oct 26",
+          "eps": 3.6,
+          "price": 25
+        },
+        {
+          "d": "09 Oct 26",
+          "eps": 3.6,
+          "price": 25.5
+        },
+        {
+          "d": "16 Oct 26",
+          "eps": 3.6,
+          "price": 23
+        },
+        {
+          "d": "23 Oct 26",
+          "eps": 3.6,
+          "price": 28.5
+        },
+        {
+          "d": "30 Oct 26",
+          "eps": 3.6,
+          "price": 28.5
+        },
+        {
+          "d": "06 Nov 26",
+          "eps": 3.6,
+          "price": 28.5
+        },
+        {
+          "d": "13 Nov 26",
+          "eps": 3.6,
+          "price": 28.5
+        },
+        {
+          "d": "20 Nov 26",
+          "eps": 3.6,
+          "price": 31
+        },
+        {
+          "d": "28 Nov 26",
+          "eps": 3.6,
+          "price": 32
+        }
+      ],
+      "calData": {
+        "beat": true,
+        "beatPhrase": "at least 10% ahead of current market expectations",
+        "double": true,
+        "events": []
+      },
+      "entryPrice": 32
+    },
+    {
+      "id": "OHGR_2026_11_30",
+      "ticker": "OHGR",
+      "score": 64,
+      "company": "One Health Group PLC",
+      "verdict": "Modest upgrade",
+      "date": "2026-11-30",
+      "rnsType": "H1 Results",
+      "mode": "Q4",
+      "index": "AIM All-Share",
+      "signals": [
+        {
+          "pill": "IN LINE",
+          "type": "amber",
+          "textHTML": "H1 revenue £18.3m (+17%), underlying EBITDA £1.33m (+13%) and EPS 7.85p (+14%); FY27 revenue and EBITDA guided in line with £33.2–34.0m and £2.6m consensus.",
+          "textPlain": "H1 revenue £18.3m (+17%), underlying EBITDA £1.33m (+13%) and EPS 7.85p (+14%); FY27 revenue and EBITDA guided in line with £33.2–34.0m and £2.6m consensus."
+        },
+        {
+          "pill": "H1 TRACK",
+          "type": "green",
+          "textHTML": "H1 is 54.8% of FY27 revenue consensus vs a 48.1% norm (+6.7pp) and EPS 55.7% vs 49.4% (+6.3pp); 12m revenue already runs 2.7% and 12m EPS 14.7% ahead of FY27 cons.",
+          "textPlain": "H1 is 54.8% of FY27 revenue consensus vs a 48.1% norm (+6.7pp) and EPS 55.7% vs 49.4% (+6.3pp); 12m revenue already runs 2.7% and 12m EPS 14.7% ahead of FY27 cons."
+        },
+        {
+          "pill": "FRONT-LOAD",
+          "type": "amber",
+          "textHTML": "Management pulled activity into H1 to guard against NHS commissioning disruption in H2, so part of the H1 beat is timing; H2 revenue can fall 5.6% and still meet cons.",
+          "textPlain": "Management pulled activity into H1 to guard against NHS commissioning disruption in H2, so part of the H1 beat is timing; H2 revenue can fall 5.6% and still meet cons."
+        },
+        {
+          "pill": "NHS RISK",
+          "type": "red",
+          "textHTML": "Board remains cautious that NHS England's abolition by March 2027 and ICB job cuts could disrupt local commissioning, though no impact has been seen in H2 to date.",
+          "textPlain": "Board remains cautious that NHS England's abolition by March 2027 and ICB job cuts could disrupt local commissioning, though no impact has been seen in H2 to date."
+        },
+        {
+          "pill": "HUB",
+          "type": "grey",
+          "textHTML": "Scunthorpe hub weather-tight and on target for Spring 2027; £4.2m H1 capex cut cash 24% to £8.3m, and FY27/FY28 EPS consensus (13.9p, 13.1p) sits below FY26's 15.0p.",
+          "textPlain": "Scunthorpe hub weather-tight and on target for Spring 2027; £4.2m H1 capex cut cash 24% to £8.3m, and FY27/FY28 EPS consensus (13.9p, 13.1p) sits below FY26's 15.0p."
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY27 EPS",
+          "val": "+1–4%",
+          "sub": "13.9p → 14.0–14.5p",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY28 EPS",
+          "val": "na",
+          "sub": "13.1p → na",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "+1–2%",
+          "sub": "£33.4m → £33.7–34.1m",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY28 Revenue",
+          "val": "na",
+          "sub": "£35.2m → na",
+          "color": "var(--amber)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "0.0%",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "0.0%",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "+3.3%",
+          "style": "color:var(--green)"
+        }
+      ],
+      "sparkLabel": "Year End: Mar 2027 · 39 weeks",
+      "sparkSVG": "<svg id=\"spark-OHGR\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-OHGR\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV",
+          "mark": "✓",
+          "dev": "+6.7pp",
+          "state": "pos"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "✓",
+          "dev": "+6.3pp",
+          "state": "pos"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-11-30T08:54:21.059Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar 26",
+          "eps": 12.8,
+          "price": 256
+        },
+        {
+          "d": "06 Mar 26",
+          "eps": 12.8,
+          "price": 249
+        },
+        {
+          "d": "13 Mar 26",
+          "eps": 12.8,
+          "price": 245
+        },
+        {
+          "d": "20 Mar 26",
+          "eps": 12.8,
+          "price": 240
+        },
+        {
+          "d": "27 Mar 26",
+          "eps": 12.8,
+          "price": 243
+        },
+        {
+          "d": "03 Apr 26",
+          "eps": 12.8,
+          "price": 243
+        },
+        {
+          "d": "10 Apr 26",
+          "eps": 12.8,
+          "price": 246
+        },
+        {
+          "d": "17 Apr 26",
+          "eps": 12.9,
+          "price": 244
+        },
+        {
+          "d": "24 Apr 26",
+          "eps": 12.9,
+          "price": 245.5
+        },
+        {
+          "d": "08 May 26",
+          "eps": 13.3,
+          "price": 251.5
+        },
+        {
+          "d": "15 May 26",
+          "eps": 13.3,
+          "price": 251.5
+        },
+        {
+          "d": "22 May 26",
+          "eps": 13.3,
+          "price": 251.5
+        },
+        {
+          "d": "02 Jun 26",
+          "eps": 13.3,
+          "price": 251.5
+        },
+        {
+          "d": "05 Jun 26",
+          "eps": 13.3,
+          "price": 251.5
+        },
+        {
+          "d": "12 Jun 26",
+          "eps": 13.3,
+          "price": 254
+        },
+        {
+          "d": "19 Jun 26",
+          "eps": 13.3,
+          "price": 247
+        },
+        {
+          "d": "26 Jun 26",
+          "eps": 13.3,
+          "price": 247
+        },
+        {
+          "d": "03 Jul 26",
+          "eps": 13.3,
+          "price": 243.5
+        },
+        {
+          "d": "10 Jul 26",
+          "eps": 13.9,
+          "price": 247.5
+        },
+        {
+          "d": "17 Jul 26",
+          "eps": 13.9,
+          "price": 248.5
+        },
+        {
+          "d": "24 Jul 26",
+          "eps": 13.9,
+          "price": 248.5
+        },
+        {
+          "d": "31 Jul 26",
+          "eps": 13.9,
+          "price": 265
+        },
+        {
+          "d": "07 Aug 26",
+          "eps": 13.9,
+          "price": 285
+        },
+        {
+          "d": "14 Aug 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "21 Aug 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "28 Aug 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "07 Sep 26",
+          "eps": 13.9,
+          "price": 288.5
+        },
+        {
+          "d": "11 Sep 26",
+          "eps": 13.9,
+          "price": 290
+        },
+        {
+          "d": "18 Sep 26",
+          "eps": 13.9,
+          "price": 295
+        },
+        {
+          "d": "25 Sep 26",
+          "eps": 13.9,
+          "price": 295
+        },
+        {
+          "d": "02 Oct 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "09 Oct 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "16 Oct 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "23 Oct 26",
+          "eps": 13.9,
+          "price": 292.5
+        },
+        {
+          "d": "30 Oct 26",
+          "eps": 13.9,
+          "price": 309.5
+        },
+        {
+          "d": "06 Nov 26",
+          "eps": 13.9,
+          "price": 305
+        },
+        {
+          "d": "13 Nov 26",
+          "eps": 13.9,
+          "price": 302.5
+        },
+        {
+          "d": "20 Nov 26",
+          "eps": 13.9,
+          "price": 302.5
+        },
+        {
+          "d": "28 Nov 26",
+          "eps": 13.9,
+          "price": 325
+        }
+      ],
+      "calData": {
+        "beat": false,
+        "beatPhrase": "",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 304.99
     }
   ],
   "scorecardIndex": [
