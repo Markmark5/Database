@@ -1,39 +1,7 @@
 {
- "generated": "2026-11-30T07:57:53+00:00",
- "count": 33,
+ "generated": "2026-11-30T17:28:14+00:00",
+ "count": 35,
  "unverified": [
-  {
-   "id": "405b8cb9d997",
-   "epic": "MHA",
-   "company": "MHA",
-   "type": "Trading update",
-   "event": "Trading Update",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
-   "label": "Nov 2026",
-   "conf": "provisional",
-   "snippet": "November 2026 | Trading Update",
-   "url": "https://www.mha.co.uk/investors/investor-information/financial-calendar",
-   "src": "Web",
-   "found": "2026-09-29",
-   "approved": "2026-09-29"
-  },
-  {
-   "id": "870064f19318",
-   "epic": "MONY",
-   "company": "MONY",
-   "type": "Trading update",
-   "event": "Title Trading Statement",
-   "from": "2026-12-02",
-   "to": "2026-12-02",
-   "label": "",
-   "conf": "confirmed",
-   "snippet": "Date 2 Dec 2026 | Title Trading Statement | Save date Download",
-   "url": "https://www.monygroup.com/investors/financial-calendar/",
-   "src": "Web",
-   "found": "2026-10-27",
-   "approved": "2026-10-27"
-  },
   {
    "id": "70ce1e01399a",
    "epic": "TIME",
@@ -65,22 +33,6 @@
    "src": "Web",
    "found": "2026-10-28",
    "approved": "2026-10-28"
-  },
-  {
-   "id": "3807cc6dec8d",
-   "epic": "MHA",
-   "company": "MHA",
-   "type": "H1 results",
-   "event": "Interim results",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
-   "label": "Nov 2026",
-   "conf": "provisional",
-   "snippet": "November 2026 | Interim results",
-   "url": "https://www.mha.co.uk/investors/investor-information/financial-calendar",
-   "src": "Web",
-   "found": "2026-11-04",
-   "approved": "2026-11-04"
   }
  ],
  "events": [
@@ -167,6 +119,23 @@
    "src": "Web",
    "status": "new",
    "was": "",
+   "found": "2026-11-30"
+  },
+  {
+   "type": "Trading update",
+   "from": "2026-12-03",
+   "to": "2026-12-03",
+   "label": "",
+   "conf": "confirmed",
+   "event": "Title Trading Statement",
+   "snippet": "Date 3 Dec 2026 | Title Trading Statement | Save date Download",
+   "id": "e1ace0a585a6",
+   "epic": "MONY",
+   "company": "MONY",
+   "url": "https://www.monygroup.com/investors/financial-calendar/",
+   "src": "Web",
+   "status": "changed",
+   "was": "2026-12-02",
    "found": "2026-11-30"
   },
   {
@@ -286,6 +255,23 @@
    "src": "Web",
    "status": "new",
    "was": "",
+   "found": "2026-11-30"
+  },
+  {
+   "type": "Q3",
+   "from": "2027-01-26",
+   "to": "2027-01-26",
+   "label": "",
+   "conf": "implied",
+   "event": "Q3 FY28 Trading Update",
+   "snippet": "26 January",
+   "id": "2985532a51bd",
+   "epic": "PETS",
+   "company": "Pets at Home",
+   "url": "https://www.petsathomeplc.com/investors/financial-calendar/",
+   "src": "Web",
+   "status": "changed",
+   "was": "2027-01-27",
    "found": "2026-11-30"
   },
   {
