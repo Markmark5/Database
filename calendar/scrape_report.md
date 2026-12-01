@@ -1,14 +1,14 @@
-# Calendar scrape - 2026-11-30
+# Calendar scrape - 2026-12-01
 
-**280 sources · 35 events staged for approval**
+**280 sources · 38 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 103 | read OK, upcoming events found |
-| EMPTY | 164 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| CLEAN | 104 | read OK, upcoming events found |
+| EMPTY | 163 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 7 | 401/403/429 - bot protection or login |
-| ERROR | 5 | timeout, DNS or server error |
+| BLOCKED | 8 | 401/403/429 - bot protection or login |
+| ERROR | 4 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -37,7 +37,6 @@
 - Sanderson Design (SDG) - http 200, http - https://sandersondesign.group/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
 - System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
-- Property Franchise Group (TPFG) - http 200, browser - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Alumasc (ALU) - http 200, browser - https://www.alumasc.co.uk/key-dates
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
 - Babcock (BAB) - http 200, http - https://www.babcockinternational.com/investors/financial-calendar/
@@ -79,7 +78,6 @@
 - Speedy Hire (SDY) - http 200, http - https://www.speedyhire.com/investors/financial-calendar/
 - Staffline (STAF) - http 200, http - https://www.stafflinegroupplc.co.uk/investor-relations/financial-calendar/
 - STV (STVG) - http 200, http - https://www.stvplc.tv/investors/financial-calendar/
-- Telecom Plus (TEP) - http 200, browser - https://www.telecomplus.co.uk/site-services/financial-calendar
 - Beauty Tech Group (TBTG) - http 200, http - https://www.thebeautytechgroup.com/financial-calendar
 - Pebble Group (PEBB) - http 200, http - https://www.thepebblegroup.com/investors/financial-calendar/
 - Travis Perkins (TPK) - http 200, http - https://www.travisperkinsplc.co.uk/investors/financial-calendar/
@@ -101,6 +99,7 @@
 - Avacta (AVCT) - http 200, http - https://avacta.com/investors/events/
 - AstraZeneca (AZN) - http 200, browser - https://www.astrazeneca.com/investor-relations/shareholder-information.html
 - Balfour Beatty (BBY) - http 200, http - https://www.balfourbeatty.com/investors/financial-calendar
+- Beeks Financial Cloud (BKS) - http 200, http - https://beeksgroup.com/investor-relations/shareholder-information/
 - B&M European Value Retail (BME) - http 200, http - https://www.bandmretail.com/investors/financial-calendar
 - Boku Inc (BOKU) - http 200, http - https://investors.boku.com/events/
 - Barratt Redrow (BTRW) - http 200, http - https://www.barrattredrow.co.uk/investors/financial-calendar
@@ -141,6 +140,7 @@
 - Nichols (NICL) - http 200, browser - https://www.nicholsplc.co.uk/investors/events/
 - NWF (NWF) - http 200, http - https://www.nwf.co.uk/investors/financial-calendar/
 - Nexteq (NXQ) - http 200, http - https://nexteqplc.com/investor-hub/
+- One Health (OHGR) - http 200, http - https://www.onehealth.co.uk/investor-events
 - Ondo Insurtech (ONDO) - http 200, http - https://www.ondoplc.com/investors/financial-calendar/
 - Oxford Instruments (OXIG) - http 200, http - https://www.oxinst.com/investors/financial-calendar
 - Portmeirion (PMP) - http 200, http - https://www.portmeiriongroup.com/investors/financial-calendar
@@ -167,7 +167,6 @@
 - Trainline (TRN) - http 200, http - https://www.trainlinegroup.com/investors/shareholder-centre/financial-calendar/
 - United Utilities (UU.) - http 200, http - https://www.unitedutilities.com/corporate/investors/financial-news/financial-calendar/
 - Victoria (VCP) - http 200, http - https://www.victoriaplc.com/financial-calendar/
-- Virgin Wines UK (VINO) - http 200, http - https://www.virginwinesplc.co.uk/investors/financial-calendar/
 - Vertu Motors (VTU) - http 200, http - https://investors.vertumotors.com/investors/
 - Vistry (VTY) - http 200, http - https://www.vistry.co.uk/investors/financial-calendar
 - Watkin Jones (WJG) - http 200, http - https://watkinjonesplc.com/investors/shareholder-centre/financial-calendar/
@@ -185,6 +184,7 @@
 
 - BAE Systems (BA.) - http 403, chrome - https://investors.baesystems.com/financial-calendar
 - Princes Group (PEN) - http 401, chrome - https://princesgroupinvestors.com/financial-calendar/
+- Property Franchise Group (TPFG) - http 403, chrome - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Time Finance (TIME) - http 429, chrome - https://timefinance.com/financial-results-calendar/
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
@@ -196,10 +196,8 @@
 - Wise (WISE) - http None, chrome - https://wise.com/owners/
 - Admiral (ADM) - http None, chrome - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - Computacenter (CCC) - http None, chrome - https://investors.computacenter.com/events/
-- Beeks Financial Cloud (BKS) - http 503, browser - https://beeksgroup.com/investor-relations/shareholder-information/
 - Shoe Zone (SHOE) - http 503, browser - https://www.shoezone.com/Investors/Investors/Financial-Calendar
 
 ## Approved events not re-verified tonight
 
-- Time Finance AGM 2026-11-30
 - Informa FY results 2027-03-11
