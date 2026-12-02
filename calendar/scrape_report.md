@@ -1,14 +1,14 @@
-# Calendar scrape - 2026-12-01
+# Calendar scrape - 2026-12-02
 
 **280 sources · 38 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
 | CLEAN | 104 | read OK, upcoming events found |
-| EMPTY | 163 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| EMPTY | 164 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
 | BLOCKED | 8 | 401/403/429 - bot protection or login |
-| ERROR | 4 | timeout, DNS or server error |
+| ERROR | 3 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -144,6 +144,7 @@
 - Ondo Insurtech (ONDO) - http 200, http - https://www.ondoplc.com/investors/financial-calendar/
 - Oxford Instruments (OXIG) - http 200, http - https://www.oxinst.com/investors/financial-calendar
 - Portmeirion (PMP) - http 200, http - https://www.portmeiriongroup.com/investors/financial-calendar
+- Pennon (PNN) - http 200, http - https://www.pennon-group.co.uk/investor-information/financial-calendar
 - Quartix Technologies (QTX) - http 200, http - https://www.quartix.com/en-gb/company/investors/
 - Rio Tinto (RIO) - http 200, http - https://www.riotinto.com/en/invest/financial-calendar
 - Rotork (ROR) - http 200, http - https://www.rotork.com/en/investors/financial-calendar
@@ -196,7 +197,6 @@
 - Wise (WISE) - http None, chrome - https://wise.com/owners/
 - Admiral (ADM) - http None, chrome - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - Computacenter (CCC) - http None, chrome - https://investors.computacenter.com/events/
-- Shoe Zone (SHOE) - http 503, browser - https://www.shoezone.com/Investors/Investors/Financial-Calendar
 
 ## Approved events not re-verified tonight
 
