@@ -1166,7 +1166,8 @@ function inCalendar(p){
 }
 function pdGroups(){
   var L=pendingList(),g={nw:[],chg:[],dup:[]};
-  L.forEach(function(p){if(inCalendar(p))g.dup.push(p);else if(p.status==='changed')g.chg.push(p);else g.nw.push(p);});
+  /* check "changed" first: a small move (≤3 days) would otherwise match the approved date it replaces and hide as a duplicate */
+  L.forEach(function(p){if(p.status==='changed')g.chg.push(p);else if(inCalendar(p))g.dup.push(p);else g.nw.push(p);});
   return g;
 }
 function pendButton(){
