@@ -1,6 +1,6 @@
 {
  "version": 1,
- "saved": "2026-12-01T09:24:07.905Z",
+ "saved": "2026-12-02T08:08:40.982Z",
  "events": [
   {
    "id": "emufqu1rrltk8",
@@ -515,22 +515,6 @@
    "userAdded": true
   },
   {
-   "id": "emumdi1a0t4kb",
-   "ticker": "ZIG",
-   "company": "Zigup PLC",
-   "type": "H1 results",
-   "event": "Interim results",
-   "from": "2026-12-02",
-   "to": "2026-12-02",
-   "label": "",
-   "conf": "provisional",
-   "src": "RNS",
-   "rns": "2026-09-29",
-   "manual": false,
-   "note": "",
-   "added": 1790668012537
-  },
-  {
    "ticker": "TSTL",
    "type": "FY results",
    "event": "FY results",
@@ -724,22 +708,6 @@
    "rns": "",
    "userAdded": true,
    "added": 1791362651307
-  },
-  {
-   "id": "emuxw7p18j8yn",
-   "ticker": "BOWL",
-   "company": "Hollywood Bowl Group PLC",
-   "type": "FY results",
-   "event": "Full Year results",
-   "from": "2026-12-01",
-   "to": "2026-12-31",
-   "label": "Dec 2026",
-   "conf": "provisional",
-   "src": "RNS",
-   "rns": "2026-10-07",
-   "manual": false,
-   "note": "",
-   "added": 1791364570748
   },
   {
    "id": "emuz6h6g359xe",
@@ -981,22 +949,6 @@
    "manual": false,
    "note": "",
    "added": 1791875590709
-  },
-  {
-   "id": "emv7x9khtjbjq",
-   "ticker": "DSCV",
-   "company": "Discoverie Group PLC",
-   "type": "H1 results",
-   "event": "Interim results",
-   "from": "2026-12-02",
-   "to": "2026-12-02",
-   "label": "",
-   "conf": "confirmed",
-   "src": "RNS",
-   "rns": "2026-10-14",
-   "manual": false,
-   "note": "",
-   "added": 1791970999553
   },
   {
    "id": "emv7x9kht542i",
@@ -2673,22 +2625,6 @@
    "added": 1794815407979
   },
   {
-   "id": "emwjbi7sitidb",
-   "ticker": "SOLI",
-   "company": "Solid State PLC",
-   "type": "H1 results",
-   "event": "Interim results",
-   "from": "2026-12-02",
-   "to": "2026-12-02",
-   "label": "",
-   "conf": "confirmed",
-   "src": "RNS",
-   "rns": "2026-11-16",
-   "manual": false,
-   "note": "",
-   "added": 1794836827890
-  },
-  {
    "id": "emwjbi7si9v3w",
    "ticker": "MEGP",
    "company": "Me Group International PLC",
@@ -3473,6 +3409,54 @@
    "manual": false,
    "note": "",
    "added": 1796117045491
+  },
+  {
+   "id": "emx5ugjvm9a1b",
+   "ticker": "BOWL",
+   "company": "Hollywood Bowl Group PLC",
+   "type": "Q1",
+   "event": "Q1 trading update and AGM",
+   "from": "2027-01-01",
+   "to": "2027-01-31",
+   "label": "Jan 2027",
+   "conf": "implied",
+   "src": "RNS",
+   "rns": "2026-12-02",
+   "manual": false,
+   "note": "",
+   "added": 1796198918819
+  },
+  {
+   "id": "emx5ugjvnsnnx",
+   "ticker": "JSG",
+   "company": "Johnson Service Group PLC",
+   "type": "Pre-FY TU",
+   "event": "Year-end trading update",
+   "from": "2027-01-01",
+   "to": "2027-01-31",
+   "label": "Jan 2027",
+   "conf": "implied",
+   "src": "RNS",
+   "rns": "2026-12-02",
+   "manual": false,
+   "note": "",
+   "added": 1796198918819
+  },
+  {
+   "id": "emx5ugjvn3jaw",
+   "ticker": "BKG",
+   "company": "Berkeley Group Holdings PLC",
+   "type": "H1 results",
+   "event": "Interim results",
+   "from": "2026-12-09",
+   "to": "2026-12-09",
+   "label": "",
+   "conf": "confirmed",
+   "src": "RNS",
+   "rns": "2026-12-02",
+   "manual": false,
+   "note": "",
+   "added": 1796198918819
   }
  ],
  "stars": {
@@ -4035,6 +4019,13 @@
   "OTB_2026_12_01": 1,
   "PNN_2026_12_01": 1,
   "MERC_2026_12_01": 1,
-  "RGG_2026_12_01": 1
+  "RGG_2026_12_01": 1,
+  "DSCV_2026_12_02": 1,
+  "ZIG_2026_12_02": 1,
+  "SOLI_2026_12_02": 1,
+  "BOWL_2026_12_02": 1,
+  "WPHO_2026_12_02": 1,
+  "JSG_2026_12_02": 1,
+  "BKG_2026_12_02": 1
  }
 }
