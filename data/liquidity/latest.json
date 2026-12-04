@@ -1,16 +1,16 @@
 {
  "date": "2026-12-03",
- "gauge": -71.4,
+ "gauge": -75.94,
  "band": "Tight",
  "week_ago": -24.02,
  "month_ago": -15.88,
  "year_low": -77.65,
  "year_high": 97.46,
  "drift_1w": {
-  "value": -42.16,
-  "change": 29.24,
+  "value": -45.5,
+  "change": 30.44,
   "driver": "the recent yield move",
-  "driver_change": 23.8,
+  "driver_change": 24.9,
   "note": "where the gauge settles in a week if every input stays at today's level; historically within about 15 points of the actual reading and right on direction two weeks in three"
  },
  "inputs": {
@@ -23,39 +23,39 @@
    "week_ago_z": -0.847
   },
   "reserves": {
-   "z": -1.099,
+   "z": -1.378,
    "week_ago_z": -1.112
   },
   "fed": {
-   "z": 0.74,
+   "z": 0.791,
    "week_ago_z": 0.806
   },
   "yield": {
-   "z": -1.841,
+   "z": -1.931,
    "week_ago_z": 1.781
   },
   "dollar": {
-   "z": -1.897,
+   "z": -1.889,
    "week_ago_z": -1.41
   },
   "move": {
-   "z": -0.089,
+   "z": -0.148,
    "week_ago_z": -0.422
   },
   "dxyvol": {
-   "z": 0.517,
+   "z": 0.524,
    "week_ago_z": 0.653
   }
  },
  "raw": {
   "ig_oas": 0.94,
   "sofr_effr_bp": 10.0,
-  "reserves_bn": 2964.0,
-  "fed_assets_bn": 6732.0,
-  "us10y": 5.06,
-  "dxy": 105.07,
-  "move": 91.72,
-  "dxyvol_pct": 4.68
+  "reserves_bn": 2905.0,
+  "fed_assets_bn": 6738.0,
+  "us10y": 5.07,
+  "dxy": 105.04,
+  "move": 92.72,
+  "dxyvol_pct": 4.66
  },
  "bands": [
   [
@@ -74,5 +74,5 @@
    "Loose"
   ]
  ],
- "updated": "2026-12-03T21:13:38Z"
+ "updated": "2026-12-04T08:05:09Z"
 }
