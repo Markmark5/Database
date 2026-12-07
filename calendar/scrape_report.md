@@ -1,13 +1,13 @@
 # Calendar scrape - 2026-12-07
 
-**280 sources · 31 events staged for approval**
+**280 sources · 35 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 106 | read OK, upcoming events found |
-| EMPTY | 161 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| CLEAN | 107 | read OK, upcoming events found |
+| EMPTY | 162 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 10 | 401/403/429 - bot protection or login |
+| BLOCKED | 8 | 401/403/429 - bot protection or login |
 | ERROR | 2 | timeout, DNS or server error |
 
 ## EMPTY
@@ -38,11 +38,11 @@
 - Sanderson Design (SDG) - http 200, http - https://sandersondesign.group/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
 - System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
+- Property Franchise Group (TPFG) - http 200, browser - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Wise (WISE) - http 200, http - https://wise.com/owners/
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - Alumasc (ALU) - http 200, browser - https://www.alumasc.co.uk/key-dates
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
-- Avon Technologies (AVON) - http 200, browser - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Babcock (BAB) - http 200, http - https://www.babcockinternational.com/investors/financial-calendar/
 - Bloomsbury (BMY) - http 200, http - https://www.bloomsbury-ir.co.uk/investor/i_dates.asp
 - Cerillion (CER) - http 200, http - https://www.cerillion.com/investors/financial-calendar/
@@ -58,14 +58,15 @@
 - Kainos (KNOS) - http 200, http - https://www.kainos.com/investor-relations/regulatory-news-and-events
 - Keystone Law (KEYS) - http 200, http - https://www.keystonelaw-ir.co.uk/content/investors/financial-calendar.asp
 - Knights (KGH) - http 200, http - https://www.knightsplc.com/company/investors/financial-calendar/
-- Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
 - Marston's (MARS) - http 200, http - https://www.marstonspubs.co.uk/investors/
 - MBH Corporation (MBH) - http 200, http - https://www.mbhplc.co.uk/investor-relations/
+- MHA (MHA) - http 200, browser - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Microlise (SAAS) - http 200, browser - https://www.microlise.com/investors/financial-calendar/
 - Mitie (MTO) - http 200, http - https://www.mitie.com/investors/financial-calendar/
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
 - Next 15 (NFG) - http 200, http - https://www.next15.com/investors/financial-calendar/
 - On the Beach (OTB) - http 200, http - https://www.onthebeachgroupplc.com/investor-centre/financial-calendar
+- Peel Hunt (PEEL) - http 200, browser - https://www.peelhunt.com/investors/financial-calendar/
 - Personal Group (PGH) - http 200, browser - https://www.personalgroup.com/financial-calendar
 - QinetiQ (QQ.) - http 200, http - https://www.qinetiq.com/en/investors/financial-calendar
 - Ramsdens (RFX) - http 200, http - https://www.ramsdensplc.com/investor-relations/financial-calendar
@@ -99,7 +100,6 @@
 - Avation (AVAP) - http 200, http - https://www.avation.net/results.html
 - Avacta (AVCT) - http 200, http - https://avacta.com/investors/events/
 - Balfour Beatty (BBY) - http 200, http - https://www.balfourbeatty.com/investors/financial-calendar
-- Beazley (BEZ) - http 200, http - https://www.beazley.com/en-US/investor-relations/financial-calendar
 - Beeks Financial Cloud (BKS) - http 200, http - https://beeksgroup.com/investor-relations/shareholder-information/
 - B&M European Value Retail (BME) - http 200, http - https://www.bandmretail.com/investors/financial-calendar
 - Boku Inc (BOKU) - http 200, http - https://investors.boku.com/events/
@@ -119,6 +119,7 @@
 - DSW Capital (DSW) - http 200, browser - https://dswcapital.com/investors/financial-calendar/
 - Man (EMG) - http 200, http - https://www.man.com/shareholder-relations
 - Evoke (EVOK) - http 200, http - https://www.evokeplc.com/investors/shareholder-information/financial-calendar/
+- W.A.G Payment Solutions PLC (Eurowag) (EWG) - http 202, browser - https://investors.eurowag.com/investors/financial-calendar/
 - Gemfields Group (GEM) - http 200, http - https://www.gemfieldsgroup.com/investor-calendar/
 - Headlam Group (HEAD) - http 200, http - https://www.headlam.com/investors/financial-calendar/
 - Halfords (HFD) - http 200, http - https://www.halfordscompany.com/investor-hub/financial-calendar/
@@ -182,16 +183,18 @@
 
 - BAE Systems (BA.) - http 403, chrome - https://investors.baesystems.com/financial-calendar
 - Princes Group (PEN) - http 401, chrome - https://princesgroupinvestors.com/financial-calendar/
-- Property Franchise Group (TPFG) - http 403, chrome - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Time Finance (TIME) - http 429, chrome - https://timefinance.com/financial-results-calendar/
+- Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
 - FRP Advisory (FRP) - http 403, chrome - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
-- MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
-- Peel Hunt (PEEL) - http 403, chrome - https://www.peelhunt.com/investors/financial-calendar/
-- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
-- SSE (SSE) - http 403, chrome - https://www.sse.com/investors/financial-calendar/
+- Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
+- Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
 
 ## ERROR
 
-- W.A.G Payment Solutions PLC (Eurowag) (EWG) - http 504, browser - https://investors.eurowag.com/investors/financial-calendar/
-- Judges Scientific (JDG) - http None, chrome - https://www.judges.uk.com/financial-performance/financial-calendar.html
+- Lords Group Trading (LORD) - http None, chrome - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
+- Judges Scientific (JDG) - http 500, browser - https://www.judges.uk.com/financial-performance/financial-calendar.html
+
+## Approved events not re-verified tonight
+
+- Informa FY results 2027-03-11
