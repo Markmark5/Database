@@ -1,14 +1,14 @@
 # Calendar scrape - 2026-12-08
 
-**280 sources · 34 events staged for approval**
+**280 sources · 39 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 104 | read OK, upcoming events found |
-| EMPTY | 160 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| CLEAN | 112 | read OK, upcoming events found |
+| EMPTY | 159 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 2 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 11 | 401/403/429 - bot protection or login |
-| ERROR | 3 | timeout, DNS or server error |
+| BLOCKED | 7 | 401/403/429 - bot protection or login |
+| ERROR | 0 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -17,9 +17,7 @@
 - Castings (CGS) - http 200, http - https://castings.plc.uk/investors/financial-calendar/
 - XP Power (XPP) - http 200, http - https://corporate.xppower.com/investors/financial-calendar
 - discoverIE (DSCV) - http 200, browser - https://discoverieplc.com/investors/financial-calendar/default.aspx
-- Fevara (FVA) - http 200, http - https://fevara.com/investors/financial-calendar/
 - Focusrite (TUNE) - http 200, browser - https://focusriteplc.com/investors/financial-calendar/
-- Gateley (GTLY) - http 200, http - https://gateleyplc.com/investors/
 - Hercules (HERC) - http 200, http - https://hercules-construction.co.uk/share-information/
 - Winking Works (WKS) - http 200, http - https://investor.winkingworks.com/financial-calendar
 - 4imprint (FOUR) - http 200, http - https://investors.4imprint.com/investors/financial-calendar/
@@ -37,7 +35,6 @@
 - Oxford Metrics (OMG) - http 200, http - https://oxfordmetrics.com/financials
 - Sanderson Design (SDG) - http 200, http - https://sandersondesign.group/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
-- System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
 - Property Franchise Group (TPFG) - http 200, browser - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Wise (WISE) - http 200, http - https://wise.com/owners/
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
@@ -51,6 +48,7 @@
 - Elementis (ELM) - http 200, browser - https://www.elementis.com/investors/investor-information/financial-calendar/
 - Forterra (FORT) - http 200, http - https://www.forterra.co.uk/investors/financial-calendar/
 - Foxtons (FOXT) - http 200, http - https://www.foxtonsgroup.co.uk/investor-relations/financial-calendar
+- FRP Advisory (FRP) - http 200, http - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - GB Group (GBG) - http 200, browser - https://www.gbgplc.com/investors/resources/financial-calendar/
 - Hikma (HIK) - http 200, browser - https://www.hikma.com/investors/financial-calendar/
 - IG Group (IGG) - http 200, browser - https://www.iggroup.com/investors/financial-calendar
@@ -118,7 +116,6 @@
 - DSW Capital (DSW) - http 200, browser - https://dswcapital.com/investors/financial-calendar/
 - Man (EMG) - http 200, http - https://www.man.com/shareholder-relations
 - Evoke (EVOK) - http 200, http - https://www.evokeplc.com/investors/shareholder-information/financial-calendar/
-- W.A.G Payment Solutions PLC (Eurowag) (EWG) - http 202, browser - https://investors.eurowag.com/investors/financial-calendar/
 - Gemfields Group (GEM) - http 200, http - https://www.gemfieldsgroup.com/investor-calendar/
 - Headlam Group (HEAD) - http 200, http - https://www.headlam.com/investors/financial-calendar/
 - Halfords (HFD) - http 200, http - https://www.halfordscompany.com/investor-hub/financial-calendar/
@@ -128,6 +125,7 @@
 - Intercede (IGP) - http 200, http - https://ir.intercede.com/results-reports/
 - IQE (IQE) - http 200, http - https://www.iqep.com/investors/events/financial-calendar/
 - Ixico (IXI) - http 200, http - https://ixico.com/investors/investor-resources/financial-calendar
+- Judges Scientific (JDG) - http 200, http - https://www.judges.uk.com/financial-performance/financial-calendar.html
 - Kooth (KOO) - http 200, http - https://investors.kooth.com/financial-calendar/
 - LBG Media (LBG) - http 200, http - https://www.lbgmedia.co.uk/results-reports-presentations/financial-calendar.asp
 - James Latham (LTHM) - http 200, http - https://www.lathamtimber.co.uk/investors/company-calendar
@@ -171,6 +169,7 @@
 - WPP (WPP) - http 200, browser - https://www.wpp.com/en/investors/calendar-and-events
 - YouGov (YOU) - http 200, http - https://corporate.yougov.com/investors/financial-calendar/
 - Yü (YU.) - http 200, http - https://yugroupplc.com/financial-calendar/
+- Smiths Group (SMIN) - http 200, http - https://www.smiths.com/investors/shareholder-services/events-calendar
 - FDM Group (FDM) - http 200, http - https://www.fdmgroup.com/investors-hub/
 
 ## UNREADABLE
@@ -185,22 +184,9 @@
 - Time Finance (TIME) - http 429, chrome - https://timefinance.com/financial-results-calendar/
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
-- FRP Advisory (FRP) - http 403, chrome - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
-- Croda International (CRDA) - http 403, chrome - https://www.croda.com/en-gb/investors/financial-calendar
-- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
-- Persimmon (PSN) - http 403, chrome - https://www.persimmonhomes.com/corporate/investors/financial-calendar
-
-## ERROR
-
-- Renishaw (RSW) - http None, chrome - https://www.renishaw.com/en/financial-calendar--21982
-- Judges Scientific (JDG) - http 500, browser - https://www.judges.uk.com/financial-performance/financial-calendar.html
-- Smiths Group (SMIN) - http None, chrome - https://www.smiths.com/investors/shareholder-services/events-calendar
 
 ## Approved events not re-verified tonight
 
-- Renishaw H1 results 2027-02-10
-- Croda International FY results 2027-02-23
 - Informa FY results 2027-03-11
-- Persimmon Trading update 2027-01-12
