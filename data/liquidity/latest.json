@@ -1,61 +1,61 @@
 {
- "date": "2026-12-04",
- "gauge": -64.24,
+ "date": "2026-12-07",
+ "gauge": -59.87,
  "band": "Tight",
- "week_ago": -45.18,
- "month_ago": 1.84,
+ "week_ago": -47.37,
+ "month_ago": -20.31,
  "year_low": -77.65,
- "year_high": 97.47,
+ "year_high": 97.54,
  "drift_1w": {
-  "value": -35.26,
-  "change": 28.98,
-  "driver": "the recent yield move",
-  "driver_change": 15.8,
+  "value": -33.69,
+  "change": 26.18,
+  "driver": "dollar volatility",
+  "driver_change": 11.2,
   "note": "where the gauge settles in a week if every input stays at today's level; historically within about 15 points of the actual reading and right on direction two weeks in three"
  },
  "inputs": {
   "ig": {
-   "z": -0.74,
-   "week_ago_z": -1.159
+   "z": -0.853,
+   "week_ago_z": -1.055
   },
   "funding": {
-   "z": -1.148,
-   "week_ago_z": -0.89
+   "z": -1.145,
+   "week_ago_z": -0.993
   },
   "reserves": {
-   "z": -1.375,
-   "week_ago_z": -1.11
+   "z": -1.371,
+   "week_ago_z": -1.107
   },
   "fed": {
-   "z": 0.788,
-   "week_ago_z": 0.804
+   "z": 0.756,
+   "week_ago_z": 0.746
   },
   "yield": {
-   "z": -1.204,
-   "week_ago_z": -0.123
+   "z": -0.661,
+   "week_ago_z": -0.034
   },
   "dollar": {
-   "z": -1.943,
-   "week_ago_z": -1.434
+   "z": -1.879,
+   "week_ago_z": -1.581
   },
   "move": {
-   "z": -0.014,
-   "week_ago_z": -0.293
+   "z": -0.241,
+   "week_ago_z": -0.24
   },
   "dxyvol": {
-   "z": 0.496,
-   "week_ago_z": 0.59
+   "z": 0.606,
+   "week_ago_z": 0.475
   }
  },
  "raw": {
-  "ig_oas": 0.93,
-  "sofr_effr_bp": 4.0,
+  "ig_oas": 0.94,
+  "sofr_effr_bp": 2.0,
   "reserves_bn": 2905.0,
   "fed_assets_bn": 6738.0,
-  "us10y": 5.08,
-  "dxy": 104.9,
-  "move": 90.43,
-  "dxyvol_pct": 4.72
+  "us10y": 5.01,
+  "dxy": 104.64,
+  "move": 94.25,
+  "dxyvol_pct": 4.48
  },
  "bands": [
   [
@@ -74,5 +74,5 @@
    "Loose"
   ]
  ],
- "updated": "2026-12-07T08:05:07Z"
+ "updated": "2026-12-08T07:18:52Z"
 }
