@@ -258,6 +258,9 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 .c-amber .verdict{color:var(--amber);}
 .rns-date{font-family:var(--mono);font-size:9px;color:var(--text-dim);}
 .sc-ye{font-family:var(--mono);font-size:9px;color:var(--text-dim);margin-top:2px;letter-spacing:.02em;}
+.sc-yel{display:flex;gap:6px;align-items:center;margin-top:2px}.sc-yel .sc-ye{margin-top:0}
+.lp{display:inline-block;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.04em;border-radius:9px;padding:1px 7px;line-height:14px;border:1px solid}
+.lp.s{color:#4a9eff;border-color:#4a9eff66;background:#4a9eff14}.lp.q{color:#ff4757;border-color:#ff475766;background:#ff475714}
 .pill-row{display:flex;gap:4px;align-items:center;margin-top:5px;flex-wrap:nowrap;}
 .ep-chip{font-family:var(--mono);font-size:8px;font-weight:600;letter-spacing:.03em;padding:2px 5px;border-radius:3px;background:#ffffff06;color:var(--text-dim);border:1px solid var(--border);white-space:nowrap;cursor:pointer;transition:all .15s;line-height:1;}
 .ep-chip:hover{color:var(--amber);border-color:var(--amber-mid);background:var(--amber-dim);}
@@ -3420,7 +3423,7 @@ function buildRow(rec){
     +'<div class="cell-ticker">'+wlStar(rec.ticker)+'<div class="ticker-block"><div class="ticker-top-row"><div class="ticker-sym-group"><div class="ticker-sym">'+rec.ticker+'</div><div class="index-nm">'+(rec.index||'')+'</div></div><div class="score-cluster"><div class="score-line"><div class="score-big">'+rec.score+'</div><div class="score-denom">/100</div></div></div></div>'
     +'<div class="company-nm">'+(rec.company||'')+'</div>'+nrChip(rec)
     +'<div class="verdict-row"><div class="verdict">'+(rec.verdict||bandVerdict(rec.score))+'</div><span class="ep-chip" id="ep-'+uid+'" onclick="event.stopPropagation();epEdit(\''+rec.id+'\',\''+uid+'\')" title="Entry price — click to set">'+(rec.entryPrice?epFmt(rec.entryPrice)+'p':'+ ep')+'</span><div class="rns-date">'+fmtDate(rec.date)+'</div></div>'
-    +(function(){var ye=lookupYE(rec.ticker);return ye?'<div class="sc-ye">YE '+ye+'</div>':'';})()
+    +(function(){var ye=lookupYE(rec.ticker),lp=lsePill(rec.ticker);if(!ye&&!lp)return '';return '<div class="sc-yel">'+(ye?'<div class="sc-ye">YE '+ye+'</div>':'')+lp+'</div>';})()
     +'<div class="pill-row"><div class="rns-pill">'+(rec.rnsType||'RNS')+'</div><div class="mode-pill">'+(rec.mode||'')+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill">📈🔥 Double</div>':'')
     +'<button style="font-family:var(--mono);font-size:8px;padding:2px 5px;border-radius:3px;background:var(--red-dim);color:var(--red);border:1px solid var(--red-mid);cursor:pointer;margin-left:auto;" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕</button>'
     +'</div></div></div>'
@@ -3687,6 +3690,12 @@ function clearFilters(){
 }
 
 /* ── RENDER ROWS ── */
+/* LSE trading platform from File 5 ('LSE platform'): blue SETS = order book, red SETSqx = market makers / auctions */
+var LSE_MAP=null,LSE_SRC=null;
+function lsePill(tk){var r5=(typeof exState!=='undefined'&&exState.rows5)||null;if(!r5)return '';
+  if(LSE_SRC!==r5){LSE_SRC=r5;LSE_MAP={};r5.forEach(function(r){var t=String(r.TIDM||'').trim().toUpperCase();if(t)LSE_MAP[t]=String(r['LSE platform']||'').trim();});}
+  var v=LSE_MAP[String(tk||'').trim().toUpperCase()];
+  return v==='SETS'?'<span class="lp s" title="SETS: order book">SETS</span>':v==='SETSqx'?'<span class="lp q" title="SETSqx: market makers / auctions">SETSqx</span>':'';}
 function renderRows(){
   const container=document.getElementById('rows-container');
   const empty=document.getElementById('empty-state');
@@ -4860,6 +4869,7 @@ function exBuildBlock(ticker, row1, row2, row3, weekly, row5) {
   lines.push('Close (upload)     : ' + ((r2['Close']||'').trim() || '-') + exUploadCloseDate());
   lines.push('Consensus TP       : ' + ((r2['Consensus target price']||'').trim() || '-'));
   lines.push('Shares in issue    : ' + exFmt(r2['Shares in issue (m)'],1) + 'm');
+  { const lp = ((row5||{})['LSE platform']||'').trim(); if (lp) lines.push('LSE platform       : ' + lp + (lp==='SETSqx' ? '   (market makers / auctions)' : lp==='SETS' ? '   (order book)' : '')); }
   lines.push('');
 
   lines.push('── EPS (pence) ─────────────────────────────────────');
