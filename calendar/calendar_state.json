@@ -1,6 +1,6 @@
 {
  "version": 1,
- "saved": "2026-12-08T08:19:06.689Z",
+ "saved": "2026-12-11T07:06:52.439Z",
  "events": [
   {
    "id": "emufqu1rrltk8",
@@ -1530,22 +1530,6 @@
    "added": 1793179706280
   },
   {
-   "id": "emvrwwckoqdnf",
-   "ticker": "HSP",
-   "company": "Hargreaves Services PLC",
-   "type": "Trading update",
-   "event": "Trading update",
-   "from": "2026-12-01",
-   "to": "2026-12-31",
-   "label": "Dec 2026",
-   "conf": "provisional",
-   "src": "RNS",
-   "rns": "2026-10-28",
-   "manual": false,
-   "note": "",
-   "added": 1793179706280
-  },
-  {
    "id": "emvrwwckote99",
    "ticker": "HSP",
    "company": "Hargreaves Services PLC",
@@ -1556,7 +1540,7 @@
    "label": "",
    "conf": "confirmed",
    "src": "RNS",
-   "rns": "2026-10-28",
+   "rns": "2026-12-09",
    "manual": false,
    "note": "",
    "added": 1793179706280
@@ -3569,6 +3553,70 @@
    "manual": false,
    "note": "",
    "added": 1796717944495
+  },
+  {
+   "id": "emxin7quvggxi",
+   "ticker": "STEM",
+   "company": "SThree PLC",
+   "type": "Pre-FY TU",
+   "event": "FY trading update",
+   "from": "2026-12-16",
+   "to": "2026-12-16",
+   "label": "",
+   "conf": "confirmed",
+   "src": "RNS",
+   "rns": "2026-12-09",
+   "manual": false,
+   "note": "",
+   "added": 1796972810935
+  },
+  {
+   "id": "emxin7quvp1gr",
+   "ticker": "PROC",
+   "company": "ProCook Group PLC",
+   "type": "Q3",
+   "event": "Q3 trading update",
+   "from": "2027-01-12",
+   "to": "2027-01-12",
+   "label": "",
+   "conf": "confirmed",
+   "src": "RNS",
+   "rns": "2026-12-09",
+   "manual": false,
+   "note": "",
+   "added": 1796972810935
+  },
+  {
+   "id": "emxin7quw03gc",
+   "ticker": "TSTL",
+   "company": "Tristel PLC",
+   "type": "H1 results",
+   "event": "Interim results",
+   "from": "2027-03-01",
+   "to": "2027-03-10",
+   "label": "Early Mar 2027",
+   "conf": "provisional",
+   "src": "RNS",
+   "rns": "2026-12-10",
+   "manual": false,
+   "note": "",
+   "added": 1796972810936
+  },
+  {
+   "id": "emxin7quw73gm",
+   "ticker": "NCC",
+   "company": "NCC Group PLC",
+   "type": "AGM",
+   "event": "AGM",
+   "from": "2027-03-01",
+   "to": "2027-03-31",
+   "label": "Mar 2027",
+   "conf": "provisional",
+   "src": "RNS",
+   "rns": "2026-12-10",
+   "manual": false,
+   "note": "",
+   "added": 1796972810936
   }
  ],
  "stars": {
@@ -4160,6 +4208,23 @@
   "KETL_2026_12_08": 1,
   "BATS_2026_12_08": 1,
   "CHG_2026_12_08": 1,
-  "CLBS_2026_12_08": 1
+  "CLBS_2026_12_08": 1,
+  "STEM_2026_12_09": 1,
+  "SYS1_2026_12_09": 1,
+  "IHP_2026_12_09": 1,
+  "FAN_2026_12_09": 1,
+  "HSP_2026_12_09": 1,
+  "PROC_2026_12_09": 1,
+  "CHRT_2026_12_09": 1,
+  "BKG_2026_12_09": 1,
+  "SRP_2026_12_10": 1,
+  "FRAS_2026_12_10": 1,
+  "WOSG_2026_12_10": 1,
+  "HDD_2026_12_10": 1,
+  "TSTL_2026_12_10": 1,
+  "NCC_2026_12_10": 1,
+  "WATR_2026_12_10": 1,
+  "ONDO_2026_12_10": 1,
+  "EAAS_2026_12_10": 1
  }
 }
