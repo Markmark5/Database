@@ -69,10 +69,12 @@ ZBH,Zimmer Biomet Holdings Inc,106.69,0.886,6.07,53.9
 CCL,Carnival Corp,29.46,0.876,4.9,54.6
 HON,Honeywell International Inc,227.76,0.858,3.35,51.6
 OMC,Omnicom Group Inc,89.95,0.844,6.02,51.5
+ADP,Automatic Data Processing Inc,311.3,0.833,4.88,53.7
 UDR,UDR Inc,36.53,0.811,2.87,53.3
 IR,Ingersoll-Rand PLC,85.06,0.807,4.18,51.9
 MA,Mastercard Inc,661.33,0.796,4.15,54.0
 AVGO,Broadcom Inc,350.8,0.795,4.84,57.4
+CME,CME Group Inc,314.63,0.78,4.05,53.4
 MRSH,Marsh & McLennan Companies Inc,210.65,0.778,5.6,53.5
 MGM,MGM Resorts International,33.26,0.771,5.46,51.1
 SPG,Simon Property Group Inc,227.78,0.769,4.61,54.1
@@ -83,11 +85,9 @@ HSIC,Henry Schein Inc,86.68,0.756,1.37,53.0
 DAL,Delta Air Lines Inc,85.58,0.754,3.59,54.6
 LOW,Lowe's Cos Inc,228.63,0.752,6.94,52.1
 MMM,3M Co,186.55,0.75,4.68,51.6
-CME,CME Group Inc,314.63,0.75,3.96,52.5
 AMT,American Tower Corp,189.2,0.745,3.06,55.7
 STZ,Constellation Brands Inc,143.57,0.745,5.32,54.5
 MKC,McCormick & Co Inc,48.46,0.741,2.6,51.7
-ADP,Automatic Data Processing Inc,311.3,0.729,4.27,51.6
 CHRW,C.H. Robinson Worldwide Inc,142.94,0.713,3.5,53.0
 LMT,Lockheed Martin Corp,610.34,0.712,5.36,55.0
 O,Realty Income Corp,58.79,0.707,2.69,50.8
@@ -162,7 +162,7 @@ PTC,PTC Inc,196.2,0.288,1.09,61.5
 DUK,Duke Energy Corp,126.85,0.284,1.33,42.1
 BALL,Ball Corp,64.75,0.283,1.35,47.9
 ED,Consolidated Edison Inc,116.56,0.263,1.29,44.3
-WMT,Walmart Inc,124.17,0.252,1.49,44.8
+WMT,Walmart Inc,124.17,0.261,1.53,45.1
 CPAY,Corpay Inc,436.07,0.248,1.56,43.5
 GM,General Motors Corp,84.13,0.246,1.09,51.4
 FFIV,F5 Inc,398.95,0.244,4.14,62.3
@@ -186,8 +186,8 @@ ACN,Accenture Ltd,238.93,0.111,0.92,49.2
 ANET,Arista Networks Inc,189.56,0.109,0.85,51.1
 FTV,Fortive Corp,63.91,0.107,0.71,42.2
 GNRC,Generac Holdlings Inc,205.56,0.102,0.76,48.4
+TXT,Textron Inc,81.06,0.098,0.52,46.4
 PHM,Pulte Group Inc,123.96,0.097,0.6,46.0
-TXT,Textron Inc,81.06,0.097,0.51,46.3
 AVY,Avery Dennison Corp,181.7,0.092,0.37,45.5
 ORLY,O'Reilly Automotive Inc,90.59,0.084,0.27,45.8
 VTRS,Viatris Inc,19.2,0.081,0.48,43.5
@@ -207,9 +207,9 @@ MTD,Mettler Toledo International Inc,1669.49,0.003,0.01,46.2
 PH,Parker Hannifin Corp,935.62,-0.001,-0.0,49.9
 BBY,Best Buy Co Inc,97.54,-0.002,-0.02,43.2
 LVS,Las Vegas Sands Corp,37.85,-0.007,-0.03,48.6
+BKNG,Booking Holdings Inc,155.47,-0.021,-0.08,53.3
 FAST,Fastenal Co,52.41,-0.03,-0.09,47.2
 MDLZ,Mondelez International Inc,64.59,-0.032,-0.13,41.3
-BKNG,Booking Holdings Inc,155.47,-0.034,-0.14,53.0
 ES,Eversource Energy,69.04,-0.04,-0.16,39.8
 SBUX,Starbucks Corp,102.76,-0.04,-0.23,39.4
 NRG,NRG Energy Inc,96.77,-0.047,-0.27,49.5
@@ -238,6 +238,7 @@ GPN,Global Payments Inc,86.78,-0.336,-2.45,41.4
 FDS,Factset Research Systems Inc,308.14,-0.34,-2.12,42.3
 TMUS,T-Mobile US Inc,158.27,-0.353,-1.71,39.7
 SYK,Stryker Corp,300.61,-0.354,-1.94,42.0
+WMB,Williams Companies Inc,68.64,-0.369,-1.59,47.0
 VRTX,Vertex Pharmaceuticals Inc,521.38,-0.372,-1.33,44.5
 PEG,Public Service Enterprise Group Inc,71.92,-0.382,-1.1,38.1
 DTE,DTE Energy Co,132.18,-0.398,-1.34,35.3
@@ -248,14 +249,13 @@ MU,Micron Technology Inc,756.75,-0.458,-7.6,51.6
 PWR,Quanta Services Inc,596.07,-0.471,-3.64,46.7
 CTSH,Cognizant Technology Solutions Corp,61.42,-0.475,-2.72,45.2
 SKYD,Skydance Corp,7.06,-0.478,-6.44,51.7
+CB,Chubb Ltd,356.23,-0.489,-1.84,37.1
 MCO,Moody's Corp,474.99,-0.489,-1.91,42.8
 EXPE,Expedia Group Inc,256.17,-0.497,-3.55,50.0
-CB,Chubb Ltd,356.23,-0.498,-1.89,36.8
 ITW,Illinois Tool Works Inc,274.45,-0.507,-1.51,40.7
 KEYS,Keysight Technologies Inc,295.84,-0.509,-5.88,50.0
 PGR,Progressive Corp,223.23,-0.512,-1.68,40.8
 DASH,DoorDash Inc,172.37,-0.52,-3.31,49.6
-WMB,Williams Companies Inc,68.64,-0.532,-2.31,45.7
 XYL,Xylem Inc,96.09,-0.561,-2.61,45.0
 GPC,Genuine Parts Co,121.91,-0.567,-1.51,47.5
 GDDY,GoDaddy Inc,102.85,-0.567,-3.24,48.1
@@ -317,8 +317,8 @@ BE,Bloom Energy Corp,175.94,-0.9,-16.55,44.1
 MDT,Medtronic Inc,91.3,-0.904,-4.66,37.3
 VST,Vistra Energy Corp,125.45,-0.91,-8.75,44.9
 INTC,Intel Corp,54.65,-0.911,-26.43,40.7
+GRMN,Garmin Ltd,275.48,-0.916,-2.45,42.6
 IQV,IQVIA Holdings Inc,255.74,-0.92,-2.99,45.1
-GRMN,Garmin Ltd,275.48,-0.93,-2.52,42.3
 KDP,Keurig Dr Pepper Inc,32.94,-0.93,-4.76,37.3
 JKHY,Jack Henry & Associates Inc,153.46,-0.931,-6.57,33.0
 CSX,CSX Corp,48.37,-0.935,-3.42,37.3
