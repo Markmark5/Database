@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "savedAt": "2026-12-11T15:58:59.790Z",
-    "savedAtLabel": "11 Dec 2026 15:58",
+    "savedAt": "2026-12-14T07:50:24.000Z",
+    "savedAtLabel": "14 Dec 2026 07:50",
     "source": "github-sync"
   },
   "scorecards": [
@@ -243702,6 +243702,832 @@
         "events": []
       },
       "entryPrice": 48.4
+    },
+    {
+      "id": "WVIA_2026_12_14",
+      "ticker": "WVIA",
+      "score": 59,
+      "company": "Winvia Entertainment PLC",
+      "verdict": "Hold and wait",
+      "date": "2026-12-14",
+      "rnsType": "Pre-FY TU",
+      "mode": "Q2",
+      "index": "AIM",
+      "signals": [
+        {
+          "pill": "DISPOSAL",
+          "type": "green",
+          "textHTML": "Romanian Online Gaming sold for €185.4m (c.£154.7m), 6.2x its FY25 EBITDA of £24.9m vs £23.7m book value; exits Romanian gaming taxes up ~50% to ~€100m in 2026",
+          "textPlain": "Romanian Online Gaming sold for €185.4m (c.£154.7m), 6.2x its FY25 EBITDA of £24.9m vs £23.7m book value; exits Romanian gaming taxes up ~50% to ~€100m in 2026"
+        },
+        {
+          "pill": "CASH",
+          "type": "green",
+          "textHTML": "Over £180m cash on completion, ~171p/share and ~62% of market cap; Board to consult shareholders on use, and a tender or special would lift per-share EPS",
+          "textPlain": "Over £180m cash on completion, ~171p/share and ~62% of market cap; Board to consult shareholders on use, and a tender or special would lift per-share EPS"
+        },
+        {
+          "pill": "FY26 GUIDE",
+          "type": "amber",
+          "textHTML": "On track for recently upgraded FY26 adjusted EBITDA (cons £39.1m, EPS 21.5p), repeating the 28 Sep raise with two weeks of the year left; no new FY26 information",
+          "textPlain": "On track for recently upgraded FY26 adjusted EBITDA (cons £39.1m, EPS 21.5p), repeating the 28 Sep raise with two weeks of the year left; no new FY26 information"
+        },
+        {
+          "pill": "FY27 RESET",
+          "type": "amber",
+          "textHTML": "FY27 consensus (28.2p EPS, £272.2m revenue) must be restated to continuing ops; revenue likely −55–65% and EPS −26% to +30% depending on use of the £180m cash",
+          "textPlain": "FY27 consensus (28.2p EPS, £272.2m revenue) must be restated to continuing ops; revenue likely −55–65% and EPS −26% to +30% depending on use of the £180m cash"
+        },
+        {
+          "pill": "HISTORY",
+          "type": "grey",
+          "textHTML": "Since IPO the FY25 'not less than £31m' guide was hit (£31.2m) and FY26 was raised in Sep, but the £2m/month Prize Draw run-rate slipped to 'by the end of Q4'",
+          "textPlain": "Since IPO the FY25 'not less than £31m' guide was hit (£31.2m) and FY26 was raised in Sep, but the £2m/month Prize Draw run-rate slipped to 'by the end of Q4'"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY26 EPS",
+          "val": "~flat",
+          "sub": "21.5p → 21.5p held",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 EPS",
+          "val": "na",
+          "sub": "28.2p → na",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY26 Revenue",
+          "val": "~flat",
+          "sub": "£227.6m → £227.6m held",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "−55–65%",
+          "sub": "£272.2m → £95–122m",
+          "color": "var(--red)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "−0.9%",
+          "style": "color:var(--red)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "+4.8%",
+          "style": "color:var(--green)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "—",
+          "style": "color:var(--amber)"
+        }
+      ],
+      "sparkLabel": "Year End: Dec 2026 · 41 weeks",
+      "sparkSVG": "<svg id=\"spark-WVIA\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-WVIA\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-12-14T07:50:24.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar 26",
+          "eps": 25.4,
+          "price": 245
+        },
+        {
+          "d": "06 Mar 26",
+          "eps": 25.4,
+          "price": 240
+        },
+        {
+          "d": "13 Mar 26",
+          "eps": 25.4,
+          "price": 225
+        },
+        {
+          "d": "20 Mar 26",
+          "eps": 25.4,
+          "price": 217.5
+        },
+        {
+          "d": "27 Mar 26",
+          "eps": 25.4,
+          "price": 215
+        },
+        {
+          "d": "03 Apr 26",
+          "eps": 25.4,
+          "price": 215
+        },
+        {
+          "d": "10 Apr 26",
+          "eps": 25.4,
+          "price": 225
+        },
+        {
+          "d": "17 Apr 26",
+          "eps": 25.4,
+          "price": 222.5
+        },
+        {
+          "d": "24 Apr 26",
+          "eps": 25.4,
+          "price": 220
+        },
+        {
+          "d": "08 May 26",
+          "eps": 25.4,
+          "price": 225
+        },
+        {
+          "d": "15 May 26",
+          "eps": 25.4,
+          "price": 225
+        },
+        {
+          "d": "22 May 26",
+          "eps": 22.9,
+          "price": 240
+        },
+        {
+          "d": "02 Jun 26",
+          "eps": 22.9,
+          "price": 266
+        },
+        {
+          "d": "05 Jun 26",
+          "eps": 22.9,
+          "price": 255
+        },
+        {
+          "d": "12 Jun 26",
+          "eps": 22.9,
+          "price": 242.5
+        },
+        {
+          "d": "19 Jun 26",
+          "eps": 22.9,
+          "price": 255
+        },
+        {
+          "d": "26 Jun 26",
+          "eps": 22.9,
+          "price": 245
+        },
+        {
+          "d": "03 Jul 26",
+          "eps": 22.9,
+          "price": 255
+        },
+        {
+          "d": "10 Jul 26",
+          "eps": 22.9,
+          "price": 255
+        },
+        {
+          "d": "17 Jul 26",
+          "eps": 22.9,
+          "price": 255
+        },
+        {
+          "d": "24 Jul 26",
+          "eps": 22.9,
+          "price": 255
+        },
+        {
+          "d": "31 Jul 26",
+          "eps": 22.9,
+          "price": 251
+        },
+        {
+          "d": "07 Aug 26",
+          "eps": 21.7,
+          "price": 240
+        },
+        {
+          "d": "14 Aug 26",
+          "eps": 21.7,
+          "price": 241
+        },
+        {
+          "d": "21 Aug 26",
+          "eps": 21.7,
+          "price": 240
+        },
+        {
+          "d": "28 Aug 26",
+          "eps": 21.7,
+          "price": 240
+        },
+        {
+          "d": "07 Sep 26",
+          "eps": 21.7,
+          "price": 235
+        },
+        {
+          "d": "11 Sep 26",
+          "eps": 21.7,
+          "price": 232.5
+        },
+        {
+          "d": "18 Sep 26",
+          "eps": 21.7,
+          "price": 232.5
+        },
+        {
+          "d": "25 Sep 26",
+          "eps": 21.7,
+          "price": 242
+        },
+        {
+          "d": "02 Oct 26",
+          "eps": 21.5,
+          "price": 285
+        },
+        {
+          "d": "09 Oct 26",
+          "eps": 21.5,
+          "price": 277.5
+        },
+        {
+          "d": "16 Oct 26",
+          "eps": 21.5,
+          "price": 275
+        },
+        {
+          "d": "23 Oct 26",
+          "eps": 21.5,
+          "price": 270
+        },
+        {
+          "d": "30 Oct 26",
+          "eps": 21.5,
+          "price": 297.5
+        },
+        {
+          "d": "06 Nov 26",
+          "eps": 21.5,
+          "price": 295
+        },
+        {
+          "d": "13 Nov 26",
+          "eps": 21.5,
+          "price": 290
+        },
+        {
+          "d": "20 Nov 26",
+          "eps": 21.5,
+          "price": 292.5
+        },
+        {
+          "d": "28 Nov 26",
+          "eps": 21.5,
+          "price": 290
+        },
+        {
+          "d": "04 Dec 26",
+          "eps": 21.5,
+          "price": 277.5
+        },
+        {
+          "d": "11 Dec 26",
+          "eps": 21.5,
+          "price": 290
+        }
+      ],
+      "calData": {
+        "beat": false,
+        "beatPhrase": "",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 290
+    },
+    {
+      "id": "TEK4_2026_12_14",
+      "ticker": "TEK4",
+      "score": 54,
+      "company": "Tek4 Group PLC",
+      "verdict": "Hold and wait",
+      "date": "2026-12-14",
+      "rnsType": "H1 Results",
+      "mode": "Q4",
+      "index": "AIM",
+      "signals": [
+        {
+          "pill": "ORDERS",
+          "type": "green",
+          "textHTML": "Firm FY27 machine orders of £11.8m (2.3x H1 machine revenue), £29.1m of orders for FY28–29, a £19.7m pipeline and £9.7m of customer deposits back the H2 ramp",
+          "textPlain": "Firm FY27 machine orders of £11.8m (2.3x H1 machine revenue), £29.1m of orders for FY28–29, a £19.7m pipeline and £9.7m of customer deposits back the H2 ramp"
+        },
+        {
+          "pill": "H1 DECLINE",
+          "type": "red",
+          "textHTML": "H1 revenue £8.45m (−17.6%, or −4.6% ex the £1.4m FY25 carry-over) and adjusted EPS 6.2p vs 9.9p, as new 8g GT and STEM launches back-loaded machine completions",
+          "textPlain": "H1 revenue £8.45m (−17.6%, or −4.6% ex the £1.4m FY25 carry-over) and adjusted EPS 6.2p vs 9.9p, as new 8g GT and STEM launches back-loaded machine completions"
+        },
+        {
+          "pill": "GUIDE",
+          "type": "amber",
+          "textHTML": "FY27 is seen in line with 'management expectations', unverifiable with no market consensus loaded; H2 must ship ~1.8x H1 revenue and deliver 60%+ of FY EPS",
+          "textPlain": "FY27 is seen in line with 'management expectations', unverifiable with no market consensus loaded; H2 must ship ~1.8x H1 revenue and deliver 60%+ of FY EPS"
+        },
+        {
+          "pill": "⛔ AUDIT",
+          "type": "red",
+          "textHTML": "Auditors gave a Disclaimer of Opinion on FY24–26 historical financial information, as inventory was never counted in unaudited years; comparatives affected",
+          "textPlain": "Auditors gave a Disclaimer of Opinion on FY24–26 historical financial information, as inventory was never counted in unaudited years; comparatives affected"
+        },
+        {
+          "pill": "RELATED",
+          "type": "grey",
+          "textHTML": "Factory leased from the CEO, a supplier one-third owned by him, and £640k of IPO contingent consideration paid to the CEO and spouse; £4.2m net cash, no debt",
+          "textPlain": "Factory leased from the CEO, a supplier one-third owned by him, and £640k of IPO contingent consideration paid to the CEO and spouse; £4.2m net cash, no debt"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY27 EPS",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY28 EPS",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY28 Revenue",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "—",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "—",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "—",
+          "style": "color:var(--amber)"
+        }
+      ],
+      "sparkLabel": "Year End: Mar 2027 · 7 weeks",
+      "sparkSVG": "<svg id=\"spark-TEK4\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-TEK4\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-12-14T07:50:24.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "30 Oct 26",
+          "eps": 0,
+          "price": 347.5
+        },
+        {
+          "d": "06 Nov 26",
+          "eps": 0,
+          "price": 335
+        },
+        {
+          "d": "13 Nov 26",
+          "eps": 0,
+          "price": 345
+        },
+        {
+          "d": "20 Nov 26",
+          "eps": 0,
+          "price": 335
+        },
+        {
+          "d": "28 Nov 26",
+          "eps": 0,
+          "price": 335
+        },
+        {
+          "d": "04 Dec 26",
+          "eps": 0,
+          "price": 335
+        },
+        {
+          "d": "11 Dec 26",
+          "eps": 0,
+          "price": 327.5
+        }
+      ],
+      "calData": {
+        "beat": false,
+        "beatPhrase": "",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 327.5
+    },
+    {
+      "id": "ALRT_2026_12_14",
+      "ticker": "ALRT",
+      "score": 53,
+      "company": "Defence Holdings PLC",
+      "verdict": "No coverage",
+      "date": "2026-12-14",
+      "rnsType": "H1 Results",
+      "mode": "Q4",
+      "index": "",
+      "signals": [
+        {
+          "pill": "REVENUE",
+          "type": "green",
+          "textHTML": "First revenue of £0.161m from the Project Strong MoD contract vs £nil; £65.7k remainder and £113.3k extension land in H2, with a second UK Government pilot live",
+          "textPlain": "First revenue of £0.161m from the Project Strong MoD contract vs £nil; £65.7k remainder and £113.3k extension land in H2, with a second UK Government pilot live"
+        },
+        {
+          "pill": "FOLLOW-ON",
+          "type": "amber",
+          "textHTML": "Strong follow-on worth more than £1.3m (mid-Jan 27 to Mar 28) is in advanced discussion but subject to contract, and is the only material forward revenue",
+          "textPlain": "Strong follow-on worth more than £1.3m (mid-Jan 27 to Mar 28) is in advanced discussion but subject to contract, and is the only material forward revenue"
+        },
+        {
+          "pill": "MARGIN",
+          "type": "red",
+          "textHTML": "Cost of sales of £172k exceeded revenue of £161k; the loss narrowed to £1.78m from £3.51m, but ~£2.7m annual admin dwarfs ~£0.34m of contracted FY27 revenue",
+          "textPlain": "Cost of sales of £172k exceeded revenue of £161k; the loss narrowed to £1.78m from £3.51m, but ~£2.7m annual admin dwarfs ~£0.34m of contracted FY27 revenue"
+        },
+        {
+          "pill": "FUNDING",
+          "type": "red",
+          "textHTML": "Cash of £3.88m after the £4m placing at 1p, but £2m is committed to the Defence Fund against £0.89m H1 burn; 600m warrants and 90.5m unsold ATM shares overhang",
+          "textPlain": "Cash of £3.88m after the £4m placing at 1p, but £2m is committed to the Defence Fund against £0.89m H1 burn; 600m warrants and 90.5m unsold ATM shares overhang"
+        },
+        {
+          "pill": "GOVERNANCE",
+          "type": "grey",
+          "textHTML": "CEO, CFO and CTO are Founding Principals of the Defence Fund taking a £2m cornerstone, with the CFO's firm as adviser; no consensus or TP exists to anchor the shares",
+          "textPlain": "CEO, CFO and CTO are Founding Principals of the Defence Fund taking a £2m cornerstone, with the CFO's firm as adviser; no consensus or TP exists to anchor the shares"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY27 EPS",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY28 EPS",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY28 Revenue",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "—",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "—",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "—",
+          "style": "color:var(--amber)"
+        }
+      ],
+      "sparkLabel": "Year End: Mar 2027 · 41 weeks",
+      "sparkSVG": "<svg id=\"spark-ALRT\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-ALRT\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-12-14T07:50:24.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar 26",
+          "eps": 0,
+          "price": 1.3
+        },
+        {
+          "d": "06 Mar 26",
+          "eps": 0,
+          "price": 1.2
+        },
+        {
+          "d": "13 Mar 26",
+          "eps": 0,
+          "price": 1.275
+        },
+        {
+          "d": "20 Mar 26",
+          "eps": 0,
+          "price": 1.13
+        },
+        {
+          "d": "27 Mar 26",
+          "eps": 0,
+          "price": 1.2
+        },
+        {
+          "d": "03 Apr 26",
+          "eps": 0,
+          "price": 1.195
+        },
+        {
+          "d": "10 Apr 26",
+          "eps": 0,
+          "price": 1.308
+        },
+        {
+          "d": "17 Apr 26",
+          "eps": 0,
+          "price": 1.22
+        },
+        {
+          "d": "24 Apr 26",
+          "eps": 0,
+          "price": 1.22
+        },
+        {
+          "d": "08 May 26",
+          "eps": 0,
+          "price": 1.1
+        },
+        {
+          "d": "15 May 26",
+          "eps": 0,
+          "price": 1.12
+        },
+        {
+          "d": "22 May 26",
+          "eps": 0,
+          "price": 1.1
+        },
+        {
+          "d": "02 Jun 26",
+          "eps": 0,
+          "price": 1.1
+        },
+        {
+          "d": "05 Jun 26",
+          "eps": 0,
+          "price": 1.05
+        },
+        {
+          "d": "12 Jun 26",
+          "eps": 0,
+          "price": 1.464
+        },
+        {
+          "d": "19 Jun 26",
+          "eps": 0,
+          "price": 1.56
+        },
+        {
+          "d": "26 Jun 26",
+          "eps": 0,
+          "price": 1.22
+        },
+        {
+          "d": "03 Jul 26",
+          "eps": 0,
+          "price": 1.26
+        },
+        {
+          "d": "10 Jul 26",
+          "eps": 0,
+          "price": 1.18
+        },
+        {
+          "d": "17 Jul 26",
+          "eps": 0,
+          "price": 1.2
+        },
+        {
+          "d": "24 Jul 26",
+          "eps": 0,
+          "price": 1.08
+        },
+        {
+          "d": "31 Jul 26",
+          "eps": 0,
+          "price": 1.09
+        },
+        {
+          "d": "07 Aug 26",
+          "eps": 0,
+          "price": 1.08
+        },
+        {
+          "d": "14 Aug 26",
+          "eps": 0,
+          "price": 1.03
+        },
+        {
+          "d": "21 Aug 26",
+          "eps": 0,
+          "price": 0.865
+        },
+        {
+          "d": "28 Aug 26",
+          "eps": 0,
+          "price": 0.8
+        },
+        {
+          "d": "07 Sep 26",
+          "eps": 0,
+          "price": 0.825
+        },
+        {
+          "d": "11 Sep 26",
+          "eps": 0,
+          "price": 0.925
+        },
+        {
+          "d": "18 Sep 26",
+          "eps": 0,
+          "price": 0.95
+        },
+        {
+          "d": "25 Sep 26",
+          "eps": 0,
+          "price": 0.875
+        },
+        {
+          "d": "02 Oct 26",
+          "eps": 0,
+          "price": 0.74
+        },
+        {
+          "d": "09 Oct 26",
+          "eps": 0,
+          "price": 0.7
+        },
+        {
+          "d": "16 Oct 26",
+          "eps": 0,
+          "price": 0.675
+        },
+        {
+          "d": "23 Oct 26",
+          "eps": 0,
+          "price": 0.65
+        },
+        {
+          "d": "30 Oct 26",
+          "eps": 0,
+          "price": 0.625
+        },
+        {
+          "d": "06 Nov 26",
+          "eps": 0,
+          "price": 0.599
+        },
+        {
+          "d": "13 Nov 26",
+          "eps": 0,
+          "price": 0.45
+        },
+        {
+          "d": "20 Nov 26",
+          "eps": 0,
+          "price": 0.45
+        },
+        {
+          "d": "28 Nov 26",
+          "eps": 0,
+          "price": 0.65
+        },
+        {
+          "d": "04 Dec 26",
+          "eps": 0,
+          "price": 0.8
+        },
+        {
+          "d": "11 Dec 26",
+          "eps": 0,
+          "price": 0.77
+        }
+      ],
+      "calData": {
+        "beat": false,
+        "beatPhrase": "",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 0.77
     }
   ],
   "scorecardIndex": [
