@@ -1,14 +1,14 @@
-# Calendar scrape - 2026-12-11
+# Calendar scrape - 2026-12-14
 
-**280 sources · 41 events staged for approval**
+**280 sources · 37 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 110 | read OK, upcoming events found |
-| EMPTY | 155 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
-| UNREADABLE | 2 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 12 | 401/403/429 - bot protection or login |
-| ERROR | 1 | timeout, DNS or server error |
+| CLEAN | 109 | read OK, upcoming events found |
+| EMPTY | 157 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
+| BLOCKED | 10 | 401/403/429 - bot protection or login |
+| ERROR | 3 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -39,7 +39,7 @@
 - Wise (WISE) - http 200, http - https://wise.com/owners/
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
-- Babcock (BAB) - http 200, http - https://www.babcockinternational.com/investors/financial-calendar/
+- Babcock (BAB) - http 200, browser - https://www.babcockinternational.com/investors/financial-calendar/
 - Bloomsbury (BMY) - http 200, http - https://www.bloomsbury-ir.co.uk/investor/i_dates.asp
 - Cerillion (CER) - http 200, http - https://www.cerillion.com/investors/financial-calendar/
 - CMC Markets (CMCX) - http 200, http - https://www.cmcmarkets.com/group/investors/financial-calendar
@@ -61,6 +61,7 @@
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
 - Next 15 (NFG) - http 200, http - https://www.next15.com/investors/financial-calendar/
 - On the Beach (OTB) - http 200, http - https://www.onthebeachgroupplc.com/investor-centre/financial-calendar
+- Peel Hunt (PEEL) - http 200, browser - https://www.peelhunt.com/investors/financial-calendar/
 - Personal Group (PGH) - http 200, browser - https://www.personalgroup.com/financial-calendar
 - QinetiQ (QQ.) - http 200, http - https://www.qinetiq.com/en/investors/financial-calendar
 - Ramsdens (RFX) - http 200, http - https://www.ramsdensplc.com/investor-relations/financial-calendar
@@ -85,6 +86,7 @@
 - Wynnstay (WYN) - http 200, http - https://www.wynnstayplc.co.uk/investor-relations/financial-calendar-and-events
 - XPS Pensions (XPS) - http 200, http - https://www.xpsgroup.com/investors/shareholder-information/investor-calendar/
 - ZIGUP (ZIG) - http 200, http - https://zigup.com/investors/financial-calendar/
+- Glencore (GLEN) - http 200, browser - https://www.glencore.com/investors/shareholder-centre/corporate-calendar/
 - Bytes Technology (BYIT) - http 200, http - https://www.bytesplc.com/investors/financial-calendar/
 - Alfa Financial Software (ALFA) - http 200, http - https://www.alfasystems.com/en-eu/investors/financial-calendar
 - AEP Plantations (AEP) - http 200, http - https://aepplantations.com/investors/notices-and-financial-calendar/
@@ -100,7 +102,6 @@
 - Cohort (CHRT) - http 200, http - https://www.cohortplc.com/investors/financial-calendar
 - Checkit (CKT) - http 200, http - https://www.checkit.net/investor-relations/financial-calendar
 - CLS (CLI) - http 200, http - https://clsholdings.com/investors/financial-calendar
-- Calnex Solutions (CLX) - http 200, http - https://investors.calnexsol.com/investors/financial-calendar/
 - CML Microsystems (CML) - http 200, http - https://www.cmlmicroplc.com/shareholder-information-2/
 - Coats (COA) - http 200, http - https://www.coats.com/en/investors/financial-calendar
 - Northcoders (CODE) - http 200, http - https://investors.northcodersgroup.com/investors/financial-calendar.asp
@@ -111,7 +112,6 @@
 - Diales (DIAL) - http 200, http - https://www.diales.com/en/investors/financial-calendar
 - DSW Capital (DSW) - http 200, browser - https://dswcapital.com/investors/financial-calendar/
 - Evoke (EVOK) - http 200, http - https://www.evokeplc.com/investors/shareholder-information/financial-calendar/
-- Gemfields Group (GEM) - http 200, http - https://www.gemfieldsgroup.com/investor-calendar/
 - Headlam Group (HEAD) - http 200, http - https://www.headlam.com/investors/financial-calendar/
 - Halfords (HFD) - http 200, http - https://www.halfordscompany.com/investor-hub/financial-calendar/
 - Hilton Food (HFG) - http 200, http - https://www.hiltonfoods.com/investors/financial-calendar/
@@ -120,6 +120,7 @@
 - Intercede (IGP) - http 200, http - https://ir.intercede.com/results-reports/
 - IQE (IQE) - http 200, http - https://www.iqep.com/investors/events/financial-calendar/
 - Ixico (IXI) - http 200, http - https://ixico.com/investors/investor-resources/financial-calendar
+- Judges Scientific (JDG) - http 200, http - https://www.judges.uk.com/financial-performance/financial-calendar.html
 - Strix (KETL) - http 200, http - https://www.strixplc.com/financial-calendar-strix.html
 - Kooth (KOO) - http 200, http - https://investors.kooth.com/financial-calendar/
 - LBG Media (LBG) - http 200, http - https://www.lbgmedia.co.uk/results-reports-presentations/financial-calendar.asp
@@ -155,6 +156,7 @@
 - THG (THG) - http 200, http - https://www.thg.com/investor-relations/financial-calendar
 - Team Internet Group (TIG) - http 200, http - https://teaminternet.com/investors/
 - Tullow Oil (TLW) - http 200, http - https://www.tullowoil.com/investors/events/
+- Taylor Maritime Investments (TMIP) - http 200, http - https://www.taylormaritime.com/investor-centre/financial-calendar/
 - Titon (TON) - http 200, http - https://www.titon.com/shareholder-information
 - Trainline (TRN) - http 200, http - https://www.trainlinegroup.com/investors/shareholder-centre/financial-calendar/
 - United Utilities (UU.) - http 200, http - https://www.unitedutilities.com/corporate/investors/financial-news/financial-calendar/
@@ -170,7 +172,6 @@
 
 ## UNREADABLE
 
-- Glencore (GLEN) - http 200, http - https://www.glencore.com/investors/shareholder-centre/corporate-calendar/
 - IG Design (IGR) - http 200, http - https://www.thedesigngroup.com/shareholder-calendar/
 
 ## BLOCKED
@@ -184,13 +185,13 @@
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
 - MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
-- Peel Hunt (PEEL) - http 403, chrome - https://www.peelhunt.com/investors/financial-calendar/
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
-- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
 
 ## ERROR
 
-- Judges Scientific (JDG) - http 500, browser - https://www.judges.uk.com/financial-performance/financial-calendar.html
+- Calnex Solutions (CLX) - http 522, browser - https://investors.calnexsol.com/investors/financial-calendar/
+- Distribution Finance Capital (DFCH) - http 522, browser - https://www.dfcapital-investors.com/reports-and-information/financial-calendar/
+- Virgin Wines UK (VINO) - http 522, browser - https://www.virginwinesplc.co.uk/investors/financial-calendar/
 
 ## Approved events not re-verified tonight
 
