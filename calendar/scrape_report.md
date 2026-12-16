@@ -1,14 +1,14 @@
 # Calendar scrape - 2026-12-16
 
-**280 sources · 37 events staged for approval**
+**280 sources · 40 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 111 | read OK, upcoming events found |
-| EMPTY | 156 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| CLEAN | 113 | read OK, upcoming events found |
+| EMPTY | 154 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 3 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 10 | 401/403/429 - bot protection or login |
-| ERROR | 0 | timeout, DNS or server error |
+| BLOCKED | 9 | 401/403/429 - bot protection or login |
+| ERROR | 1 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -46,7 +46,6 @@
 - Crown Agents Bank (CABP) - http 200, http - https://www.crownagentsbank.com/investors/corporate-reporting-and-regulatory-documents/#events
 - Elementis (ELM) - http 200, browser - https://www.elementis.com/investors/investor-information/financial-calendar/
 - Forterra (FORT) - http 200, http - https://www.forterra.co.uk/investors/financial-calendar/
-- FRP Advisory (FRP) - http 200, http - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - Hikma (HIK) - http 200, browser - https://www.hikma.com/investors/financial-calendar/
 - James Fisher (FSJ) - http 200, http - https://www.james-fisher.com/investors/results-centre/financial-calendar/
 - Kainos (KNOS) - http 200, http - https://www.kainos.com/investor-relations/regulatory-news-and-events
@@ -55,18 +54,18 @@
 - Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
 - Marston's (MARS) - http 200, http - https://www.marstonspubs.co.uk/investors/
 - MBH Corporation (MBH) - http 200, http - https://www.mbhplc.co.uk/investor-relations/
+- MHA (MHA) - http 200, browser - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Microlise (SAAS) - http 200, browser - https://www.microlise.com/investors/financial-calendar/
 - Mitie (MTO) - http 200, http - https://www.mitie.com/investors/financial-calendar/
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
 - Next 15 (NFG) - http 200, http - https://www.next15.com/investors/financial-calendar/
 - On the Beach (OTB) - http 200, http - https://www.onthebeachgroupplc.com/investor-centre/financial-calendar
-- Peel Hunt (PEEL) - http 200, chrome - https://www.peelhunt.com/investors/financial-calendar/
+- Peel Hunt (PEEL) - http 200, browser - https://www.peelhunt.com/investors/financial-calendar/
 - Personal Group (PGH) - http 200, browser - https://www.personalgroup.com/financial-calendar
 - QinetiQ (QQ.) - http 200, http - https://www.qinetiq.com/en/investors/financial-calendar
 - Ramsdens (RFX) - http 200, http - https://www.ramsdensplc.com/investor-relations/financial-calendar
 - Restore (RST) - http 200, browser - https://www.restoreplc.com/investors/financial-calendar/
 - Rolls-Royce (RR.) - http 200, http - https://www.rolls-royce.com/investors/financial-calendar.aspx
-- RWS (RWS) - http 200, http - https://www.rws.com/about/investors/financial-calendar/
 - Senior (SNR) - http 200, http - https://www.seniorplc.com/investors/financial-calendar.aspx
 - Serabi Gold (SRB) - http 200, http - https://www.serabigold.com/investors/corporate-calendar/
 - SigmaRoc (SRC) - http 200, http - https://www.sigmaroc.com/investors/financial-calendar
@@ -102,7 +101,6 @@
 - CLS (CLI) - http 200, http - https://clsholdings.com/investors/financial-calendar
 - Calnex Solutions (CLX) - http 200, http - https://investors.calnexsol.com/investors/financial-calendar/
 - CML Microsystems (CML) - http 200, http - https://www.cmlmicroplc.com/shareholder-information-2/
-- Coats (COA) - http 200, http - https://www.coats.com/en/investors/financial-calendar
 - Northcoders (CODE) - http 200, http - https://investors.northcodersgroup.com/investors/financial-calendar.asp
 - Chesnara plc · Life Insurance (CSN) - http 200, http - https://www.chesnara.co.uk/investors/financial-calendar
 - Christie (CTG) - http 200, http - https://www.christiegroup.com/investors/shareholder-information/financial-calendar
@@ -115,7 +113,7 @@
 - Headlam Group (HEAD) - http 200, http - https://www.headlam.com/investors/financial-calendar/
 - Halfords (HFD) - http 200, http - https://www.halfordscompany.com/investor-hub/financial-calendar/
 - Hilton Food (HFG) - http 200, http - https://www.hiltonfoods.com/investors/financial-calendar/
-- Hill & Smith (HILS) - http 200, http - https://hsgroup.com/investors/financial-calendar/
+- Hill & Smith (HILS) - http 200, browser - https://hsgroup.com/investors/financial-calendar/
 - Hunting (HTG) - http 200, http - https://huntingplc.com/investors/financial-calendar/
 - Intercede (IGP) - http 200, http - https://ir.intercede.com/results-reports/
 - IQE (IQE) - http 200, http - https://www.iqep.com/investors/events/financial-calendar/
@@ -160,7 +158,7 @@
 - Trainline (TRN) - http 200, http - https://www.trainlinegroup.com/investors/shareholder-centre/financial-calendar/
 - United Utilities (UU.) - http 200, http - https://www.unitedutilities.com/corporate/investors/financial-news/financial-calendar/
 - Victoria (VCP) - http 200, http - https://www.victoriaplc.com/financial-calendar/
-- Vertu Motors (VTU) - http 200, browser - https://investors.vertumotors.com/investors/
+- Vertu Motors (VTU) - http 200, http - https://investors.vertumotors.com/investors/
 - Vistry (VTY) - http 200, http - https://www.vistry.co.uk/investors/financial-calendar
 - Watkin Jones (WJG) - http 200, http - https://watkinjonesplc.com/investors/shareholder-centre/financial-calendar/
 - WPP (WPP) - http 200, browser - https://www.wpp.com/en/investors/calendar-and-events
@@ -180,13 +178,16 @@
 - BAE Systems (BA.) - http 403, chrome - https://investors.baesystems.com/financial-calendar
 - Princes Group (PEN) - http 401, chrome - https://princesgroupinvestors.com/financial-calendar/
 - Property Franchise Group (TPFG) - http 403, chrome - https://thepropertyfranchisegroup.co.uk/financial-calendar
-- Time Finance (TIME) - http 429, chrome - https://timefinance.com/financial-results-calendar/
 - AJ Bell (AJB) - http 403, chrome - https://www.ajbell.co.uk/group/investor-relations/financial-calendar
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
+- FRP Advisory (FRP) - http 403, chrome - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
-- MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
+
+## ERROR
+
+- Time Finance (TIME) - http None, chrome - https://timefinance.com/financial-results-calendar/
 
 ## Approved events not re-verified tonight
 
