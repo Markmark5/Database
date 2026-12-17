@@ -1,19 +1,19 @@
-# Calendar scrape - 2026-12-16
+# Calendar scrape - 2026-12-17
 
-**280 sources · 40 events staged for approval**
+**280 sources · 39 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 113 | read OK, upcoming events found |
-| EMPTY | 154 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
-| UNREADABLE | 3 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 9 | 401/403/429 - bot protection or login |
-| ERROR | 1 | timeout, DNS or server error |
+| CLEAN | 112 | read OK, upcoming events found |
+| EMPTY | 149 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| UNREADABLE | 6 | page loaded but little text (JS-rendered even in browser) |
+| BLOCKED | 11 | 401/403/429 - bot protection or login |
+| ERROR | 2 | timeout, DNS or server error |
 
 ## EMPTY
 
 - Brickability (BRCK) - http 200, http - https://brckgroup.com/investors/financial-timetable
-- Cake Box (CBOX) - http 200, http - https://cakeboxinvestors.com/investor-hub/financial-calendar/
+- Cake Box (CBOX) - http 202, browser - https://cakeboxinvestors.com/investor-hub/financial-calendar/
 - Castings (CGS) - http 200, http - https://castings.plc.uk/investors/financial-calendar/
 - XP Power (XPP) - http 200, http - https://corporate.xppower.com/investors/financial-calendar
 - discoverIE (DSCV) - http 200, browser - https://discoverieplc.com/investors/financial-calendar/default.aspx
@@ -25,7 +25,6 @@
 - Eurocell (ECEL) - http 200, http - https://investors.eurocell.co.uk/investors/financial-calendar/
 - GlobalData (DATA) - http 200, http - https://investors.globaldata.com/news-events-alerts/financial-calendar/
 - Made Tech (MTEC) - http 200, http - https://investors.madetech.com/share-information/
-- NIOX (NIOX) - http 200, http - https://investors.niox.com/investors/financial-calendar/
 - Plus500 (PLUS) - http 200, http - https://investors.plus500.com/Shareholder#financial-calendar
 - Raspberry Pi (RPI) - http 200, browser - https://investors.raspberrypi.com/financial-calendar
 - Tristel (TSTL) - http 200, http - https://investors.tristel.com/investor-hub/
@@ -54,7 +53,6 @@
 - Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
 - Marston's (MARS) - http 200, http - https://www.marstonspubs.co.uk/investors/
 - MBH Corporation (MBH) - http 200, http - https://www.mbhplc.co.uk/investor-relations/
-- MHA (MHA) - http 200, browser - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Microlise (SAAS) - http 200, browser - https://www.microlise.com/investors/financial-calendar/
 - Mitie (MTO) - http 200, http - https://www.mitie.com/investors/financial-calendar/
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
@@ -83,9 +81,9 @@
 - Wynnstay (WYN) - http 200, http - https://www.wynnstayplc.co.uk/investor-relations/financial-calendar-and-events
 - XPS Pensions (XPS) - http 200, http - https://www.xpsgroup.com/investors/shareholder-information/investor-calendar/
 - ZIGUP (ZIG) - http 200, http - https://zigup.com/investors/financial-calendar/
+- Glencore (GLEN) - http 200, browser - https://www.glencore.com/investors/shareholder-centre/corporate-calendar/
 - Bytes Technology (BYIT) - http 200, http - https://www.bytesplc.com/investors/financial-calendar/
 - Alfa Financial Software (ALFA) - http 200, http - https://www.alfasystems.com/en-eu/investors/financial-calendar
-- AEP Plantations (AEP) - http 200, http - https://aepplantations.com/investors/notices-and-financial-calendar/
 - Advanced Medical Solutions Group (AMS) - http 200, http - https://admedsol.com/investor-relations/shareholder-information/financial-calendar/
 - ASOS (ASC) - http 200, http - https://www.asosplc.com/investors/shareholder-centre/shareholder-information/
 - Avation (AVAP) - http 200, http - https://www.avation.net/results.html
@@ -106,8 +104,6 @@
 - Christie (CTG) - http 200, http - https://www.christiegroup.com/investors/shareholder-information/financial-calendar
 - Ceres Power (CWR) - http 200, http - https://www.ceres.tech/investors/financial-calendar/
 - Dialight (DIA) - http 200, http - https://www.dialight.com/ir/shareholder-information/
-- Diales (DIAL) - http 200, http - https://www.diales.com/en/investors/financial-calendar
-- DSW Capital (DSW) - http 200, browser - https://dswcapital.com/investors/financial-calendar/
 - Evoke (EVOK) - http 200, http - https://www.evokeplc.com/investors/shareholder-information/financial-calendar/
 - Gemfields Group (GEM) - http 200, http - https://www.gemfieldsgroup.com/investor-calendar/
 - Headlam Group (HEAD) - http 200, http - https://www.headlam.com/investors/financial-calendar/
@@ -140,7 +136,6 @@
 - Rosebank Industries (ROSE) - http 200, http - https://www.rosebankindustries.com/investors/shareholder-resources/financial-calendar/
 - Severfield (SFR) - http 200, http - https://www.severfield.com/calendar
 - WH Smith (SMWH) - http 200, browser - https://www.whsmithplc.co.uk/investors/financial-calendar
-- Smiths News (SNWS) - http 200, http - https://smithsnews.co.uk/investor-zone/investors/key-dates/
 - Inspecs (SPEC) - http 200, browser - https://www.inspecs.com/investors/financial-calendar/
 - Spirax (SPX) - http 200, browser - https://www.spiraxgroup.com/en/investors/investment-case/events-calendar
 - Serica Energy (SQZ) - http 200, http - https://www.serica-energy.com/investors/financial-calendar/
@@ -169,9 +164,12 @@
 
 ## UNREADABLE
 
+- NIOX (NIOX) - http 202, browser - https://investors.niox.com/investors/financial-calendar/
 - Volution (FAN) - http 200, http - https://www.volutiongroupplc.com/investors/financial-calendar
-- Glencore (GLEN) - http 200, http - https://www.glencore.com/investors/shareholder-centre/corporate-calendar/
+- AEP Plantations (AEP) - http 202, browser - https://aepplantations.com/investors/notices-and-financial-calendar/
+- DSW Capital (DSW) - http 202, browser - https://dswcapital.com/investors/financial-calendar/
 - IG Design (IGR) - http 200, http - https://www.thedesigngroup.com/shareholder-calendar/
+- Smiths News (SNWS) - http 202, browser - https://smithsnews.co.uk/investor-zone/investors/key-dates/
 
 ## BLOCKED
 
@@ -183,11 +181,14 @@
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
 - FRP Advisory (FRP) - http 403, chrome - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
+- MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
+- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
 
 ## ERROR
 
 - Time Finance (TIME) - http None, chrome - https://timefinance.com/financial-results-calendar/
+- Diales (DIAL) - http 500, browser - https://www.diales.com/en/investors/financial-calendar
 
 ## Approved events not re-verified tonight
 
