@@ -1,13 +1,13 @@
 # Calendar scrape - 2026-12-18
 
-**280 sources · 44 events staged for approval**
+**280 sources · 41 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
 | CLEAN | 114 | read OK, upcoming events found |
-| EMPTY | 155 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| EMPTY | 154 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 2 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 8 | 401/403/429 - bot protection or login |
+| BLOCKED | 9 | 401/403/429 - bot protection or login |
 | ERROR | 1 | timeout, DNS or server error |
 
 ## EMPTY
@@ -36,7 +36,6 @@
 - Sanderson Design (SDG) - http 200, http - https://sandersondesign.group/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
 - System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
-- Property Franchise Group (TPFG) - http 200, browser - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Wise (WISE) - http 200, http - https://wise.com/owners/
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
@@ -56,7 +55,6 @@
 - Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
 - Marston's (MARS) - http 200, http - https://www.marstonspubs.co.uk/investors/
 - MBH Corporation (MBH) - http 200, http - https://www.mbhplc.co.uk/investor-relations/
-- MHA (MHA) - http 200, browser - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Microlise (SAAS) - http 200, browser - https://www.microlise.com/investors/financial-calendar/
 - Mitie (MTO) - http 200, http - https://www.mitie.com/investors/financial-calendar/
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
@@ -85,6 +83,7 @@
 - Wynnstay (WYN) - http 200, http - https://www.wynnstayplc.co.uk/investor-relations/financial-calendar-and-events
 - XPS Pensions (XPS) - http 200, http - https://www.xpsgroup.com/investors/shareholder-information/investor-calendar/
 - ZIGUP (ZIG) - http 200, http - https://zigup.com/investors/financial-calendar/
+- Glencore (GLEN) - http 200, browser - https://www.glencore.com/investors/shareholder-centre/corporate-calendar/
 - Bytes Technology (BYIT) - http 200, http - https://www.bytesplc.com/investors/financial-calendar/
 - Alfa Financial Software (ALFA) - http 200, http - https://www.alfasystems.com/en-eu/investors/financial-calendar
 - AEP Plantations (AEP) - http 200, http - https://aepplantations.com/investors/notices-and-financial-calendar/
@@ -177,12 +176,13 @@
 
 - BAE Systems (BA.) - http 403, chrome - https://investors.baesystems.com/financial-calendar
 - Princes Group (PEN) - http 401, chrome - https://princesgroupinvestors.com/financial-calendar/
+- Property Franchise Group (TPFG) - http 403, chrome - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - AJ Bell (AJB) - http 403, chrome - https://www.ajbell.co.uk/group/investor-relations/financial-calendar
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
+- MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
-- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
 
 ## ERROR
 
