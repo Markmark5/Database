@@ -53,7 +53,7 @@ DIS,Walt Disney Co (The),129.12,1.21,8.55,60.2
 FFIV,F5 Inc,453.9,1.203,19.57,73.3
 UDR,UDR Inc,37.07,1.197,3.67,59.6
 GE,GE Aerospace,339.44,1.179,5.72,55.0
-SBAC,SBA Communications Corp,188.195,1.172,3.66,59.9
+SBAC,SBA Communications Corp,188.2,1.172,3.67,59.9
 REGN,Regeneron Pharmaceuticals Inc,1029.9,1.143,11.72,62.1
 SKYD,Skydance Corp,8.35,1.142,12.76,67.8
 PWR,Quanta Services Inc,658.01,1.126,7.69,57.7
@@ -67,6 +67,7 @@ VTR,Ventas Inc,89.71,1.048,2.73,56.0
 NDAQ,NASDAQ OMX Group Inc (The),112.26,1.038,6.33,58.7
 P,Everpure Inc,133.66,1.037,14.63,65.4
 PG,Procter & Gamble Co,174.28,1.011,4.49,59.1
+DOC,Healthpeak Properties Inc,20.27,0.99,3.66,55.6
 VMRK,Vivmark Residential,65.72,0.99,2.87,54.9
 WDC,Western Digital Corp,365.1,0.985,11.67,59.8
 AMGN,Amgen Inc,475.54,0.982,4.27,56.1
@@ -87,7 +88,6 @@ HII,Huntington Ingalls Industries Inc,308.5,0.884,5.18,56.3
 KEYS,Keysight Technologies Inc,332.78,0.876,8.13,63.6
 RTX,RTX Corp,201.7,0.855,2.61,53.1
 CBOE,Cboe Global Markets Inc,370.69,0.854,6.39,55.1
-DOC,Healthpeak Properties Inc,20.27,0.852,3.14,54.2
 V,Visa Inc,428.21,0.836,2.73,54.4
 YUM,YUM Brands Inc,165.65,0.835,4.02,53.5
 WMB,Williams Companies Inc,72.11,0.822,3.56,57.5
@@ -184,6 +184,7 @@ ARES,Ares Management Corp,128.29,0.223,1.39,49.7
 BDX,"Becton, Dickinson and Co",207.93,0.218,1.11,47.8
 O,Realty Income Corp,58.14,0.217,0.67,46.3
 AME,Ametek Inc,240.0,0.21,0.71,55.0
+OMC,Omnicom Group Inc,86.29,0.208,1.24,45.5
 BAX,Baxter International Inc,25.75,0.188,0.62,49.6
 SBUX,Starbucks Corp,104.88,0.183,0.92,48.8
 ORCL,Oracle Corp,120.46,0.156,1.77,59.3
@@ -204,7 +205,6 @@ ILMN,Illumina Inc,233.47,0.082,1.07,59.9
 WM,Waste Management Inc,236.37,0.07,0.27,45.2
 ROP,Roper Technologies Inc,455.39,0.061,0.52,44.1
 ALLE,Allegion PLC,181.35,0.06,0.44,44.9
-OMC,Omnicom Group Inc,86.29,0.053,0.32,43.0
 VMC,Vulcan Materials Co,276.44,0.049,0.26,46.4
 LOW,Lowe's Cos Inc,218.2,0.045,0.34,42.4
 HPQ,HP Inc,29.85,0.032,0.18,51.9
@@ -271,6 +271,7 @@ VRT,Vertiv Holdings Co,191.81,-0.333,-3.62,51.7
 NFLX,Netflix Inc,61.53,-0.338,-2.18,52.4
 WMT,Walmart Inc,121.78,-0.342,-1.4,42.9
 MNST,Monster Beverage Corp,44.3,-0.344,-1.3,52.1
+PCAR,PACCAR Inc,103.61,-0.351,-1.04,46.2
 ROK,Rockwell Automat Inc,398.15,-0.351,-1.98,51.8
 DELL,Dell Technologies Inc,354.25,-0.386,-8.1,51.9
 XEL,Xcel Energy Inc,77.96,-0.394,-1.15,45.2
@@ -353,7 +354,6 @@ MCO,Moody's Corp,471.27,-0.893,-2.99,44.7
 COO,Cooper Companies Inc,58.03,-0.898,-3.45,42.6
 FDS,Factset Research Systems Inc,303.49,-0.91,-4.35,44.2
 NVDA,NVIDIA Corp,141.22,-0.91,-18.8,46.1
-PCAR,PACCAR Inc,103.61,-0.914,-2.73,41.3
 PYPL,PayPal Holdings Inc,55.37,-0.917,-2.84,46.4
 GILD,Gilead Sciences Inc,156.56,-0.922,-4.6,36.1
 KMB,Kimberly Clark Corp,102.83,-0.923,-2.94,41.0
@@ -380,11 +380,11 @@ CTSH,Cognizant Technology Solutions Corp,59.71,-1.024,-5.61,43.5
 AEP,American Electric Power Company,124.0,-1.026,-2.05,45.6
 KDP,Keurig Dr Pepper Inc,33.32,-1.026,-4.19,43.7
 INTU,Intuit Inc,277.76,-1.035,-10.34,41.9
+ALB,Albemarle Corp,81.28,-1.036,-8.73,44.5
 UNH,UnitedHealth Group Inc,347.28,-1.037,-7.95,42.8
 BAC,Bank of America Corp,46.56,-1.045,-4.93,44.8
 NOW,ServiceNow Inc,79.49,-1.049,-26.38,33.3
 NSC,Norfolk Southern Corp,317.45,-1.053,-2.88,43.9
-ALB,Albemarle Corp,81.28,-1.06,-8.81,44.1
 FIS,Fidelity National Information Services Inc,24.19,-1.066,-18.41,39.1
 DVN,Devon Energy Corp,40.93,-1.076,-9.22,41.3
 APTV,Aptiv PLC,36.25,-1.091,-9.27,43.8
@@ -399,6 +399,7 @@ DE,Deere & Co,622.73,-1.155,-3.88,43.8
 TRV,Travelers Companies Inc (The ),380.27,-1.157,-3.31,40.9
 CNC,Centene Corp,62.35,-1.163,-6.93,45.6
 COIN,Coinbase Global Inc,93.67,-1.183,-28.24,38.4
+IFF,International Flavors & Fragrances Inc,79.3,-1.188,-6.82,40.5
 SYK,Stryker Corp,290.35,-1.188,-5.7,36.5
 ALGN,Align Technology Inc,144.48,-1.191,-7.02,38.2
 LIN,Linde PLC,494.15,-1.204,-3.06,38.8
@@ -408,7 +409,6 @@ COP,ConocoPhillips,129.81,-1.249,-6.13,43.5
 FANG,Diamondback Energy Inc,169.85,-1.249,-8.4,40.8
 XOM,ExxonMobil Holdings Corp,154.31,-1.249,-7.4,42.2
 WY,Weyerhaeuser Co,18.98,-1.253,-4.62,37.6
-IFF,International Flavors & Fragrances Inc,79.3,-1.266,-7.28,39.0
 HAL,Halliburton Co,29.4,-1.27,-8.32,43.6
 BA,Boeing Co (The),156.34,-1.275,-8.88,39.9
 EVRG,Evergy Inc,81.52,-1.275,-3.91,34.5
@@ -446,6 +446,7 @@ PNW,Pinnacle West Capital Corp,98.59,-1.505,-4.18,39.4
 WSM,Williams Sonoma Inc,182.16,-1.518,-20.4,30.8
 AMP,Ameriprise Financial Inc,470.05,-1.539,-5.01,39.7
 ADBE,Adobe Inc,205.09,-1.583,-12.16,37.6
+HBAN,Huntington Bancshares Inc,13.23,-1.591,-10.36,38.2
 SW,Smurfit WestRock PLC,38.15,-1.591,-7.24,41.1
 PRU,Prudential Financial Inc,107.65,-1.607,-7.22,36.0
 STT,State Street Corp,154.68,-1.609,-6.51,39.8
@@ -462,7 +463,6 @@ AMCR,Amcor PLC,40.55,-1.707,-7.45,33.9
 CRM,Salesforce.com Inc,157.66,-1.721,-24.07,24.3
 UBER,Uber Technologies Inc,59.83,-1.729,-9.81,35.2
 DOW,Dow Inc,25.62,-1.735,-14.31,30.3
-HBAN,Huntington Bancshares Inc,13.23,-1.741,-11.4,35.1
 CF,CF Industries Holdings Inc,108.95,-1.749,-6.87,38.9
 AIG,American International Group Inc,74.48,-1.756,-5.96,38.2
 TROW,T Rowe Price Group Inc,94.13,-1.756,-7.84,36.2
