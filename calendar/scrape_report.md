@@ -1,13 +1,13 @@
-# Calendar scrape - 2026-12-18
+# Calendar scrape - 2026-12-21
 
-**280 sources · 41 events staged for approval**
+**280 sources · 44 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 114 | read OK, upcoming events found |
-| EMPTY | 154 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
-| UNREADABLE | 2 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 9 | 401/403/429 - bot protection or login |
+| CLEAN | 117 | read OK, upcoming events found |
+| EMPTY | 151 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
+| BLOCKED | 10 | 401/403/429 - bot protection or login |
 | ERROR | 1 | timeout, DNS or server error |
 
 ## EMPTY
@@ -36,7 +36,6 @@
 - Sanderson Design (SDG) - http 200, http - https://sandersondesign.group/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
 - System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
-- Wise (WISE) - http 200, http - https://wise.com/owners/
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
 - Ashtead Technology (AT.) - http 200, browser - https://www.ashtead-technology.com/investors/financial-calendar/
@@ -45,11 +44,9 @@
 - Cerillion (CER) - http 200, http - https://www.cerillion.com/investors/financial-calendar/
 - CMC Markets (CMCX) - http 200, browser - https://www.cmcmarkets.com/group/investors/financial-calendar
 - Crown Agents Bank (CABP) - http 200, http - https://www.crownagentsbank.com/investors/corporate-reporting-and-regulatory-documents/#events
-- Elementis (ELM) - http 200, browser - https://www.elementis.com/investors/investor-information/financial-calendar/
 - Forterra (FORT) - http 200, http - https://www.forterra.co.uk/investors/financial-calendar/
 - FRP Advisory (FRP) - http 200, http - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - James Fisher (FSJ) - http 200, http - https://www.james-fisher.com/investors/results-centre/financial-calendar/
-- Kainos (KNOS) - http 200, http - https://www.kainos.com/investor-relations/regulatory-news-and-events
 - Keystone Law (KEYS) - http 200, http - https://www.keystonelaw-ir.co.uk/content/investors/financial-calendar.asp
 - Knights (KGH) - http 200, http - https://www.knightsplc.com/company/investors/financial-calendar/
 - Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
@@ -170,7 +167,6 @@
 ## UNREADABLE
 
 - Volution (FAN) - http 200, http - https://www.volutiongroupplc.com/investors/financial-calendar
-- IG Design (IGR) - http 200, http - https://www.thedesigngroup.com/shareholder-calendar/
 
 ## BLOCKED
 
@@ -183,6 +179,7 @@
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
 - MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
+- IG Design (IGR) - http 403, chrome - https://www.thedesigngroup.com/shareholder-calendar/
 
 ## ERROR
 
