@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "savedAt": "2026-12-21T07:16:53.000Z",
-    "savedAtLabel": "21 Dec 2026 07:16",
+    "savedAt": "2026-12-22T07:24:31.000Z",
+    "savedAtLabel": "22 Dec 2026 07:30",
     "source": "github-sync"
   },
   "scorecards": [
@@ -247732,6 +247732,1027 @@
         ]
       },
       "entryPrice": 66
+    },
+    {
+      "id": "LIKE_2026_12_22",
+      "ticker": "LIKE",
+      "score": 66,
+      "company": "Likewise Group PLC",
+      "verdict": "Modest upgrades",
+      "date": "2026-12-22",
+      "rnsType": "Pre-FY TU",
+      "mode": "Q2",
+      "index": "AIM All-Share",
+      "signals": [
+        {
+          "pill": "GUIDANCE",
+          "type": "green",
+          "textHTML": "FY26 PBT floor of <span class=\"val-up\">not less than £6m</span> reiterated, matching £6.0m consensus; repeated verbatim from 3 Nov with the 'materially ahead' wording now dropped from the statement",
+          "textPlain": "FY26 PBT floor of not less than £6m reiterated, matching £6.0m consensus; repeated verbatim from 3 Nov with the 'materially ahead' wording now dropped from the statement"
+        },
+        {
+          "pill": "REVENUE",
+          "type": "green",
+          "textHTML": "FY26 revenue <span class=\"val-up\">c.£203m</span> beats £200.1m consensus by <span class=\"val-up\">1.4%</span>, up about 25% YoY; Q4 to date is running <span class=\"val-up\">+40.3%</span>, even before any acquired Headlam revenue is included",
+          "textPlain": "FY26 revenue c.£203m beats £200.1m consensus by 1.4%, up about 25% YoY; Q4 to date is running +40.3%, even before any acquired Headlam revenue is included"
+        },
+        {
+          "pill": "H2 MOMENTUM",
+          "type": "green",
+          "textHTML": "H2 revenue implied at £113.1m, <span class=\"val-up\">+32.9%</span> vs last H2's +7.7%, a <span class=\"val-up\">+25.2pp</span> acceleration; the £6m PBT floor implies H2 underlying profit at least doubling year on year",
+          "textPlain": "H2 revenue implied at £113.1m, +32.9% vs last H2's +7.7%, a +25.2pp acceleration; the £6m PBT floor implies H2 underlying profit at least doubling year on year"
+        },
+        {
+          "pill": "HISTORY",
+          "type": "grey",
+          "textHTML": "Record 4 hit, 1 raised, 0 missed since 2022; FY26 raised twice (28 Sep, 3 Nov) but today only repeats the £6m floor, so nothing new for profit forecasts",
+          "textPlain": "Record 4 hit, 1 raised, 0 missed since 2022; FY26 raised twice (28 Sep, 3 Nov) but today only repeats the £6m floor, so nothing new for profit forecasts"
+        },
+        {
+          "pill": "FY27 RISK",
+          "type": "amber",
+          "textHTML": "FY27 unguided: Coleshill exit and stock agency end in Q2 2027, plus POS refurbishment and Manchester hub costs; <span class=\"val-fl\">29.5x</span> FY26e P/E needs FY27 delivery to hold",
+          "textPlain": "FY27 unguided: Coleshill exit and stock agency end in Q2 2027, plus POS refurbishment and Manchester hub costs; 29.5x FY26e P/E needs FY27 delivery to hold"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY26 EPS",
+          "val": "+1–3%",
+          "sub": "1.5p → 1.52–1.55p",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY27 EPS",
+          "val": "+1–3%",
+          "sub": "1.7p → 1.72–1.75p",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY26 Revenue",
+          "val": "+1–2%",
+          "sub": "£200.1m → £202–204m",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "+1–3%",
+          "sub": "£230.2m → £232–237m",
+          "color": "var(--green)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "+15.4%",
+          "style": "color:var(--green)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "+5.0%",
+          "style": "color:var(--green)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "—",
+          "style": "color:var(--amber)"
+        }
+      ],
+      "sparkLabel": "Year End: Dec 2026 · 42 weeks",
+      "sparkSVG": "<svg id=\"spark-LIKE\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-LIKE\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV H2",
+          "mark": "🔥",
+          "dev": "+25.2pp",
+          "state": "pos"
+        },
+        {
+          "lbl": "EPS H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "✓",
+          "dev": "",
+          "state": "pos"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "✓",
+          "dev": "",
+          "state": "pos"
+        }
+      ],
+      "importedAt": "2026-12-22T07:24:31.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar",
+          "eps": 0.9,
+          "price": 24.5
+        },
+        {
+          "d": "06 Mar",
+          "eps": 0.9,
+          "price": 24
+        },
+        {
+          "d": "13 Mar",
+          "eps": 0.9,
+          "price": 22.5
+        },
+        {
+          "d": "20 Mar",
+          "eps": 0.9,
+          "price": 21.5
+        },
+        {
+          "d": "27 Mar",
+          "eps": 0.9,
+          "price": 21.2
+        },
+        {
+          "d": "03 Apr",
+          "eps": 0.9,
+          "price": 20.5
+        },
+        {
+          "d": "10 Apr",
+          "eps": 0.9,
+          "price": 21.5
+        },
+        {
+          "d": "17 Apr",
+          "eps": 0.9,
+          "price": 22.5
+        },
+        {
+          "d": "24 Apr",
+          "eps": 0.9,
+          "price": 25
+        },
+        {
+          "d": "08 May",
+          "eps": 1.2,
+          "price": 25.25
+        },
+        {
+          "d": "15 May",
+          "eps": 1.2,
+          "price": 24.5
+        },
+        {
+          "d": "22 May",
+          "eps": 1.2,
+          "price": 25
+        },
+        {
+          "d": "02 Jun",
+          "eps": 1.2,
+          "price": 26.2
+        },
+        {
+          "d": "05 Jun",
+          "eps": 1.2,
+          "price": 27.25
+        },
+        {
+          "d": "12 Jun",
+          "eps": 1.2,
+          "price": 27.25
+        },
+        {
+          "d": "19 Jun",
+          "eps": 1.2,
+          "price": 31
+        },
+        {
+          "d": "26 Jun",
+          "eps": 1.2,
+          "price": 30
+        },
+        {
+          "d": "03 Jul",
+          "eps": 1.2,
+          "price": 29.5
+        },
+        {
+          "d": "10 Jul",
+          "eps": 1.2,
+          "price": 29.5
+        },
+        {
+          "d": "17 Jul",
+          "eps": 1.2,
+          "price": 31.25
+        },
+        {
+          "d": "24 Jul",
+          "eps": 1.2,
+          "price": 34.25
+        },
+        {
+          "d": "31 Jul",
+          "eps": 1.3,
+          "price": 32.75
+        },
+        {
+          "d": "07 Aug",
+          "eps": 1.3,
+          "price": 29.25
+        },
+        {
+          "d": "14 Aug",
+          "eps": 1.3,
+          "price": 30
+        },
+        {
+          "d": "21 Aug",
+          "eps": 1.3,
+          "price": 30.5
+        },
+        {
+          "d": "28 Aug",
+          "eps": 1.3,
+          "price": 31.5
+        },
+        {
+          "d": "07 Sep",
+          "eps": 1.3,
+          "price": 37
+        },
+        {
+          "d": "11 Sep",
+          "eps": 1.3,
+          "price": 33.75
+        },
+        {
+          "d": "18 Sep",
+          "eps": 1.3,
+          "price": 34.25
+        },
+        {
+          "d": "25 Sep",
+          "eps": 1.3,
+          "price": 33.9
+        },
+        {
+          "d": "02 Oct",
+          "eps": 1.3,
+          "price": 34.5
+        },
+        {
+          "d": "09 Oct",
+          "eps": 1.3,
+          "price": 43
+        },
+        {
+          "d": "16 Oct",
+          "eps": 1.3,
+          "price": 41.8
+        },
+        {
+          "d": "23 Oct",
+          "eps": 1.3,
+          "price": 41.5
+        },
+        {
+          "d": "30 Oct",
+          "eps": 1.3,
+          "price": 41
+        },
+        {
+          "d": "06 Nov",
+          "eps": 1.5,
+          "price": 44.5
+        },
+        {
+          "d": "13 Nov",
+          "eps": 1.5,
+          "price": 45.25
+        },
+        {
+          "d": "20 Nov",
+          "eps": 1.5,
+          "price": 45
+        },
+        {
+          "d": "28 Nov",
+          "eps": 1.5,
+          "price": 45
+        },
+        {
+          "d": "04 Dec",
+          "eps": 1.5,
+          "price": 43
+        },
+        {
+          "d": "11 Dec",
+          "eps": 1.5,
+          "price": 42.5
+        },
+        {
+          "d": "18 Dec",
+          "eps": 1.5,
+          "price": 43.7
+        }
+      ],
+      "calData": {
+        "beat": true,
+        "beatPhrase": "not less than £6 million",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 44.2
+    },
+    {
+      "id": "AVCT_2026_12_22",
+      "ticker": "AVCT",
+      "score": 56,
+      "company": "Avacta Group PLC",
+      "verdict": "Hold and wait",
+      "date": "2026-12-22",
+      "rnsType": "Pre-FY TU",
+      "mode": "Q2",
+      "index": "AIM 100",
+      "signals": [
+        {
+          "pill": "CLINICAL",
+          "type": "green",
+          "textHTML": "FOCUS-01 ahead of schedule at <span class=\"val-up\">Dose Level 8</span>; AVA6103 safety, PK and biopsy data pulled forward to early January 2027, with efficacy data due in H1 2027",
+          "textPlain": "FOCUS-01 ahead of schedule at Dose Level 8; AVA6103 safety, PK and biopsy data pulled forward to early January 2027, with efficacy data due in H1 2027"
+        },
+        {
+          "pill": "FDA PILOT",
+          "type": "green",
+          "textHTML": "AVA6207 dual-payload PDC selected for the FDA TrialBlazer Expedited IND pilot, <span class=\"val-up\">1 of 9</span> sponsors from 100+ applicants; IND filing timeline due during H1 2027",
+          "textPlain": "AVA6207 dual-payload PDC selected for the FDA TrialBlazer Expedited IND pilot, 1 of 9 sponsors from 100+ applicants; IND filing timeline due during H1 2027"
+        },
+        {
+          "pill": "FUNDING",
+          "type": "red",
+          "textHTML": "Cash runway only into <span class=\"val-dn\">Q2 2027</span> after the £12.5m October placing, the fifth raise in 15 months; no year-end cash figure, unlike January's £16.9m disclosure",
+          "textPlain": "Cash runway only into Q2 2027 after the £12.5m October placing, the fifth raise in 15 months; no year-end cash figure, unlike January's £16.9m disclosure"
+        },
+        {
+          "pill": "HISTORY",
+          "type": "grey",
+          "textHTML": "H1 26 interims flagged a <span class=\"val-dn\">going-concern material uncertainty</span>, not mentioned today; clinical milestones since 2025 were all hit or beaten, but partnering is still pending",
+          "textPlain": "H1 26 interims flagged a going-concern material uncertainty, not mentioned today; clinical milestones since 2025 were all hit or beaten, but partnering is still pending"
+        },
+        {
+          "pill": "ESTIMATES",
+          "type": "amber",
+          "textHTML": "No financial guidance, so FY26 loss of <span class=\"val-fl\">7.2p</span> and FY27 loss of 2.6p hold; consensus TP 91p implies +79%, but the price is discounting further equity dilution",
+          "textPlain": "No financial guidance, so FY26 loss of 7.2p and FY27 loss of 2.6p hold; consensus TP 91p implies +79%, but the price is discounting further equity dilution"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY26 EPS",
+          "val": "~flat",
+          "sub": "−7.2p → −7.2p held",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 EPS",
+          "val": "~flat",
+          "sub": "−2.6p → −2.6p held",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY26 Revenue",
+          "val": "na",
+          "sub": "£0.0m → na",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "na",
+          "sub": "£0.0m → na",
+          "color": "var(--amber)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "loss +0.3p",
+          "style": "color:var(--red)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "—",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "−3.2%",
+          "style": "color:var(--red)"
+        }
+      ],
+      "sparkLabel": "Year End: Dec 2026 · 42 weeks",
+      "sparkSVG": "<svg id=\"spark-AVCT\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-AVCT\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-12-22T07:24:31.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar",
+          "eps": -6.4,
+          "price": 62
+        },
+        {
+          "d": "06 Mar",
+          "eps": -6.4,
+          "price": 67.5
+        },
+        {
+          "d": "13 Mar",
+          "eps": -6.4,
+          "price": 71
+        },
+        {
+          "d": "20 Mar",
+          "eps": -6.4,
+          "price": 66
+        },
+        {
+          "d": "27 Mar",
+          "eps": -6.4,
+          "price": 68.5
+        },
+        {
+          "d": "03 Apr",
+          "eps": -5.9,
+          "price": 63.5
+        },
+        {
+          "d": "10 Apr",
+          "eps": -6.4,
+          "price": 70
+        },
+        {
+          "d": "17 Apr",
+          "eps": -6.4,
+          "price": 75
+        },
+        {
+          "d": "24 Apr",
+          "eps": -6.4,
+          "price": 76.5
+        },
+        {
+          "d": "08 May",
+          "eps": -6.4,
+          "price": 81
+        },
+        {
+          "d": "15 May",
+          "eps": -6.4,
+          "price": 86.9
+        },
+        {
+          "d": "22 May",
+          "eps": -5.4,
+          "price": 78.1
+        },
+        {
+          "d": "02 Jun",
+          "eps": -5.4,
+          "price": 74
+        },
+        {
+          "d": "05 Jun",
+          "eps": -6.1,
+          "price": 70
+        },
+        {
+          "d": "12 Jun",
+          "eps": -6.1,
+          "price": 68.5
+        },
+        {
+          "d": "19 Jun",
+          "eps": -6.1,
+          "price": 73.5
+        },
+        {
+          "d": "26 Jun",
+          "eps": -8.5,
+          "price": 76
+        },
+        {
+          "d": "03 Jul",
+          "eps": -8.5,
+          "price": 72.5
+        },
+        {
+          "d": "10 Jul",
+          "eps": -7.7,
+          "price": 70.5
+        },
+        {
+          "d": "17 Jul",
+          "eps": -7.7,
+          "price": 68.5
+        },
+        {
+          "d": "24 Jul",
+          "eps": -7.7,
+          "price": 69
+        },
+        {
+          "d": "31 Jul",
+          "eps": -7.7,
+          "price": 67.9
+        },
+        {
+          "d": "07 Aug",
+          "eps": -7.7,
+          "price": 67.5
+        },
+        {
+          "d": "14 Aug",
+          "eps": -7.7,
+          "price": 64
+        },
+        {
+          "d": "21 Aug",
+          "eps": -7.7,
+          "price": 68.5
+        },
+        {
+          "d": "28 Aug",
+          "eps": -7.7,
+          "price": 69
+        },
+        {
+          "d": "07 Sep",
+          "eps": -6.9,
+          "price": 66
+        },
+        {
+          "d": "11 Sep",
+          "eps": -6.9,
+          "price": 73
+        },
+        {
+          "d": "18 Sep",
+          "eps": -6.9,
+          "price": 78
+        },
+        {
+          "d": "25 Sep",
+          "eps": -6.9,
+          "price": 74
+        },
+        {
+          "d": "02 Oct",
+          "eps": -6.9,
+          "price": 72
+        },
+        {
+          "d": "09 Oct",
+          "eps": -6.9,
+          "price": 64
+        },
+        {
+          "d": "16 Oct",
+          "eps": -6.4,
+          "price": 65
+        },
+        {
+          "d": "23 Oct",
+          "eps": -6.4,
+          "price": 64.1
+        },
+        {
+          "d": "30 Oct",
+          "eps": -7.3,
+          "price": 61
+        },
+        {
+          "d": "06 Nov",
+          "eps": -7.3,
+          "price": 55.6
+        },
+        {
+          "d": "13 Nov",
+          "eps": -7.2,
+          "price": 61.6
+        },
+        {
+          "d": "20 Nov",
+          "eps": -7.2,
+          "price": 60.5
+        },
+        {
+          "d": "28 Nov",
+          "eps": -7.2,
+          "price": 57
+        },
+        {
+          "d": "04 Dec",
+          "eps": -7.2,
+          "price": 56
+        },
+        {
+          "d": "11 Dec",
+          "eps": -7.2,
+          "price": 50.2
+        },
+        {
+          "d": "18 Dec",
+          "eps": -7.2,
+          "price": 51
+        }
+      ],
+      "calData": {
+        "beat": false,
+        "beatPhrase": "",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 50.8
+    },
+    {
+      "id": "RKT_2026_12_22",
+      "ticker": "RKT",
+      "score": 44,
+      "company": "Reckitt Benckiser Group PLC",
+      "verdict": "Downgrades probable",
+      "date": "2026-12-22",
+      "rnsType": "Pre-FY TU",
+      "mode": "Q2",
+      "index": "FT 30, FTSE 100",
+      "signals": [
+        {
+          "pill": "GUIDANCE CUT",
+          "type": "red",
+          "textHTML": "Core FY26 LFL guide cut to <span class=\"val-dn\">+3.0–3.5%</span> from +3.5–4.5%; with Russia added back that is about <span class=\"val-dn\">+2.3–2.8%</span>, the second FY26 revenue guidance cut in just eight weeks",
+          "textPlain": "Core FY26 LFL guide cut to +3.0–3.5% from +3.5–4.5%; with Russia added back that is about +2.3–2.8%, the second FY26 revenue guidance cut in just eight weeks"
+        },
+        {
+          "pill": "CHINA",
+          "type": "red",
+          "textHTML": "China Q4 LFL now seen down <span class=\"val-dn\">mid-teens</span> after content restrictions hit its fastest-growing social e-commerce channels; management's content fixes run into H1 2027",
+          "textPlain": "China Q4 LFL now seen down mid-teens after content restrictions hit its fastest-growing social e-commerce channels; management's content fixes run into H1 2027"
+        },
+        {
+          "pill": "MARGIN HELD",
+          "type": "green",
+          "textHTML": "FY26 AOP margin range <span class=\"val-up\">24.9–25.6%</span> and Adjusted EPS 'in line with our expectations' both reiterated, holding the profit line despite the lower revenue guide",
+          "textPlain": "FY26 AOP margin range 24.9–25.6% and Adjusted EPS 'in line with our expectations' both reiterated, holding the profit line despite the lower revenue guide"
+        },
+        {
+          "pill": "HISTORY",
+          "type": "grey",
+          "textHTML": "Regime record since Jul 2024: 1 hit, 1 beaten, <span class=\"val-dn\">2 cut</span>. FY26 revenue guide softened on 27 Oct and again today while the margin range held firm throughout the year",
+          "textPlain": "Regime record since Jul 2024: 1 hit, 1 beaten, 2 cut. FY26 revenue guide softened on 27 Oct and again today while the margin range held firm throughout the year"
+        },
+        {
+          "pill": "H2 BAR",
+          "type": "amber",
+          "textHTML": "H2 EPS needs 189.2p, only <span class=\"val-fl\">−1.5%</span> YoY after H1 fell <span class=\"val-dn\">13.0%</span>; delivery leans on a much stronger H2 margin while the high-margin China mix weakens sharply into Q4",
+          "textPlain": "H2 EPS needs 189.2p, only −1.5% YoY after H1 fell 13.0%; delivery leans on a much stronger H2 margin while the high-margin China mix weakens sharply into Q4"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY26 EPS",
+          "val": "−1–2%",
+          "sub": "341.8p → 335–338p",
+          "color": "var(--red)"
+        },
+        {
+          "lbl": "FY27 EPS",
+          "val": "−1–3%",
+          "sub": "354.2p → 344–351p",
+          "color": "var(--red)"
+        },
+        {
+          "lbl": "FY26 Revenue",
+          "val": "−1–2%",
+          "sub": "£13.14bn → £12.9–13.0bn",
+          "color": "var(--red)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "−1–2%",
+          "sub": "£13.41bn → £13.1–13.3bn",
+          "color": "var(--red)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "+2.0%",
+          "style": "color:var(--green)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "+0.6%",
+          "style": "color:var(--green)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "+2.0%",
+          "style": "color:var(--green)"
+        }
+      ],
+      "sparkLabel": "Year End: Dec 2026 · 42 weeks",
+      "sparkSVG": "<svg id=\"spark-RKT\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-RKT\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-12-22T07:24:31.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar",
+          "eps": 362.2,
+          "price": 6360.0
+        },
+        {
+          "d": "06 Mar",
+          "eps": 362.2,
+          "price": 5580.0
+        },
+        {
+          "d": "13 Mar",
+          "eps": 362.2,
+          "price": 5356.0
+        },
+        {
+          "d": "20 Mar",
+          "eps": 347.5,
+          "price": 5138.0
+        },
+        {
+          "d": "27 Mar",
+          "eps": 347.7,
+          "price": 5074.0
+        },
+        {
+          "d": "03 Apr",
+          "eps": 343.6,
+          "price": 5188.0
+        },
+        {
+          "d": "10 Apr",
+          "eps": 343.6,
+          "price": 5160.0
+        },
+        {
+          "d": "17 Apr",
+          "eps": 342.6,
+          "price": 5008.0
+        },
+        {
+          "d": "24 Apr",
+          "eps": 334.2,
+          "price": 4775.0
+        },
+        {
+          "d": "08 May",
+          "eps": 333.4,
+          "price": 4686.0
+        },
+        {
+          "d": "15 May",
+          "eps": 333.4,
+          "price": 4546.0
+        },
+        {
+          "d": "22 May",
+          "eps": 333,
+          "price": 4726.0
+        },
+        {
+          "d": "02 Jun",
+          "eps": 332.5,
+          "price": 4487.0
+        },
+        {
+          "d": "05 Jun",
+          "eps": 332.5,
+          "price": 4465.0
+        },
+        {
+          "d": "12 Jun",
+          "eps": 332.4,
+          "price": 4580.0
+        },
+        {
+          "d": "19 Jun",
+          "eps": 332.6,
+          "price": 4649.0
+        },
+        {
+          "d": "26 Jun",
+          "eps": 332.7,
+          "price": 4827.0
+        },
+        {
+          "d": "03 Jul",
+          "eps": 333.6,
+          "price": 5128.0
+        },
+        {
+          "d": "10 Jul",
+          "eps": 333.7,
+          "price": 4997.0
+        },
+        {
+          "d": "17 Jul",
+          "eps": 333.6,
+          "price": 5092.0
+        },
+        {
+          "d": "24 Jul",
+          "eps": 334,
+          "price": 4938.0
+        },
+        {
+          "d": "31 Jul",
+          "eps": 334.6,
+          "price": 5300
+        },
+        {
+          "d": "07 Aug",
+          "eps": 335.2,
+          "price": 5248.0
+        },
+        {
+          "d": "14 Aug",
+          "eps": 334.9,
+          "price": 5140.0
+        },
+        {
+          "d": "21 Aug",
+          "eps": 335,
+          "price": 4997.0
+        },
+        {
+          "d": "28 Aug",
+          "eps": 334.8,
+          "price": 5116.0
+        },
+        {
+          "d": "07 Sep",
+          "eps": 334.7,
+          "price": 5080.0
+        },
+        {
+          "d": "11 Sep",
+          "eps": 335.5,
+          "price": 5000
+        },
+        {
+          "d": "18 Sep",
+          "eps": 335.1,
+          "price": 4928.0
+        },
+        {
+          "d": "25 Sep",
+          "eps": 335.1,
+          "price": 4923.0
+        },
+        {
+          "d": "02 Oct",
+          "eps": 334.1,
+          "price": 4907.0
+        },
+        {
+          "d": "09 Oct",
+          "eps": 334.1,
+          "price": 5072.0
+        },
+        {
+          "d": "16 Oct",
+          "eps": 334.1,
+          "price": 5486.0
+        },
+        {
+          "d": "23 Oct",
+          "eps": 334.1,
+          "price": 5578.0
+        },
+        {
+          "d": "30 Oct",
+          "eps": 341.4,
+          "price": 5282.0
+        },
+        {
+          "d": "06 Nov",
+          "eps": 341.9,
+          "price": 5654.0
+        },
+        {
+          "d": "13 Nov",
+          "eps": 341.9,
+          "price": 5668.0
+        },
+        {
+          "d": "20 Nov",
+          "eps": 342.1,
+          "price": 5572.0
+        },
+        {
+          "d": "28 Nov",
+          "eps": 342.1,
+          "price": 5768.0
+        },
+        {
+          "d": "04 Dec",
+          "eps": 342.1,
+          "price": 5716.0
+        },
+        {
+          "d": "11 Dec",
+          "eps": 341.8,
+          "price": 5530.0
+        },
+        {
+          "d": "18 Dec",
+          "eps": 341.8,
+          "price": 5396.0
+        }
+      ],
+      "calData": {
+        "beat": false,
+        "beatPhrase": "",
+        "double": false,
+        "events": [
+          {
+            "event": "Full year results",
+            "type": "FY results",
+            "from": "2027-02-25",
+            "to": "2027-02-25",
+            "label": "",
+            "conf": "confirmed",
+            "src": "RNS"
+          }
+        ]
+      },
+      "entryPrice": 5426
     }
   ],
   "scorecardIndex": [
