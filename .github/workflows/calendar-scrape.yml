@@ -39,5 +39,4 @@ jobs:
           git add -A calendar
           git diff --staged --quiet && exit 0
           git commit -m "Calendar scrape $(date -u +%F)"
-          git pull --rebase -X theirs
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && exit 0; sleep $((i*5)); done; exit 1
