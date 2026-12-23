@@ -589,6 +589,16 @@ function shortWin(e){var p=partOf(e),m=MON[+e.from.slice(5,7)-1];return p==='ear
 
 /* ── merge events from a scorecard ── */
 function sameEvent(a,b){if(a.ticker!==b.ticker||a.type!==b.type)return false;return Math.abs(pd(a.from)-pd(b.from))/864e5<=35;}
+/* one announcement under two type names: a scorecard says "FY TU" where the website just says "Trading Update".
+   e = date already in the calendar, w = web date. AGMs are never matched: an AGM and a Q1 update can share a day. */
+var TU_TYPES=['Pre-H1 TU','Pre-FY TU','Q1','Q3','Trading update'];
+function sameNews(e,w){
+  if(e.ticker!==w.ticker)return false;
+  var eTU=TU_TYPES.indexOf(e.type)>=0,wTU=TU_TYPES.indexOf(w.type)>=0,generic=e.type==='Trading update'||w.type==='Trading update';
+  var results=/ results$/.test(e.type)||/ results$/.test(w.type);
+  if(e.from===w.from&&e.to===w.to)return (eTU&&wTU)||(generic&&results);
+  return eTU&&wTU&&generic&&e.from===e.to&&w.from<=e.from&&e.from<=w.to;   /* web window around a known day */
+}
 function mergeImported(tk,incoming,rnsDate){
   var t0=iso(today());
   S.events=S.events.filter(function(e){return !(e.ticker===tk&&!e.manual&&e.to>=t0&&(e.rns||'')<=rnsDate&&!incoming.some(function(n){return sameEvent(n,e);}));});
@@ -624,7 +634,9 @@ function webEvents(){
   return APPROVED.filter(function(a){return a&&a.from;}).map(function(a){
     return {id:'w_'+a.id,web:a,ticker:webTicker(a),company:a.company||'',type:a.type,event:a.event||a.type,from:a.from,to:a.to||a.from,
       label:a.label||'',conf:a.conf||'confirmed',src:'Web',added:a.approved?Date.parse(a.approved+'T12:00:00'):0};
-  }).filter(function(w){return !S.events.some(function(e){return sameEvent(e,w);});});   /* a scorecard/manual date wins */
+  }).filter(function(w){return !S.events.some(function(e){return sameEvent(e,w)||sameNews(e,w);});})   /* a scorecard/manual date wins */
+    .filter(function(w,i,L){return w.type!=='Other'||!L.some(function(o){   /* same web line approved twice, once as Other */
+      return o.type!=='Other'&&o.ticker===w.ticker&&o.from===w.from&&o.to===w.to&&o.event===w.event;});});
 }
 function allEvents(){return S.events.concat(webEvents());}
 
@@ -1159,10 +1171,10 @@ function pendingList(){
   var done={};APPROVED.forEach(function(a){done[a.id]=1;});REJECTED.forEach(function(id){done[id]=1;});
   return PENDING.events.filter(function(p){return p&&p.id&&!done[p.id];});
 }
-/* already in the calendar: same ticker + type within 3 days of a scorecard / manual / approved date */
+/* already in the calendar: same ticker + type within 3 days of a scorecard / manual / approved date, or the same news under another type */
 function inCalendar(p){
-  var tk=webTicker(p);
-  return S.events.concat(webEvents()).some(function(e){return e.ticker===tk&&e.type===p.type&&Math.abs(pd(e.from)-pd(p.from))/864e5<=3;});
+  var tk=webTicker(p),w={ticker:tk,type:p.type,from:p.from,to:p.to||p.from};
+  return S.events.concat(webEvents()).some(function(e){return e.ticker===tk&&(e.type===p.type&&Math.abs(pd(e.from)-pd(p.from))/864e5<=3||sameNews(e,w));});
 }
 function pdGroups(){
   var L=pendingList(),g={nw:[],chg:[],dup:[]};
