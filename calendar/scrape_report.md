@@ -1,14 +1,14 @@
-# Calendar scrape - 2026-12-22
+# Calendar scrape - 2026-12-23
 
-**280 sources · 53 events staged for approval**
+**280 sources · 52 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 121 | read OK, upcoming events found |
-| EMPTY | 144 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| CLEAN | 120 | read OK, upcoming events found |
+| EMPTY | 147 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 13 | 401/403/429 - bot protection or login |
-| ERROR | 1 | timeout, DNS or server error |
+| BLOCKED | 10 | 401/403/429 - bot protection or login |
+| ERROR | 2 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -36,6 +36,7 @@
 - Sanderson Design (SDG) - http 200, http - https://sandersondesign.group/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
 - System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
+- Property Franchise Group (TPFG) - http 200, browser - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
 - Ashtead Technology (AT.) - http 200, browser - https://www.ashtead-technology.com/investors/financial-calendar/
@@ -45,11 +46,13 @@
 - CMC Markets (CMCX) - http 200, browser - https://www.cmcmarkets.com/group/investors/financial-calendar
 - Crown Agents Bank (CABP) - http 200, http - https://www.crownagentsbank.com/investors/corporate-reporting-and-regulatory-documents/#events
 - Forterra (FORT) - http 200, http - https://www.forterra.co.uk/investors/financial-calendar/
+- FRP Advisory (FRP) - http 200, http - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - James Fisher (FSJ) - http 200, http - https://www.james-fisher.com/investors/results-centre/financial-calendar/
 - Keystone Law (KEYS) - http 200, http - https://www.keystonelaw-ir.co.uk/content/investors/financial-calendar.asp
 - Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
 - Marston's (MARS) - http 200, http - https://www.marstonspubs.co.uk/investors/
 - MBH Corporation (MBH) - http 200, http - https://www.mbhplc.co.uk/investor-relations/
+- MHA (MHA) - http 200, browser - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Microlise (SAAS) - http 200, browser - https://www.microlise.com/investors/financial-calendar/
 - Mitie (MTO) - http 200, http - https://www.mitie.com/investors/financial-calendar/
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
@@ -165,21 +168,19 @@
 
 - BAE Systems (BA.) - http 403, chrome - https://investors.baesystems.com/financial-calendar
 - Princes Group (PEN) - http 401, chrome - https://princesgroupinvestors.com/financial-calendar/
-- Property Franchise Group (TPFG) - http 403, chrome - https://thepropertyfranchisegroup.co.uk/financial-calendar
-- AJ Bell (AJB) - http 403, chrome - https://www.ajbell.co.uk/group/investor-relations/financial-calendar
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
-- FRP Advisory (FRP) - http 403, chrome - https://www.frpadvisory.com/investors/financial-calendar-and-dividends/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
-- MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Peel Hunt (PEEL) - http 403, chrome - https://www.peelhunt.com/investors/financial-calendar/
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
 - IG Design (IGR) - http 403, chrome - https://www.thedesigngroup.com/shareholder-calendar/
+- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
 - Shoe Zone (SHOE) - http 403, chrome - https://www.shoezone.com/Investors/Investors/Financial-Calendar
 
 ## ERROR
 
 - Time Finance (TIME) - http None, chrome - https://timefinance.com/financial-results-calendar/
+- AJ Bell (AJB) - http None, chrome - https://www.ajbell.co.uk/group/investor-relations/financial-calendar
 
 ## Approved events not re-verified tonight
 
