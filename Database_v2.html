@@ -4795,8 +4795,8 @@ function exFyFlag(h1Raw, h2Raw, fyRaw) {
   return '';
 }
 
-/* Live lines for the datablock (scoring before the open): today's live price and the last trading day's close
-   from the live sheets (Price and % from Close), and today's live forecasts (EPS: live sheets; revenue: Ignition
+/* Live lines for the datablock (scoring before the open): today's live price and the last close from the live
+   sheets (exPrevClose), and today's live forecasts (EPS: live sheets; revenue: Ignition
    Group A) beside the upload's FY1/FY2. Blank or n/a when the live data isn't loaded. */
 function exPx(v, r2){
   if(v==null||isNaN(v))return '-';
@@ -4805,10 +4805,41 @@ function exPx(v, r2){
   var sym=(pr.match(/^[^\d\-.]+/)||[''])[0], suf=/¢$/.test(pr)?'¢':'';
   return sym+(+v.toFixed(3))+suf;
 }
-function exPrevTradingDay(){
-  var d=new Date(), mins=d.getHours()*60+d.getMinutes();
-  if(!(mins>=16*60+35&&d.getDay()>=1&&d.getDay()<=5)){do{d.setDate(d.getDate()-1);}while(d.getDay()===0||d.getDay()===6);}
-  return d;
+/* London trading days. Dates are 'YYYY-MM-DD', so the browser's own time zone doesn't matter. */
+function exShiftDay(iso,n){return new Date(Date.parse(iso+'T12:00:00Z')+n*864e5).toISOString().slice(0,10);}
+function exWeekend(iso){return /[06]/.test(new Date(iso+'T12:00:00Z').getUTCDay());}
+function exBankHols(y){   /* England & Wales: Good Friday, Easter Monday, May x2, August, Christmas, Boxing Day, New Year */
+  var a=y%19,b=Math.floor(y/100),c=y%100,h=(19*a+b-Math.floor(b/4)-Math.floor((b-Math.floor((b+8)/25)+1)/3)+15)%30,
+      l=(32+2*(b%4)+2*Math.floor(c/4)-h-c%4)%7,m=h+l-7*Math.floor((a+11*h+22*l)/451)+114;
+  var easter=y+'-0'+Math.floor(m/31)+'-'+String(m%31+1).padStart(2,'0'), out=[exShiftDay(easter,-2),exShiftDay(easter,1)];
+  var monday=function(iso,step){while(new Date(iso+'T12:00:00Z').getUTCDay()!==1)iso=exShiftDay(iso,step);out.push(iso);};
+  monday(y+'-05-01',1);monday(y+'-05-31',-1);monday(y+'-08-31',-1);
+  [y+'-01-01',y+'-12-25',y+'-12-26'].forEach(function(iso){while(exWeekend(iso)||out.indexOf(iso)>=0)iso=exShiftDay(iso,1);out.push(iso);});
+  return out;
+}
+function exTradingDay(iso){return !exWeekend(iso)&&exBankHols(+iso.slice(0,4)).indexOf(iso)<0;}
+function exDayBefore(iso){do{iso=exShiftDay(iso,-1);}while(!exTradingDay(iso));return iso;}
+function exLondon(t){   /* a moment as London date and minutes past midnight */
+  var s=new Date(t).toLocaleString('sv-SE',{timeZone:'Europe/London'});
+  return {day:s.slice(0,10),mins:+s.slice(11,13)*60+ +s.slice(14,16)};
+}
+/* Last close for one ticker: {price, day}, or {wait:true} while the sheets are changing over, or null.
+   The sheets update at about :28 and :58 with prices 15 minutes old, and don't say when they last did, so this goes
+   by when they were fetched. Until the first update after the open (about 8:30), Price is still the last close and
+   "% from Close" is still the previous day's move, so the % is only used once the sheets have today's prices. */
+function exPrevClose(tk, L){
+  var t=liveFetchedAt; if(!t){try{t=Date.parse(localStorage.getItem(LIVE_AT_KEY)||'');}catch(e){}}
+  if(!t||!L||!(L.price>0))return null;
+  var at=exLondon(t), y=+at.day.slice(0,4), prev=exDayBefore(at.day), asIs={price:L.price,day:prev,exact:1};
+  if(!exTradingDay(at.day)||at.mins<8*60+25)return asIs;
+  /* this morning's snapshot, if taken before the open: the last close as the sheets had it */
+  var snap=csLoadSnap(), taken=snap&&snap.capturedAt?exLondon(snap.capturedAt):null;
+  var early=taken&&taken.day===at.day&&taken.mins<8*60?snap.prices[tk]:null;
+  if(at.mins<8*60+40)return early?{price:early,day:prev,exact:1}:{wait:true};
+  if(early===L.price&&L.pct)return asIs;   /* price unchanged but a move showing: the sheet hasn't updated today */
+  var half=at.day===exDayBefore(y+'-12-25')||at.day===exDayBefore((y+1)+'-01-01');   /* 12:30 close */
+  if(at.mins>=(half?13*60+5:17*60+5))return {price:L.price,day:at.day,exact:1};
+  return L.pct>-100?{price:L.price/(1+L.pct/100),day:prev}:null;
 }
 function exLivePriceLines(tk, r2){
   var L=(typeof liveData!=='undefined'&&liveData[String(tk).toUpperCase()])||null, out=[];
@@ -4816,8 +4847,9 @@ function exLivePriceLines(tk, r2){
   if(!L||L.price==null||isNaN(L.price)){out.push('Live price         : -');out.push('Prev close         : -');return out;}
   var at=(typeof liveFetchedAt!=='undefined'&&liveFetchedAt)?new Date(liveFetchedAt):null;
   out.push('Live price         : '+exPx(L.price,r2)+(at?'   ('+fd(at)+' '+String(at.getHours()).padStart(2,'0')+':'+String(at.getMinutes()).padStart(2,'0')+')':'   (cached, not refreshed this session)'));
-  var pc=(L.pct!=null&&!isNaN(L.pct))?L.price/(1+L.pct/100):null;
-  out.push('Prev close         : '+(pc!=null?exPx(pc,r2)+'   ('+fd(exPrevTradingDay())+')':'-'));
+  var pc=exPrevClose(String(tk).toUpperCase(),L), px=pc&&pc.price?exPx(pc.price,r2):'-';
+  if(pc&&(pc.exact||pc.price<10)&&/p$/.test(px))px=+pc.price.toFixed(4)+'p';   /* 0.465p, not 0.47p */
+  out.push('Prev close         : '+px+(pc&&pc.day?'   ('+fd(new Date(pc.day+'T12:00:00'))+')':pc?'   (sheets updating after the open: extract again after 08:40)':''));
   return out;
 }
 /* Date of the close in the upload: File 2's "Close" is the last close at the time the files were loaded,
