@@ -1,16 +1,16 @@
 {
  "date": "2026-12-23",
- "gauge": -67.3,
+ "gauge": -67.85,
  "band": "Tight",
  "week_ago": -64.02,
  "month_ago": -22.19,
  "year_low": -77.74,
  "year_high": 97.61,
  "drift_1w": {
-  "value": -17.24,
-  "change": 50.06,
+  "value": -18.97,
+  "change": 48.88,
   "driver": "dollar volatility",
-  "driver_change": 24.9,
+  "driver_change": 23.7,
   "note": "where the gauge settles in a week if every input stays at today's level; historically within about 15 points of the actual reading and right on direction two weeks in three"
  },
  "inputs": {
@@ -35,7 +35,7 @@
    "week_ago_z": 0.226
   },
   "dollar": {
-   "z": -1.591,
+   "z": -1.629,
    "week_ago_z": -1.964
   },
   "move": {
@@ -43,7 +43,7 @@
    "week_ago_z": 0.206
   },
   "dxyvol": {
-   "z": -0.777,
+   "z": -0.782,
    "week_ago_z": -0.523
   }
  },
@@ -53,9 +53,9 @@
   "reserves_bn": 2996.0,
   "fed_assets_bn": 6750.0,
   "us10y": 5.02,
-  "dxy": 106.24,
+  "dxy": 106.37,
   "move": 85.05,
-  "dxyvol_pct": 7.51
+  "dxyvol_pct": 7.52
  },
  "bands": [
   [
@@ -74,5 +74,5 @@
    "Loose"
   ]
  ],
- "updated": "2026-12-24T01:59:17Z"
+ "updated": "2026-12-24T08:05:23Z"
 }
