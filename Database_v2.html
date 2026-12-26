@@ -9095,7 +9095,9 @@ html.calframe #pp-ov,html.calframe [id$="-tip"]{visibility:visible}
     var t=driftOf(tk), L=liteOf(tk), p, path=(L&&L.chart)?L.chart:null;   /* Drift-lite only: Drift dashboards are separate */
     /* full Drift build first, then Drift-lite, then plain weekly snapshots */
     if(path){
-      p=fetch(BASE+path).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+      /* ad blockers refuse any address containing "/gatc.js" (so lite/GATC.json): on failure ask again with the dot written as %2E */
+      var getJ=function(u){return fetch(BASE+u).then(function(r){if(!r.ok)throw 0;return r.json();});};
+      p=getJ(path).catch(function(){return getJ(path.replace(/\.json/,'%2Ejson'));}).then(function(d){
         if(DC.validate(d).length)throw 0;
         return {d:d,tail:DC.parseTail(rows4(),tk,d.ccy,d.px[d.px.length-1][0]),drift:t,lite:true};
       }).catch(function(){return snap(tk,t);});
