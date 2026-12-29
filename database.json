@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "savedAt": "2026-12-24T09:57:59.000Z",
-    "savedAtLabel": "24 Dec 2026 09:57",
+    "savedAt": "2026-12-29T07:50:29.000Z",
+    "savedAtLabel": "29 Dec 2026 07:50",
     "source": "github-sync"
   },
   "scorecards": [
@@ -250418,6 +250418,343 @@
         "events": []
       },
       "entryPrice": 28.3
+    },
+    {
+      "id": "GTC_2026_12_29",
+      "ticker": "GTC",
+      "score": 79,
+      "company": "GETECH Group PLC",
+      "verdict": "Upgrade likely",
+      "date": "2026-12-29",
+      "rnsType": "Pre-FY TU",
+      "mode": "Q2",
+      "index": "AIM All-Share",
+      "signals": [
+        {
+          "pill": "REVENUE BEAT",
+          "type": "green",
+          "textHTML": "FY26 revenue is guided to about <span class=\"val-up\">£5.6m</span>, <span class=\"val-up\">5.7% above</span> the £5.3m consensus and 11.9% up on FY25; with only two days of the year left, there is little room for it to slip",
+          "textPlain": "FY26 revenue is guided to about £5.6m, 5.7% above the £5.3m consensus and 11.9% up on FY25; with only two days of the year left, there is little room for it to slip"
+        },
+        {
+          "pill": "RENEWAL",
+          "type": "green",
+          "textHTML": "Globe renewal worth about <span class=\"val-up\">£2.4m</span> over five years lifts that customer's annual fee by <span class=\"val-up\">53%</span>, adding roughly £0.17m a year from FY27, or 2.9% of that year's consensus",
+          "textPlain": "Globe renewal worth about £2.4m over five years lifts that customer's annual fee by 53%, adding roughly £0.17m a year from FY27, or 2.9% of that year's consensus"
+        },
+        {
+          "pill": "PROFIT SILENT",
+          "type": "amber",
+          "textHTML": "Only <span class=\"val-fl\">revenue</span> is called ahead; EBITDA, forecast at £0.8m, is not mentioned, so a profit upgrade relies on <span class=\"val-fl\">£0.3m</span> of extra sales dropping through fixed costs",
+          "textPlain": "Only revenue is called ahead; EBITDA, forecast at £0.8m, is not mentioned, so a profit upgrade relies on £0.3m of extra sales dropping through fixed costs"
+        },
+        {
+          "pill": "H2 PACE",
+          "type": "amber",
+          "textHTML": "H2 revenue works out at £3.19m, <span class=\"val-up\">+9.5%</span> on last year and the largest half in the data held, but growth slowed from 16.5% in the previous H2, a drop of <span class=\"val-dn\">7.0pp</span>",
+          "textPlain": "H2 revenue works out at £3.19m, +9.5% on last year and the largest half in the data held, but growth slowed from 16.5% in the previous H2, a drop of 7.0pp"
+        },
+        {
+          "pill": "HISTORY",
+          "type": "grey",
+          "textHTML": "No guide has been missed since the 2025 reset: FY25 revenue then rose <span class=\"val-up\">7.3%</span> as targeted, EBITDA beat forecasts, and FY26 has moved from in line to <span class=\"val-up\">ahead</span> on revenue",
+          "textPlain": "No guide has been missed since the 2025 reset: FY25 revenue then rose 7.3% as targeted, EBITDA beat forecasts, and FY26 has moved from in line to ahead on revenue"
+        }
+      ],
+      "revisions": [
+        {
+          "lbl": "FY26 EPS",
+          "val": "na",
+          "sub": "no consensus",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY27 EPS",
+          "val": "na",
+          "sub": "0.1p → na",
+          "color": "var(--amber)"
+        },
+        {
+          "lbl": "FY26 Revenue",
+          "val": "+5–6%",
+          "sub": "£5.3m → £5.6m",
+          "color": "var(--green)"
+        },
+        {
+          "lbl": "FY27 Revenue",
+          "val": "+2–5%",
+          "sub": "£5.7m → £5.8–6.0m",
+          "color": "var(--green)"
+        }
+      ],
+      "sparkStats": [
+        {
+          "lbl": "3M EPS",
+          "val": "—",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M REV",
+          "val": "0.0%",
+          "style": "color:var(--amber)"
+        },
+        {
+          "lbl": "3M TP",
+          "val": "0.0%",
+          "style": "color:var(--amber)"
+        }
+      ],
+      "sparkLabel": "Year End: Dec 2026 · 42 weeks",
+      "sparkSVG": "<svg id=\"spark-GTC\" width=\"100%\" height=\"56\" viewBox=\"0 0 480 56\" preserveAspectRatio=\"none\"></svg><div class=\"spark-tt\" id=\"tt-GTC\"></div>",
+      "h1Inds": [
+        {
+          "lbl": "REV H2",
+          "mark": "✕",
+          "dev": "−7.0pp",
+          "state": "neg"
+        },
+        {
+          "lbl": "EPS H2",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "accelInds": [
+        {
+          "lbl": "REV",
+          "mark": "✓",
+          "dev": "",
+          "state": "pos"
+        },
+        {
+          "lbl": "EPS",
+          "mark": "—",
+          "dev": "",
+          "state": "na"
+        }
+      ],
+      "importedAt": "2026-12-29T07:50:29.000Z",
+      "source": "html-dom",
+      "sparkData": [
+        {
+          "d": "03 Mar 26",
+          "eps": -0.2,
+          "price": 2.1
+        },
+        {
+          "d": "06 Mar 26",
+          "eps": -0.2,
+          "price": 1.95
+        },
+        {
+          "d": "13 Mar 26",
+          "eps": -0.2,
+          "price": 1.95
+        },
+        {
+          "d": "20 Mar 26",
+          "eps": -0.2,
+          "price": 1.95
+        },
+        {
+          "d": "27 Mar 26",
+          "eps": -0.2,
+          "price": 2
+        },
+        {
+          "d": "03 Apr 26",
+          "eps": -0.2,
+          "price": 1.8
+        },
+        {
+          "d": "10 Apr 26",
+          "eps": -0.2,
+          "price": 1.95
+        },
+        {
+          "d": "17 Apr 26",
+          "eps": -0.2,
+          "price": 1.95
+        },
+        {
+          "d": "24 Apr 26",
+          "eps": -0.2,
+          "price": 1.85
+        },
+        {
+          "d": "08 May 26",
+          "eps": 0,
+          "price": 1.85
+        },
+        {
+          "d": "15 May 26",
+          "eps": 0,
+          "price": 2
+        },
+        {
+          "d": "22 May 26",
+          "eps": 0,
+          "price": 1.95
+        },
+        {
+          "d": "02 Jun 26",
+          "eps": 0,
+          "price": 2.1
+        },
+        {
+          "d": "05 Jun 26",
+          "eps": 0,
+          "price": 2.15
+        },
+        {
+          "d": "12 Jun 26",
+          "eps": 0,
+          "price": 2.1
+        },
+        {
+          "d": "19 Jun 26",
+          "eps": 0,
+          "price": 2.1
+        },
+        {
+          "d": "26 Jun 26",
+          "eps": 0,
+          "price": 2.05
+        },
+        {
+          "d": "03 Jul 26",
+          "eps": 0,
+          "price": 2.05
+        },
+        {
+          "d": "10 Jul 26",
+          "eps": 0,
+          "price": 1.95
+        },
+        {
+          "d": "17 Jul 26",
+          "eps": 0,
+          "price": 2.2
+        },
+        {
+          "d": "24 Jul 26",
+          "eps": 0,
+          "price": 2.5
+        },
+        {
+          "d": "31 Jul 26",
+          "eps": 0,
+          "price": 3.2
+        },
+        {
+          "d": "07 Aug 26",
+          "eps": 0,
+          "price": 3.1
+        },
+        {
+          "d": "14 Aug 26",
+          "eps": 0,
+          "price": 3.25
+        },
+        {
+          "d": "21 Aug 26",
+          "eps": 0,
+          "price": 3.3
+        },
+        {
+          "d": "28 Aug 26",
+          "eps": 0,
+          "price": 3.3
+        },
+        {
+          "d": "07 Sept 26",
+          "eps": 0,
+          "price": 3.3
+        },
+        {
+          "d": "11 Sept 26",
+          "eps": 0,
+          "price": 3
+        },
+        {
+          "d": "18 Sept 26",
+          "eps": 0,
+          "price": 3.25
+        },
+        {
+          "d": "25 Sept 26",
+          "eps": 0,
+          "price": 4.5
+        },
+        {
+          "d": "02 Oct 26",
+          "eps": 0,
+          "price": 4.6
+        },
+        {
+          "d": "09 Oct 26",
+          "eps": 0,
+          "price": 4.6
+        },
+        {
+          "d": "16 Oct 26",
+          "eps": 0,
+          "price": 4.4
+        },
+        {
+          "d": "23 Oct 26",
+          "eps": 0,
+          "price": 4.35
+        },
+        {
+          "d": "30 Oct 26",
+          "eps": 0,
+          "price": 4.25
+        },
+        {
+          "d": "06 Nov 26",
+          "eps": 0,
+          "price": 4.35
+        },
+        {
+          "d": "13 Nov 26",
+          "eps": 0,
+          "price": 4.15
+        },
+        {
+          "d": "20 Nov 26",
+          "eps": 0,
+          "price": 4.1
+        },
+        {
+          "d": "28 Nov 26",
+          "eps": 0,
+          "price": 3.9
+        },
+        {
+          "d": "04 Dec 26",
+          "eps": 0,
+          "price": 3.95
+        },
+        {
+          "d": "11 Dec 26",
+          "eps": 0,
+          "price": 3.95
+        },
+        {
+          "d": "18 Dec 26",
+          "eps": 0,
+          "price": 3.8
+        }
+      ],
+      "calData": {
+        "beat": true,
+        "beatPhrase": "ahead of current market expectations of £5.3 million",
+        "double": false,
+        "events": []
+      },
+      "entryPrice": 3.8
     }
   ],
   "scorecardIndex": [
