@@ -1222,6 +1222,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 @media(max-width:900px){.bkc-two{grid-template-columns:1fr}}
 
 /* ── MOBILE LAYOUT (phones only, <700px) ── */
+.mdrw{display:none}
 @media (max-width:700px){
 html,body{overflow-x:hidden}
 .db-navrow1{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
@@ -1245,9 +1246,9 @@ html,body{overflow-x:hidden}
 .row>:nth-child(1){grid-column:1;grid-row:1;border-right:1px solid var(--border)}
 .row>:nth-child(5){grid-column:2;grid-row:1}
 .row>:nth-child(6){grid-column:3;grid-row:1}
-.row>:nth-child(2){grid-column:1/-1;grid-row:2;border-right:none;border-top:1px solid var(--border)}
-.row>:nth-child(3){grid-column:1/-1;grid-row:3;border-right:none;border-top:1px solid var(--border)}
-.row>:nth-child(4){grid-column:1/-1;grid-row:4;border-right:none;border-top:1px solid var(--border)}
+.row>:nth-child(2){grid-column:1/-1;grid-row:4;border-right:none;border-top:1px solid var(--border)}
+.row>:nth-child(3){grid-column:1/-1;grid-row:2;border-right:none;border-top:1px solid var(--border)}
+.row>:nth-child(4){grid-column:1/-1;grid-row:5;border-right:none;border-top:1px solid var(--border)}
 .row>*{min-width:0}
 .upload-slots{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .ex-wrap{flex-direction:column}
@@ -1278,7 +1279,7 @@ html,body{overflow-x:hidden}
 .stag{display:inline-block;margin-right:7px;line-height:1.3;vertical-align:1px}
 .signal-text{display:inline;white-space:normal;overflow:visible;font-size:12px;line-height:1.55}
 .revisions{gap:12px 14px}
-.due-bar{position:static;width:auto;grid-column:1/-1;grid-row:5;border-left:none;border-top:1px solid #d4a00066;padding:7px 12px}
+.due-bar{position:static;width:auto;grid-column:1/-1;grid-row:6;border-left:none;border-top:1px solid #d4a00066;padding:7px 12px}
 .due-bar.none{display:none}
 .due-bar span{writing-mode:horizontal-tb;transform:none;font-size:10px}
 .due-bar span::before{content:'NEXT RNS · '}
@@ -1286,6 +1287,15 @@ html,body{overflow-x:hidden}
 .row-wrap .drift-strip{display:flex;flex-wrap:wrap;gap:6px 8px;height:auto;max-width:100%;padding:8px 12px}
 .row-wrap .drift-strip .drns{white-space:normal}
 .row-wrap .drift-strip .dgo{margin-left:auto}
+/* card drawer: header + forecasts always show, the rest opens on tap */
+.mdrw{display:flex;align-items:center;justify-content:center;gap:7px;grid-column:1/-1;grid-row:3;width:100%;height:40px;background:#ffffff08;border:none;border-top:1px solid var(--border);color:var(--text-secondary);font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.04em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mdrw::before{content:'Show details'}
+.mdrw::after{content:'▾';font-size:13px}
+.mopen .mdrw::before{content:'Hide details'}
+.mopen .mdrw::after{content:'▴'}
+.row-wrap:not(.mopen)>.row>:nth-child(2),.row-wrap:not(.mopen)>.row>.spark-cell,.row-wrap:not(.mopen)>.row>.due-bar,.row-wrap:not(.mopen)>.drift-strip{display:none}
+/* not used on phones */
+#bw-section,#h1-section,#h1calc-wrap,.db-nav-link[href="#h1-section"],.db-nav-link[href="#h1calc-wrap"]{display:none!important}
 #rns-section>.db-section-hdr{padding:10px 12px;gap:8px}
 #rns-section>.db-section-hdr>.db-section-title{font-size:12px;letter-spacing:.06em;white-space:nowrap;flex-wrap:wrap;gap:2px 7px}
 #rns-section>.db-section-hdr>.db-section-title #rns-db-status{flex-basis:100%;padding-left:15px;letter-spacing:.04em}
@@ -3474,6 +3484,9 @@ function drawSparkline(svgEl,ttEl,data,lineColor){
 }
 
 /* ── ROW BUILDER ── */
+/* phone card drawer: remembers which cards are open when the list redraws */
+var MOPEN={};
+function mobDrawer(btn){var w=btn.closest('.row-wrap'),o=w.classList.toggle('mopen');if(o)MOPEN[w.dataset.id]=1;else delete MOPEN[w.dataset.id];btn.setAttribute('aria-expanded',o);}
 function buildRow(rec){
   const b=band(rec.score);
   const lineColor=b==='green'?'#00c814':b==='amber'?'#ffc400':'#e02525';
@@ -3489,7 +3502,7 @@ function buildRow(rec){
   const accelFb=accelInds.length>0?accelInds:[{lbl:'REV',mark:'—',dev:'',state:'na'},{lbl:'EPS',mark:'—',dev:'',state:'na'}];
   const accelHtml=accelFb.map(function(ind){return '<div class="h1-sub-ind '+ind.state+'"><div class="h1-ind-lbl">'+ind.lbl+'</div><div class="h1-ind-mark" title="'+accTip(ind)+'">'+ind.mark+'</div>'+(ind.dev?'<div class="h1-ind-dev">'+ind.dev+'</div>':'')+'</div>';}).join('');
   const due=calDueBar(rec);
-  return '<div class="row-wrap" id="wrap-'+uid+'" data-id="'+rec.id+'"><div class="row c-'+b+(due?' has-due':'')+'">'
+  return '<div class="row-wrap'+(MOPEN[rec.id]?' mopen':'')+'" id="wrap-'+uid+'" data-id="'+rec.id+'"><div class="row c-'+b+(due?' has-due':'')+'">'
     +'<div class="cell-ticker">'+wlStar(rec.ticker)+'<div class="ticker-block"><div class="ticker-top-row"><div class="ticker-sym-group"><div class="ticker-sym">'+rec.ticker+'</div><div class="index-nm">'+(rec.index||'')+'</div></div><div class="score-cluster"><div class="score-line"><div class="score-big">'+rec.score+'</div><div class="score-denom">/100</div></div></div></div>'
     +'<div class="company-nm">'+(rec.company||'')+'</div>'+nrChip(rec)
     +'<div class="verdict-row"><div class="verdict">'+(rec.verdict||bandVerdict(rec.score))+'</div><span class="ep-chip" id="ep-'+uid+'" onclick="event.stopPropagation();epEdit(\''+rec.id+'\',\''+uid+'\')" title="Entry price — click to set">'+(rec.entryPrice?epFmt(rec.entryPrice)+'p':'+ ep')+'</span><div class="rns-date">'+fmtDate(rec.date)+'</div></div>'
@@ -3502,6 +3515,7 @@ function buildRow(rec){
     +'<div class="spark-cell"><div class="spark-lbl">'+(rec.sparkLabel||'EPS Consensus Trend')+'</div><div class="spark-wrap" id="swrap-'+uid+'">'+((rec.sparkData&&rec.sparkData.length>1)?'<svg id="spark-'+uid+'" viewBox="0 0 480 56" width="100%" height="56" xmlns="http://www.w3.org/2000/svg"></svg>':(rec.sparkSVG||'<svg id="spark-'+uid+'" viewBox="0 0 480 56" width="100%" height="56" xmlns="http://www.w3.org/2000/svg"></svg>'))+'<div class="spark-tt" id="tt-'+uid+'" style="display:none;"></div></div><div class="spark-stats-row">'+sstatsHtml+'</div></div>'
     +'<div class="h1-ind-cell">'+h1Html+'</div>'
     +'<div class="h1-ind-cell">'+accelHtml+'</div>'+nrBadge(rec)+due
+    +'<button type="button" class="mdrw" aria-label="Show or hide card details" aria-expanded="'+!!MOPEN[rec.id]+'" onclick="event.stopPropagation();mobDrawer(this)"></button>'
     +'</div></div>';
 }
 
