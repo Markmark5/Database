@@ -1,61 +1,61 @@
 {
- "date": "2026-12-10",
- "gauge": -29.19,
- "band": "Neutral",
- "week_ago": -74.57,
- "month_ago": -37.74,
- "year_low": -77.65,
- "year_high": 97.56,
+ "date": "2026-12-29",
+ "gauge": -47.06,
+ "band": "Tight",
+ "week_ago": -75.12,
+ "month_ago": -45.18,
+ "year_low": -77.94,
+ "year_high": 97.6,
  "drift_1w": {
-  "value": -41.88,
-  "change": -12.69,
-  "driver": "the recent yield move",
-  "driver_change": -18.2,
+  "value": -31.42,
+  "change": 15.64,
+  "driver": "dollar volatility",
+  "driver_change": 17.3,
   "note": "where the gauge settles in a week if every input stays at today's level; historically within about 15 points of the actual reading and right on direction two weeks in three"
  },
  "inputs": {
   "ig": {
-   "z": -0.971,
-   "week_ago_z": -0.737
+   "z": -1.092,
+   "week_ago_z": -1.193
   },
   "funding": {
-   "z": -1.167,
-   "week_ago_z": -1.106
+   "z": -0.793,
+   "week_ago_z": -1.013
   },
   "reserves": {
-   "z": -0.944,
-   "week_ago_z": -1.378
+   "z": -1.121,
+   "week_ago_z": -0.911
   },
   "fed": {
-   "z": 0.797,
-   "week_ago_z": 0.791
+   "z": 0.882,
+   "week_ago_z": 0.775
   },
   "yield": {
-   "z": 1.501,
-   "week_ago_z": -2.021
+   "z": -0.12,
+   "week_ago_z": -1.569
   },
   "dollar": {
-   "z": -1.949,
-   "week_ago_z": -1.889
+   "z": -1.393,
+   "week_ago_z": -1.458
   },
   "move": {
-   "z": 0.239,
-   "week_ago_z": -0.148
+   "z": 0.038,
+   "week_ago_z": 0.182
   },
   "dxyvol": {
-   "z": 0.158,
-   "week_ago_z": 0.524
+   "z": -0.166,
+   "week_ago_z": -0.822
   }
  },
  "raw": {
-  "ig_oas": 0.95,
-  "sofr_effr_bp": 2.0,
-  "reserves_bn": 2992.0,
-  "fed_assets_bn": 6743.0,
-  "us10y": 4.92,
-  "dxy": 105.67,
-  "move": 86.09,
-  "dxyvol_pct": 5.45
+  "ig_oas": 0.96,
+  "sofr_effr_bp": 8.0,
+  "reserves_bn": 2950.0,
+  "fed_assets_bn": 6758.0,
+  "us10y": 5.04,
+  "dxy": 106.81,
+  "move": 89.14,
+  "dxyvol_pct": 6.18
  },
  "bands": [
   [
@@ -74,5 +74,5 @@
    "Loose"
   ]
  ],
- "updated": "2026-12-11T11:12:53Z"
+ "updated": "2026-12-30T08:05:15Z"
 }

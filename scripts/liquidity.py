@@ -23,6 +23,8 @@ import datetime as dt
 import io
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 
 import numpy as np
@@ -41,9 +43,21 @@ BANDS = [[-100, -35, "Tight"], [-35, 35, "Neutral"], [35, 101, "Loose"]]
 
 
 def fred(series):
+    """FRED sometimes refuses GitHub's servers for a while (403/429/5xx), so identify as a
+    browser and retry with growing waits (about 6 minutes in all) before giving up."""
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={START}"
-    with urllib.request.urlopen(url, timeout=60) as r:
-        txt = r.read().decode()
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)", "Accept": "text/csv,*/*"})
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                txt = r.read().decode()
+            break
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+            if attempt == 5:
+                raise
+            wait = 15 * 2 ** attempt if attempt < 4 else 120
+            print(f"FRED {series}: {e}, retrying in {wait}s")
+            time.sleep(wait)
     s = pd.read_csv(io.StringIO(txt), index_col=0, parse_dates=True, na_values=".").iloc[:, 0]
     return s.rename(series)
 

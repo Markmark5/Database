@@ -15,7 +15,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25          # room for FRED retries (scripts/liquidity.py)
     steps:
       - uses: actions/checkout@v5
 
