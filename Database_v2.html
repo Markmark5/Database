@@ -9325,7 +9325,8 @@ html.calframe #pp-ov,html.calframe [id$="-tip"]{visibility:visible}
     var card=null,note='';
     for(var j=cards.length-1;j>=0;j--){if(String(cards[j].date).slice(0,10)===rns){card=cards[j];break;}}
     if(newest&&String(newest.date).slice(0,10)>String(rns||'')){card=newest;
-      note=disc?'<div class="ppl-new">Newer RNS '+pplDate(String(newest.date).slice(0,10))+' — disclosure updates tomorrow</div>':'';}
+      var nwd=String(newest.date).slice(0,10),nt=new Date(),ntd=nt.getFullYear()+'-'+('0'+(nt.getMonth()+1)).slice(-2)+'-'+('0'+nt.getDate()).slice(-2);
+      note=disc?'<div class="ppl-new">Newer RNS '+pplDate(nwd)+(nwd>=ntd?' — disclosure updates tomorrow':' — no disclosure update; box shows '+pplDate(rns))+'</div>':'';}
     /* no scorecard for the disclosure's RNS (e.g. a bidder's offer document): show the latest earlier one */
     if(!card&&newest){card=newest;
       note='<div class="ppl-new" style="color:#9a9ab5">No scorecard for '+pplDate(rns)+' — showing the latest, '+pplDate(String(newest.date).slice(0,10))+'</div>';}
