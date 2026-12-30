@@ -1222,7 +1222,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 @media(max-width:900px){.bkc-two{grid-template-columns:1fr}}
 
 /* ── MOBILE LAYOUT (phones only, <700px) ── */
-.mdrw{display:none}
+.mdrw,.mdel{display:none}
 @media (max-width:700px){
 html,body{overflow-x:hidden}
 .db-navrow1{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
@@ -1279,10 +1279,23 @@ html,body{overflow-x:hidden}
 .stag{display:inline-block;margin-right:7px;line-height:1.3;vertical-align:1px}
 .signal-text{display:inline;white-space:normal;overflow:visible;font-size:12px;line-height:1.55}
 .revisions{gap:12px 8px}
-.due-bar{position:static;width:auto;grid-column:1/-1;grid-row:6;border-left:none;border-top:1px solid #d4a00066;padding:7px 12px}
-.due-bar.none{display:none}
-.due-bar span{writing-mode:horizontal-tb;transform:none;font-size:10px}
-.due-bar span::before{content:'NEXT RNS · '}
+.row>.due-bar{position:static;grid-column:1/-1;grid-row:1;justify-self:end}
+.row>.due-bar.none{display:none}
+.row:has(>.due-bar:not(.none))>.cell-ticker{padding-right:34px}
+.row:has(>.due-bar:not(.none)) .wl-star{right:28px}
+.pill-row>button{display:none}
+.mdel{display:block;grid-column:1/-1;grid-row:7;border:none;border-top:1px solid var(--border);background:none;color:var(--red);font-family:var(--mono);font-size:10px;padding:9px 14px;text-align:right;cursor:pointer}
+/* ticker popup: fundamentals box in its own strip above the chart, not over it */
+#pp-ov #pp-mod{display:flex;flex-direction:column}
+#pp-ov #pp-mod>*{order:3;flex-shrink:0}
+#pp-ov #pp-mod>.pmh{order:1;margin-bottom:8px}
+#pp-ov #pp-mod>.fcbox{order:2;position:static!important;transform:none;align-self:center;margin:0 0 9px;padding:4px 8px;font-size:8.5px;line-height:1.2;-webkit-text-size-adjust:none;text-size-adjust:none}
+#pp-ov #pp-mod>.fcbox td{padding-left:8px}
+#pp-ov #pp-mod>.fcbox td:first-child{padding-left:0}
+#pp-ov #pp-mod>.fcbox tr.sep div{margin:2px 0}
+#pp-ov .pmrow{gap:6px;flex-wrap:wrap}
+#pp-ov .pmr button{padding:3px 7px}
+#pp-ov .pmp{gap:5px}
 .db-navrow2>:last-child:nth-child(3n+1){grid-column:1/-1}
 .row-wrap .drift-strip{display:flex;flex-wrap:wrap;gap:6px 8px;height:auto;max-width:100%;padding:8px 12px}
 .row-wrap .drift-strip .drns{white-space:normal}
@@ -1293,7 +1306,7 @@ html,body{overflow-x:hidden}
 .mdrw::after{content:'▾';font-size:11px}
 .mopen .mdrw::before{content:'Hide details'}
 .mopen .mdrw::after{content:'▴'}
-.row-wrap:not(.mopen)>.row>:nth-child(2),.row-wrap:not(.mopen)>.row>.spark-cell,.row-wrap:not(.mopen)>.row>.due-bar,.row-wrap:not(.mopen)>.drift-strip{display:none}
+.row-wrap:not(.mopen)>.row>:nth-child(2),.row-wrap:not(.mopen)>.row>.spark-cell,.row-wrap:not(.mopen)>.row>.mdel,.row-wrap:not(.mopen)>.drift-strip{display:none}
 /* not used on phones */
 #bw-section,#live-drawer,#ex-sector-panel,#heatmap-section,#nav-sector-link,.db-nav-link[href="#heatmap-section"]{display:none!important}
 #rns-section>.db-section-hdr{padding:10px 12px;gap:8px}
@@ -3515,7 +3528,7 @@ function buildRow(rec){
     +'<div class="spark-cell"><div class="spark-lbl">'+(rec.sparkLabel||'EPS Consensus Trend')+'</div><div class="spark-wrap" id="swrap-'+uid+'">'+((rec.sparkData&&rec.sparkData.length>1)?'<svg id="spark-'+uid+'" viewBox="0 0 480 56" width="100%" height="56" xmlns="http://www.w3.org/2000/svg"></svg>':(rec.sparkSVG||'<svg id="spark-'+uid+'" viewBox="0 0 480 56" width="100%" height="56" xmlns="http://www.w3.org/2000/svg"></svg>'))+'<div class="spark-tt" id="tt-'+uid+'" style="display:none;"></div></div><div class="spark-stats-row">'+sstatsHtml+'</div></div>'
     +'<div class="h1-ind-cell">'+h1Html+'</div>'
     +'<div class="h1-ind-cell">'+accelHtml+'</div>'+nrBadge(rec)+due
-    +'<button type="button" class="mdrw" aria-label="Show or hide card details" aria-expanded="'+!!MOPEN[rec.id]+'" onclick="event.stopPropagation();mobDrawer(this)"></button>'
+    +'<button type="button" class="mdrw" aria-label="Show or hide card details" aria-expanded="'+!!MOPEN[rec.id]+'" onclick="event.stopPropagation();mobDrawer(this)"></button><button type="button" class="mdel" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕ Delete card</button>'
     +'</div></div>';
 }
 
@@ -9492,7 +9505,7 @@ html.calframe #pp-ov,html.calframe [id$="-tip"]{visibility:visible}
         if(yrs){var c=new Date(lastIso+'T00:00:00Z');c.setUTCFullYear(c.getUTCFullYear()-yrs);c=c.toISOString().slice(0,10);
           var cut=allPx.filter(function(p){return p[0]>=c;});if(cut.length>=2)px=cut;}
         var d2=Object.assign({},x.d,{px:px,marks:(x.d.marks||[]).filter(function(m){return m.d>=px[0][0];})});
-        DC.render(pmb,d2,{theme:'dark',size:'modal',tail:lt,scores:scoresFor(tk),scoreLane:x.snap?null:'bottom'}); if(window.CYCLBL)CYCLBL(pmb,lt,tk); fcBox(pmb,tk,mod.querySelector('.pmh')); ppBoxDrop(mod,pmb);
+        DC.render(pmb,d2,{theme:'dark',size:'modal',geom:window.innerWidth<=700?{W:480,H:330,pl:6,pr:50,fs:12}:null,tail:lt,scores:scoresFor(tk),scoreLane:x.snap?null:'bottom'}); if(window.CYCLBL)CYCLBL(pmb,lt,tk); fcBox(pmb,tk,mod.querySelector('.pmh')); ppBoxDrop(mod,pmb);
         curY=yrs;
         [].forEach.call(pmr.querySelectorAll('button'),function(b){b.classList.toggle('on',+b.getAttribute('data-y')===yrs);});
       }
