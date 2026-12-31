@@ -1278,7 +1278,6 @@ html,body{overflow-x:hidden}
 .row>.cell-ticker{padding:12px 12px 12px 14px}
 .row>.cell,.row>.spark-cell{padding:12px 12px 12px 14px}
 .row>:nth-child(6){border-right:none}
-.ticker-block{gap:4px}
 /* pills in one column, text in the next, so every line starts level */
 .signals{display:grid;grid-template-columns:fit-content(104px) minmax(0,1fr);gap:0 10px}
 .signal-tag{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:start;overflow:visible;padding:8px 0;border-bottom:1px solid #ffffff0d;line-height:1.55}
@@ -1293,6 +1292,21 @@ html,body{overflow-x:hidden}
 .row:has(>.due-bar:not(.none)) .wl-star{right:28px}
 .pill-row>button{display:none}
 .row .score-big{font-size:44px;line-height:.8}
+/* short card header: index beside ticker, date under score, pills + YE + SETS on one line; entry price not shown */
+.row>.cell-ticker{padding-top:10px;padding-bottom:10px}
+.row .ticker-block{position:relative;flex-flow:row wrap;align-content:flex-start;align-items:center;justify-content:flex-start;height:auto;gap:6px}
+.row .ticker-block>*{margin:0}
+.row .ticker-top-row,.row .verdict-row{width:100%}
+.row .ticker-sym-group{flex-direction:row;align-items:baseline;gap:7px;min-width:0;padding-right:112px}
+.row .index-nm{margin:0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .score-cluster{position:absolute;top:0;right:0}
+.row .company-nm{padding-right:112px;box-sizing:border-box}
+.row .verdict-row{padding-right:70px;box-sizing:border-box}
+.row .rns-date{position:absolute;top:42px;right:0;margin:0}
+.row .ep-chip{display:none}
+.row .pill-row{order:1;gap:6px}
+.row .sc-yel{order:2}
+.row>.due-bar span{font-size:8px;letter-spacing:.02em;line-height:1.15;max-height:94px;white-space:normal;text-align:center}
 /* Cycles: filter dropdown fits the phone width */
 #cyc-ov .cyc-flt{display:flex;width:100%;min-width:0;box-sizing:border-box}
 #cyc-ov .cyc-flt>svg{flex-shrink:0}
