@@ -1304,8 +1304,10 @@ html,body{overflow-x:hidden}
 #pp-ov #pp-mod>.fcbox tr.sep div{margin:2px 0}
 #pp-ov .pmrow{gap:6px;flex-wrap:wrap}
 /* broker charts: event log under the EPS / Revenue / Target charts, not beside them */
-#pp-fc>div:has(.fc-chart-card){grid-template-columns:minmax(0,1fr)!important}
-#pp-fc .fc-chart-card{padding:10px 8px}
+:is(#pp-fc,#fc-content,#fc-fs-content-inner)>div:has(.fc-chart-card){grid-template-columns:minmax(0,1fr)!important}
+:is(#pp-fc,#fc-content,#fc-fs-content-inner) .fc-chart-card{padding:10px 8px}
+/* the four summary tiles: two by two */
+:is(#fc-content,#fc-fs-content-inner)>div:first-child:not(:has(canvas)):not(.fc-no-data){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 #pp-ov .pmr button{padding:3px 7px}
 #pp-ov .pmp{gap:5px}
 .db-navrow2>:last-child:nth-child(3n+1){grid-column:1/-1}
