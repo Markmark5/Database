@@ -1268,16 +1268,20 @@ html,body{overflow-x:hidden}
 .row-wrap{margin-bottom:12px}
 .row.has-due{padding-right:0}
 .row{border-radius:6px}
+.row.c-red,.row.c-red:hover{border-color:var(--red)}
+.row.c-green,.row.c-green:hover{border-color:var(--green)}
+.row.c-amber,.row.c-amber:hover{border-color:var(--amber)}
 .row>.cell-ticker{padding:12px 12px 12px 14px}
 .row>.cell,.row>.spark-cell{padding:12px 12px 12px 14px}
 .row>:nth-child(6){border-right:none}
 .ticker-block{gap:4px}
-.signals{gap:0}
-.signal-tag{display:block;overflow:visible;padding:8px 0;border-bottom:1px solid #ffffff0d;line-height:1.55}
+/* pills in one column, text in the next, so every line starts level */
+.signals{display:grid;grid-template-columns:fit-content(104px) minmax(0,1fr);gap:0 10px}
+.signal-tag{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:start;overflow:visible;padding:8px 0;border-bottom:1px solid #ffffff0d;line-height:1.55}
 .signal-tag:first-child{padding-top:0}
 .signal-tag:last-child{padding-bottom:0;border-bottom:none}
-.stag{display:inline-block;margin-right:7px;line-height:1.3;vertical-align:1px}
-.signal-text{display:inline;white-space:normal;overflow:visible;font-size:12px;line-height:1.55}
+.row .stag{margin-top:1px;line-height:1.3;white-space:normal;text-align:center}
+.signal-text{white-space:normal;overflow:visible;font-size:12px;line-height:1.55}
 .revisions{gap:12px 8px}
 .row>.due-bar{position:static;grid-column:1/-1;grid-row:1;justify-self:end}
 .row>.due-bar.none{display:none}
