@@ -5,8 +5,8 @@
 | Outcome | Count | Meaning |
 |---|---|---|
 | CLEAN | 119 | read OK, upcoming events found |
-| EMPTY | 150 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
-| UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
+| EMPTY | 149 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
+| UNREADABLE | 2 | page loaded but little text (JS-rendered even in browser) |
 | BLOCKED | 9 | 401/403/429 - bot protection or login |
 | ERROR | 2 | timeout, DNS or server error |
 
@@ -37,10 +37,8 @@
 - SDI Group (SDI) - http 200, http - https://sdigroup.com/investors/financial-calendar/
 - Synectics (SNX) - http 200, http - https://synecticsplc.com/investors/calendar
 - System1 (SYS1) - http 200, http - https://system1group.com/investors/shareholder-info
-- Property Franchise Group (TPFG) - http 200, browser - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Admiral (ADM) - http 200, http - https://www.admiralgroup.co.uk/investor-relations/financial-calendar
 - AO World (AO.) - http 200, http - https://www.ao-world.com/investor-centre/events-calendar/
-- Ashtead Technology (AT.) - http 200, browser - https://www.ashtead-technology.com/investors/financial-calendar/
 - Babcock (BAB) - http 200, http - https://www.babcockinternational.com/investors/financial-calendar/
 - Bloomsbury (BMY) - http 200, http - https://www.bloomsbury-ir.co.uk/investor/i_dates.asp
 - Cerillion (CER) - http 200, http - https://www.cerillion.com/investors/financial-calendar/
@@ -58,7 +56,7 @@
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
 - Next 15 (NFG) - http 200, http - https://www.next15.com/investors/financial-calendar/
 - On the Beach (OTB) - http 200, http - https://www.onthebeachgroupplc.com/investor-centre/financial-calendar
-- Peel Hunt (PEEL) - http 200, browser - https://www.peelhunt.com/investors/financial-calendar/
+- Peel Hunt (PEEL) - http 200, chrome - https://www.peelhunt.com/investors/financial-calendar/
 - Premier Miton (PMI) - http 200, http - https://www.premiermiton.com/corporate/financial-calendar/
 - QinetiQ (QQ.) - http 200, http - https://www.qinetiq.com/en/investors/financial-calendar
 - Ramsdens (RFX) - http 200, http - https://www.ramsdensplc.com/investor-relations/financial-calendar
@@ -82,6 +80,7 @@
 - Wynnstay (WYN) - http 200, http - https://www.wynnstayplc.co.uk/investor-relations/financial-calendar-and-events
 - XPS Pensions (XPS) - http 200, http - https://www.xpsgroup.com/investors/shareholder-information/investor-calendar/
 - ZIGUP (ZIG) - http 200, http - https://zigup.com/investors/financial-calendar/
+- Glencore (GLEN) - http 200, browser - https://www.glencore.com/investors/shareholder-centre/corporate-calendar/
 - Bytes Technology (BYIT) - http 200, http - https://www.bytesplc.com/investors/financial-calendar/
 - Alfa Financial Software (ALFA) - http 200, http - https://www.alfasystems.com/en-eu/investors/financial-calendar
 - AEP Plantations (AEP) - http 200, http - https://aepplantations.com/investors/notices-and-financial-calendar/
@@ -165,19 +164,20 @@
 
 ## UNREADABLE
 
+- Ashtead Technology (AT.) - http 200, browser - https://www.ashtead-technology.com/investors/financial-calendar/
 - Volution (FAN) - http 200, http - https://www.volutiongroupplc.com/investors/financial-calendar
 
 ## BLOCKED
 
 - BAE Systems (BA.) - http 403, chrome - https://investors.baesystems.com/financial-calendar
 - Princes Group (PEN) - http 401, chrome - https://princesgroupinvestors.com/financial-calendar/
+- Property Franchise Group (TPFG) - http 403, chrome - https://thepropertyfranchisegroup.co.uk/financial-calendar
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
 - MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
 - IG Design (IGR) - http 403, chrome - https://www.thedesigngroup.com/shareholder-calendar/
-- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
 
 ## ERROR
 
