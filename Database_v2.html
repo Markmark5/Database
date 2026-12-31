@@ -1288,6 +1288,11 @@ html,body{overflow-x:hidden}
 .row:has(>.due-bar:not(.none))>.cell-ticker{padding-right:34px}
 .row:has(>.due-bar:not(.none)) .wl-star{right:28px}
 .pill-row>button{display:none}
+.row .score-big{font-size:44px;line-height:.8}
+/* Cycles: filter dropdown fits the phone width */
+#cyc-ov .cyc-flt{display:flex;width:100%;min-width:0;box-sizing:border-box}
+#cyc-ov .cyc-flt>svg{flex-shrink:0}
+#cyc-ov #cyc-show{flex:1;min-width:0;width:0!important;text-overflow:ellipsis}
 .mdel{display:block;grid-column:1/-1;grid-row:7;border:none;border-top:1px solid var(--border);background:none;color:var(--red);font-family:var(--mono);font-size:10px;padding:9px 14px;text-align:right;cursor:pointer}
 /* ticker popup: fundamentals box in its own strip above the chart, not over it */
 #pp-ov #pp-mod{display:flex;flex-direction:column}
