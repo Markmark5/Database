@@ -1226,7 +1226,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 @media(max-width:900px){.bkc-two{grid-template-columns:1fr}}
 
 /* ── MOBILE LAYOUT (phones only, <700px) ── */
-.mdrw,.mdel{display:none}
+.mdrw,.mdel,.fdet{display:none}
 @media (max-width:700px){
 html,body{overflow-x:hidden}
 .db-navrow1{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
@@ -1252,7 +1252,7 @@ html,body{overflow-x:hidden}
 .row>:nth-child(6){grid-column:3;grid-row:2;border-top:1px solid var(--border)}
 .row>:nth-child(2){grid-column:1/-1;grid-row:4;border-right:none;border-top:1px solid var(--border)}
 .row>:nth-child(3){grid-column:1;grid-row:2;border-right:1px solid var(--border);border-top:1px solid var(--border)}
-.row>:nth-child(4){grid-column:1/-1;grid-row:5;border-right:none;border-top:1px solid var(--border)}
+.row>:nth-child(4){grid-column:1/-1;grid-row:6;border-right:none;border-top:1px solid var(--border)}
 .row>*{min-width:0}
 .upload-slots{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 .ex-wrap{flex-direction:column}
@@ -1286,6 +1286,13 @@ html,body{overflow-x:hidden}
 .row .stag{margin-top:1px;line-height:1.3;white-space:normal;text-align:center}
 .signal-text{white-space:normal;overflow:visible;font-size:12px;line-height:1.55}
 .revisions{gap:12px 8px}
+/* basic forecasts on the card; the full figures open above the EPS chart */
+.row>.cell:nth-child(3){padding-top:10px;padding-bottom:10px}
+.row>.cell:nth-child(3) .revisions{gap:9px 8px}
+.row>.cell:nth-child(3) .rev-sub{display:none}
+.fdet{display:block;grid-column:1/-1;grid-row:5;min-width:0;border-top:1px solid var(--border);padding:12px 12px 12px 14px}
+.fd-item{display:flex;flex-direction:column;gap:2px;min-width:0}
+.fdet .rev-sub{font-size:10px}
 .row>.due-bar{position:static;grid-column:1/-1;grid-row:1;justify-self:end}
 .row>.due-bar.none{display:none}
 .row:has(>.due-bar:not(.none))>.cell-ticker{padding-right:34px}
@@ -1319,7 +1326,7 @@ html,body{overflow-x:hidden}
 #cyc-ov .fcbox td:first-child{padding-left:0}
 #cyc-ov .fcbox tr.sep div{margin:2px 0}
 #cyc-ov .cyc-h>.cyc-n{min-width:0}
-.mdel{display:block;grid-column:1/-1;grid-row:7;border:none;border-top:1px solid var(--border);background:none;color:var(--red);font-family:var(--mono);font-size:10px;padding:9px 14px;text-align:right;cursor:pointer}
+.mdel{display:block;grid-column:1/-1;grid-row:8;border:none;border-top:1px solid var(--border);background:none;color:var(--red);font-family:var(--mono);font-size:10px;padding:9px 14px;text-align:right;cursor:pointer}
 /* ticker popup: fundamentals box in its own strip above the chart, not over it */
 #pp-ov #pp-mod{display:flex;flex-direction:column}
 #pp-ov #pp-mod>*{order:3;flex-shrink:0}
@@ -1346,7 +1353,7 @@ html,body{overflow-x:hidden}
 .mdrw::after{content:'▾';font-size:11px}
 .mopen .mdrw::before{content:'Hide details'}
 .mopen .mdrw::after{content:'▴'}
-.row-wrap:not(.mopen)>.row>:nth-child(2),.row-wrap:not(.mopen)>.row>.spark-cell,.row-wrap:not(.mopen)>.row>.mdel,.row-wrap:not(.mopen)>.drift-strip{display:none}
+.row-wrap:not(.mopen)>.row>:nth-child(2),.row-wrap:not(.mopen)>.row>.spark-cell,.row-wrap:not(.mopen)>.row>.mdel,.row-wrap:not(.mopen)>.row>.fdet,.row-wrap:not(.mopen)>.drift-strip{display:none}
 /* not used on phones */
 #bw-section,#live-drawer,#ex-sector-panel,#heatmap-section,#upload-section,#nav-sector-link,.db-nav-link[href="#heatmap-section"],.db-nav-link[href="#upload-section"]{display:none!important}
 #rns-section>.db-section-hdr{padding:10px 12px;gap:8px}
@@ -3569,6 +3576,7 @@ function buildRow(rec){
     +'<div class="h1-ind-cell">'+h1Html+'</div>'
     +'<div class="h1-ind-cell">'+accelHtml+'</div>'+nrBadge(rec)+due
     +'<button type="button" class="mdrw" aria-label="Show or hide card details" aria-expanded="'+!!MOPEN[rec.id]+'" onclick="event.stopPropagation();mobDrawer(this)"></button><button type="button" class="mdel" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕ Delete card</button>'
+    +(revHtml?'<div class="fdet"><div class="revisions">'+revHtml.replace(/class="rev-item"/g,'class="fd-item"')+'</div></div>':'')   /* phones: full forecast figures, inside Show details */
     +'</div></div>';
 }
 
