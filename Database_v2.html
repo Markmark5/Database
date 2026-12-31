@@ -1293,6 +1293,14 @@ html,body{overflow-x:hidden}
 #cyc-ov .cyc-flt{display:flex;width:100%;min-width:0;box-sizing:border-box}
 #cyc-ov .cyc-flt>svg{flex-shrink:0}
 #cyc-ov #cyc-show{flex:1;min-width:0;width:0!important;text-overflow:ellipsis}
+/* Cycles cards: fundamentals box in its own strip above the chart, not over it */
+#cyc-ov .cyc-card{display:flex;flex-direction:column}
+#cyc-ov .cyc-card>.cyc-ch{order:2}
+#cyc-ov .cyc-card>.fcbox{order:1;position:static!important;transform:none;align-self:center;margin:6px 0;padding:4px 8px;font-size:8.5px;line-height:1.2;-webkit-text-size-adjust:none;text-size-adjust:none}
+#cyc-ov .fcbox td{padding-left:8px}
+#cyc-ov .fcbox td:first-child{padding-left:0}
+#cyc-ov .fcbox tr.sep div{margin:2px 0}
+#cyc-ov .cyc-h>.cyc-n{min-width:0}
 .mdel{display:block;grid-column:1/-1;grid-row:7;border:none;border-top:1px solid var(--border);background:none;color:var(--red);font-family:var(--mono);font-size:10px;padding:9px 14px;text-align:right;cursor:pointer}
 /* ticker popup: fundamentals box in its own strip above the chart, not over it */
 #pp-ov #pp-mod{display:flex;flex-direction:column}
