@@ -1294,6 +1294,9 @@ html,body{overflow-x:hidden}
 #pp-ov #pp-mod>.fcbox td:first-child{padding-left:0}
 #pp-ov #pp-mod>.fcbox tr.sep div{margin:2px 0}
 #pp-ov .pmrow{gap:6px;flex-wrap:wrap}
+/* broker charts: event log under the EPS / Revenue / Target charts, not beside them */
+#pp-fc>div:has(.fc-chart-card){grid-template-columns:minmax(0,1fr)!important}
+#pp-fc .fc-chart-card{padding:10px 8px}
 #pp-ov .pmr button{padding:3px 7px}
 #pp-ov .pmp{gap:5px}
 .db-navrow2>:last-child:nth-child(3n+1){grid-column:1/-1}
@@ -9505,7 +9508,7 @@ html.calframe #pp-ov,html.calframe [id$="-tip"]{visibility:visible}
         if(yrs){var c=new Date(lastIso+'T00:00:00Z');c.setUTCFullYear(c.getUTCFullYear()-yrs);c=c.toISOString().slice(0,10);
           var cut=allPx.filter(function(p){return p[0]>=c;});if(cut.length>=2)px=cut;}
         var d2=Object.assign({},x.d,{px:px,marks:(x.d.marks||[]).filter(function(m){return m.d>=px[0][0];})});
-        DC.render(pmb,d2,{theme:'dark',size:'modal',geom:window.innerWidth<=700?{W:480,H:330,pl:6,pr:50,fs:12}:null,tail:lt,scores:scoresFor(tk),scoreLane:x.snap?null:'bottom'}); if(window.CYCLBL)CYCLBL(pmb,lt,tk); fcBox(pmb,tk,mod.querySelector('.pmh')); ppBoxDrop(mod,pmb);
+        DC.render(pmb,d2,{theme:'dark',size:'modal',tail:lt,scores:scoresFor(tk),scoreLane:x.snap?null:'bottom'}); if(window.CYCLBL)CYCLBL(pmb,lt,tk); fcBox(pmb,tk,mod.querySelector('.pmh')); ppBoxDrop(mod,pmb);
         curY=yrs;
         [].forEach.call(pmr.querySelectorAll('button'),function(b){b.classList.toggle('on',+b.getAttribute('data-y')===yrs);});
       }
