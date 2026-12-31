@@ -1,14 +1,14 @@
-# Calendar scrape - 2026-12-30
+# Calendar scrape - 2026-12-31
 
-**281 sources · 56 events staged for approval**
+**281 sources · 55 events staged for approval**
 
 | Outcome | Count | Meaning |
 |---|---|---|
-| CLEAN | 120 | read OK, upcoming events found |
+| CLEAN | 119 | read OK, upcoming events found |
 | EMPTY | 150 | read OK, no upcoming results/TU/AGM on page (may be genuine) |
 | UNREADABLE | 1 | page loaded but little text (JS-rendered even in browser) |
-| BLOCKED | 7 | 401/403/429 - bot protection or login |
-| ERROR | 3 | timeout, DNS or server error |
+| BLOCKED | 9 | 401/403/429 - bot protection or login |
+| ERROR | 2 | timeout, DNS or server error |
 
 ## EMPTY
 
@@ -21,6 +21,7 @@
 - Hercules (HERC) - http 200, http - https://hercules-construction.co.uk/share-information/
 - Winking Works (WKS) - http 200, http - https://investor.winkingworks.com/financial-calendar
 - 4imprint (FOUR) - http 200, http - https://investors.4imprint.com/investors/financial-calendar/
+- ActiveOps (AOM) - http 200, http - https://investors.activeops.com/investors/financial-calendar/
 - Eurocell (ECEL) - http 200, http - https://investors.eurocell.co.uk/investors/financial-calendar/
 - GlobalData (DATA) - http 200, http - https://investors.globaldata.com/news-events-alerts/financial-calendar/
 - Made Tech (MTEC) - http 200, http - https://investors.madetech.com/share-information/
@@ -52,7 +53,6 @@
 - Lords Group Trading (LORD) - http 200, http - https://www.lordsgrouptradingplc.co.uk/financials/financial-calendar.asp
 - Marston's (MARS) - http 200, http - https://www.marstonspubs.co.uk/investors/
 - MBH Corporation (MBH) - http 200, http - https://www.mbhplc.co.uk/investor-relations/
-- MHA (MHA) - http 200, browser - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Microlise (SAAS) - http 200, browser - https://www.microlise.com/investors/financial-calendar/
 - Mitie (MTO) - http 200, http - https://www.mitie.com/investors/financial-calendar/
 - Motorpoint (MOTR) - http 200, http - https://www.motorpoint.co.uk/plc/investor-relations/financial-calendar
@@ -131,7 +131,7 @@
 - Oxford Instruments (OXIG) - http 200, http - https://www.oxinst.com/investors/financial-calendar
 - Portmeirion (PMP) - http 200, http - https://www.portmeiriongroup.com/investors/financial-calendar
 - Pennon (PNN) - http 200, http - https://www.pennon-group.co.uk/investor-information/financial-calendar
-- Quartix Technologies (QTX) - http 200, browser - https://www.quartix.com/en-gb/company/investors/
+- Quartix Technologies (QTX) - http 200, http - https://www.quartix.com/en-gb/company/investors/
 - Rio Tinto (RIO) - http 200, http - https://www.riotinto.com/en/invest/financial-calendar
 - Rotork (ROR) - http 200, http - https://www.rotork.com/en/investors/financial-calendar
 - Rosebank Industries (ROSE) - http 200, http - https://www.rosebankindustries.com/investors/shareholder-resources/financial-calendar/
@@ -174,12 +174,13 @@
 - Avon Technologies (AVON) - http 403, chrome - https://www.avon-technologiesplc.com/investors/financial-calendar/
 - Currys (CURY) - http 403, chrome - https://www.currysplc.com/investors/financial-calendar/
 - Informa (INF) - http 403, chrome - https://www.informa.com/investors/financial-calendar/
+- MHA (MHA) - http 403, chrome - https://www.mha.co.uk/investors/investor-information/financial-calendar
 - Beazley (BEZ) - http 403, chrome - https://www.beazley.com/en-US/investor-relations/financial-calendar
 - IG Design (IGR) - http 403, chrome - https://www.thedesigngroup.com/shareholder-calendar/
+- MONY (MONY) - http 403, chrome - https://www.monygroup.com/investors/financial-calendar/
 
 ## ERROR
 
-- ActiveOps (AOM) - http 504, browser - https://investors.activeops.com/investors/financial-calendar/
 - Time Finance (TIME) - http None, chrome - https://timefinance.com/financial-results-calendar/
 - AJ Bell (AJB) - http None, chrome - https://www.ajbell.co.uk/group/investor-relations/financial-calendar
 
