@@ -9074,6 +9074,13 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function fmt(d){var p=String(d||'').split('-');
     return p.length===3?(p[2]+' '+MON[+p[1]-1]+' '+p[0].slice(2)):(d||'');}
+  function shortRns(t){t=String(t||'').trim();
+    if(/^(pre-fy|year-end) (trading )?upd(ate)?\.?$/i.test(t))return 'Pre-FY TU';
+    if(/^pre-h1 (trading )?upd(ate)?\.?$/i.test(t))return 'Pre-H1 TU';
+    if(/^(full year|final) results$/i.test(t))return 'FY Results';
+    if(/^half[ -]year results$/i.test(t))return 'H1 Results';
+    if(/^agm (statement|update)$/i.test(t))return 'AGM';
+    return t;}
   function paint(){
     if(!MAP)return;
     document.querySelectorAll('.row-wrap').forEach(function(w){
@@ -9100,8 +9107,10 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
       var tb=w.querySelector('.ticker-block');   /* phones: pill on the closed card, opens the same dashboard */
       if(tb){var b=document.createElement('button');b.type='button';b.className='dpill';b.title='Open drift dashboard';
         b.innerHTML='<span class="dt">\uD83C\uDFAF</span><span class="dw">Drift</span>';b.onclick=d.onclick;tb.appendChild(b);
-        if(b.offsetWidth){var bl=b.getBoundingClientRect().left-5;   /* no room beside the other pills */
-          if([].some.call(tb.querySelectorAll('.pill-row>*,.sc-yel>*'),function(e){return e.offsetWidth&&e.getBoundingClientRect().right>bl;}))tb.classList.add('dtight');}}
+        if(b.offsetWidth){var full=function(){var bl=b.getBoundingClientRect().left-5;   /* no room beside the other pills */
+            return [].some.call(tb.querySelectorAll('.pill-row>*,.sc-yel>*'),function(e){return e.offsetWidth&&e.getBoundingClientRect().right>bl;});};
+          if(full()){var rp=tb.querySelector('.rns-pill');if(rp)rp.textContent=shortRns(rp.textContent);   /* older long labels: shown short, saved record untouched */
+            if(full())tb.classList.add('dtight');}}}
     });
   }
   fetch('https://markmark5.github.io/Drift/drift-index.json?t='+Date.now())
