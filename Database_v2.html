@@ -1226,7 +1226,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 @media(max-width:900px){.bkc-two{grid-template-columns:1fr}}
 
 /* ── MOBILE LAYOUT (phones only, <700px) ── */
-.mdrw,.mdel,.fdet,.dpill,.dblm,.dcm{display:none}
+.mdrw,.mdel,.fdet,.dpill,.dblm,.dcm,.drf{display:none}
 @media (max-width:700px){
 html,body{overflow-x:hidden}
 .db-navrow1{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
@@ -1317,6 +1317,15 @@ html,body{overflow-x:hidden}
 .row .pill-row .dbl{display:none}
 .row .dblm{display:block;margin:-3px 0;white-space:nowrap;flex:none}
 .row .verdict-row{justify-content:flex-start;gap:8px}
+/* Drift filter: same look as the Drift button; shows only cards whose ticker has a drift card */
+.drf{display:flex;align-items:center;justify-content:center;gap:7px;position:relative;height:42px;margin-top:10px;box-sizing:border-box;background:#1a0010;border:1px solid #ff0a7899;border-radius:5px;cursor:pointer}
+.drf input{position:absolute;opacity:0;width:1px;height:1px}
+.drf .dt{font-size:18px;line-height:1}
+.drf .dw{font-family:'CaveatDrift',cursive;font-size:21px;line-height:1;color:#fff;letter-spacing:.02em;padding:1px 6px 3px;background:linear-gradient(90deg,#ff0a78 0%,#ff0a78 62%,#ff0a7800 100%) no-repeat 0 100%/100% 45%}
+.drf-c{position:absolute;right:12px;font-family:var(--mono);font-size:11px;color:#ff8fbf}
+.drf:has(input:checked){background:#4a0026;border-color:#ff0a78;box-shadow:0 0 0 1px #ff0a78}
+.drf:has(input:checked) .drf-c{color:#fff;font-weight:700}
+.drf:has(input:focus-visible){outline:2px solid #fff;outline-offset:2px}
 /* Drift pill: only on tickers with a drift dashboard; same look as the Drift button */
 .row .dpill{display:inline-flex;align-items:center;gap:4px;position:absolute;right:0;bottom:-3px;height:23px;box-sizing:border-box;padding:0 5px;background:#1a0010;border:1px solid #ff0a7899;border-radius:4px;white-space:nowrap;cursor:pointer}
 .row .dtight .dpill{top:37px;bottom:auto;height:22px}   /* long labels: pill under the score, date beside the verdict */
@@ -1638,6 +1647,7 @@ html,body{overflow-x:hidden}
             <button class="sb-launch" onclick="rnsToCycles()" title="Open every ticker in the filtered list as charts, in the same order">&#128200; Launch Filtered Charts <span id="cnt-launch"></span></button>
             <div class="sb-lbl">Search</div>
             <input class="sb-search" id="search-inp" placeholder="Ticker or company… (⌘K)" oninput="window.EXACT_TICKER=null;applyFilters()">
+            <label class="drf"><input type="checkbox" id="f-drift" aria-label="Only cards with a drift card" onchange="applyFilters()"><span class="dt">&#127919;</span><span class="dw">Drift</span><span class="drf-c" id="cnt-drift"></span></label>
           </div>
           <div class="sb-sec">
             <div class="sb-lbl">Score Band</div>
@@ -3628,7 +3638,11 @@ function cycleSlot(r){
   if(/^fy\b|full y|final|prelim/.test(t))return 8;
   return 9;
 }
+/* Drift filter: tickers in the public drift index (loaded by the drift strip script) */
+function hasDrift(r){return !!(window.DRIFTMAP&&window.DRIFTMAP[String(r.ticker||'').trim().toUpperCase()]);}
+function driftCount(){var c=document.getElementById('cnt-drift');if(c)c.textContent=window.DRIFTMAP?ALL.filter(hasDrift).length+' cards':'';}
 function applyFilters(){
+  driftCount();
   nrIndex();
   const q=(document.getElementById('search-inp').value||'').toLowerCase();
   const fG=document.getElementById('f-green').checked;
@@ -3648,6 +3662,7 @@ function applyFilters(){
   const fPl=document.getElementById('f-peg1').checked?1:document.getElementById('f-peg15').checked?1.5:0, fPh=document.getElementById('f-peg3').checked, fPg=!!(fPl||fPh), pgC={};
   /* PEG roll filters: < 1 / < 1.5 (cheap) and > 3 (expensive); ticking a low and the high one shows either */
   const pegOk=function(t){t=String(t||'').toUpperCase();if(!(t in pgC)){var x=rollPeg(t);pgC[t]=x.peg!=null&&((fPl&&x.peg<fPl)||(fPh&&x.peg>3));}return pgC[t];};
+  const fDr=document.getElementById('f-drift').checked;
   const tIso=cal30Iso(new Date());
   const sort=document.getElementById('sort-sel').value,calN=sort==='cal-asc'?calNextMap():null;
   document.body.classList.add('due-on');
@@ -3672,6 +3687,7 @@ function applyFilters(){
     if(fC30&&!c30[String(r.ticker||'').toUpperCase()])return false;
     if(fTD&&String(r.date).slice(0,10)!==tIso)return false;   /* Today's scorecards: dated today */
     if(fWL&&WL.indexOf(String(r.ticker||'').toUpperCase())<0)return false;
+    if(fDr&&!hasDrift(r))return false;
     if(fPg&&!pegOk(r.ticker))return false;   /* PEG roll filter: ticker's current rolling PEG */
     if(calN&&!calN[String(r.ticker||'').toUpperCase()])return false;
     if(pegM&&pegOf(r.ticker)==null)return false;   /* calendar sort: only tickers with an upcoming date */
@@ -3856,7 +3872,7 @@ function sigWideToggle(){document.body.classList.toggle('sig-wide');sigWideLabel
 function clearFilters(){
   document.getElementById('search-inp').value='';
   ['f-green','f-amber','f-red'].forEach(function(id){document.getElementById(id).checked=true;});
-  ['f-rev-up','f-rev-dn','f-rev-up2','f-rev-dn2','f-h1-ahead','f-h1-hyp','f-h1-fire','f-cal30','f-today','f-wl','f-peg1','f-peg15','f-peg3'].concat(IX_KEYS.map(function(k){return 'f-ix-'+k;}),TY_KEYS.map(function(k){return 'f-ty-'+k[0];})).forEach(function(id){document.getElementById(id).checked=false;});
+  ['f-rev-up','f-rev-dn','f-rev-up2','f-rev-dn2','f-h1-ahead','f-h1-hyp','f-h1-fire','f-cal30','f-today','f-wl','f-drift','f-peg1','f-peg15','f-peg3'].concat(IX_KEYS.map(function(k){return 'f-ix-'+k;}),TY_KEYS.map(function(k){return 'f-ty-'+k[0];})).forEach(function(id){document.getElementById(id).checked=false;});
   document.getElementById('f-from').value='';
   document.getElementById('f-to').value='';
   applyFilters();
@@ -9164,6 +9180,7 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
     .then(function(j){
       MAP={}; j.tickers.forEach(function(t){if(t.kind!=='sector')MAP[t.ticker.toUpperCase()]=t;});
       window.DRIFTMAP=MAP;STAMP=encodeURIComponent(j.updated||'')+'-'+new Date().getHours();
+      try{if(document.getElementById('f-drift').checked)applyFilters();else driftCount();}catch(e){}
       paint();
       new MutationObserver(function(){clearTimeout(TIMER);TIMER=setTimeout(paint,120);})
         .observe(document.body,{childList:true,subtree:true});
