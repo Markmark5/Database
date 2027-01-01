@@ -1226,7 +1226,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 @media(max-width:900px){.bkc-two{grid-template-columns:1fr}}
 
 /* ── MOBILE LAYOUT (phones only, <700px) ── */
-.mdrw,.mdel,.fdet{display:none}
+.mdrw,.mdel,.fdet,.dpill,.dblm{display:none}
 @media (max-width:700px){
 html,body{overflow-x:hidden}
 .db-navrow1{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
@@ -1313,6 +1313,18 @@ html,body{overflow-x:hidden}
 .row .ep-chip{display:none}
 .row .pill-row{order:1;gap:6px}
 .row .sc-yel{order:2}
+/* Double sits beside the verdict, leaving the pill row free for Drift */
+.row .pill-row .dbl{display:none}
+.row .dblm{display:block;margin:-3px 0;white-space:nowrap;flex:none}
+.row .verdict-row{justify-content:flex-start;gap:8px}
+/* Drift pill: only on tickers with a drift dashboard; same look as the Drift button */
+.row .dpill{display:inline-flex;align-items:center;gap:4px;position:absolute;right:0;bottom:-3px;height:23px;box-sizing:border-box;padding:0 5px;background:#1a0010;border:1px solid #ff0a7899;border-radius:4px;white-space:nowrap;cursor:pointer}
+.row .dtight .dpill{top:37px;bottom:auto;height:22px}   /* long labels: pill under the score, date beside the verdict */
+.row .dtight .rns-date{position:static;white-space:nowrap}
+.row .dtight .verdict-row{padding-right:76px}
+.row .company-nm:empty{min-height:13px}   /* no name saved: keep the line so the pill clears the date */
+.dpill .dt{font-size:12px;line-height:1}
+.dpill .dw{font-family:'CaveatDrift',cursive;font-size:16px;line-height:1;color:#fff;letter-spacing:.02em;padding:0 4px 2px;background:linear-gradient(90deg,#ff0a78 0%,#ff0a78 62%,#ff0a7800 100%) no-repeat 0 100%/100% 45%}
 .row>.due-bar span{font-size:8px;letter-spacing:.02em;line-height:1.15;max-height:94px;white-space:normal;text-align:center}
 /* Cycles: filter dropdown fits the phone width */
 #cyc-ov .cyc-flt{display:flex;width:100%;min-width:0;box-sizing:border-box}
@@ -3565,9 +3577,9 @@ function buildRow(rec){
   return '<div class="row-wrap'+(MOPEN[rec.id]?' mopen':'')+'" id="wrap-'+uid+'" data-id="'+rec.id+'"><div class="row c-'+b+(due?' has-due':'')+'">'
     +'<div class="cell-ticker">'+wlStar(rec.ticker)+'<div class="ticker-block"><div class="ticker-top-row"><div class="ticker-sym-group"><div class="ticker-sym">'+rec.ticker+'</div><div class="index-nm">'+(rec.index||'')+'</div></div><div class="score-cluster"><div class="score-line"><div class="score-big">'+rec.score+'</div><div class="score-denom">/100</div></div></div></div>'
     +'<div class="company-nm">'+(rec.company||'')+'</div>'+nrChip(rec)
-    +'<div class="verdict-row"><div class="verdict">'+(rec.verdict||bandVerdict(rec.score))+'</div><span class="ep-chip" id="ep-'+uid+'" onclick="event.stopPropagation();epEdit(\''+rec.id+'\',\''+uid+'\')" title="Entry price — click to set">'+(rec.entryPrice?epFmt(rec.entryPrice)+'p':'+ ep')+'</span><div class="rns-date">'+fmtDate(rec.date)+'</div></div>'
+    +'<div class="verdict-row"><div class="verdict">'+(rec.verdict||bandVerdict(rec.score))+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill dblm">📈🔥 Double</div>':'')+'<span class="ep-chip" id="ep-'+uid+'" onclick="event.stopPropagation();epEdit(\''+rec.id+'\',\''+uid+'\')" title="Entry price — click to set">'+(rec.entryPrice?epFmt(rec.entryPrice)+'p':'+ ep')+'</span><div class="rns-date">'+fmtDate(rec.date)+'</div></div>'
     +(function(){var ye=lookupYE(rec.ticker),lp=lsePill(rec.ticker);if(!ye&&!lp)return '';return '<div class="sc-yel">'+(ye?'<div class="sc-ye">YE '+ye+'</div>':'')+lp+'</div>';})()
-    +'<div class="pill-row"><div class="rns-pill">'+(rec.rnsType||'RNS')+'</div><div class="mode-pill">'+(rec.mode||'')+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill">📈🔥 Double</div>':'')
+    +'<div class="pill-row"><div class="rns-pill">'+(rec.rnsType||'RNS')+'</div><div class="mode-pill">'+(rec.mode||'')+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill dbl">📈🔥 Double</div>':'')
     +'<button style="font-family:var(--mono);font-size:8px;padding:2px 5px;border-radius:3px;background:var(--red-dim);color:var(--red);border:1px solid var(--red-mid);cursor:pointer;margin-left:auto;" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕</button>'
     +'</div></div></div>'
     +'<div class="cell"><div class="signals">'+(sigHtml||'<span style="font-family:var(--mono);font-size:9px;color:var(--text-dim);">No signals captured</span>')+'</div></div>'
@@ -9085,6 +9097,11 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
         window.open('https://markmark5.github.io/Drift/'+t.url+'?t='+Date.now(),
           'd_'+t.ticker,'width=1500,height=950,scrollbars=yes');};
       w.appendChild(d);
+      var tb=w.querySelector('.ticker-block');   /* phones: pill on the closed card, opens the same dashboard */
+      if(tb){var b=document.createElement('button');b.type='button';b.className='dpill';b.title='Open drift dashboard';
+        b.innerHTML='<span class="dt">\uD83C\uDFAF</span><span class="dw">Drift</span>';b.onclick=d.onclick;tb.appendChild(b);
+        if(b.offsetWidth){var bl=b.getBoundingClientRect().left-5;   /* no room beside the other pills */
+          if([].some.call(tb.querySelectorAll('.pill-row>*,.sc-yel>*'),function(e){return e.offsetWidth&&e.getBoundingClientRect().right>bl;}))tb.classList.add('dtight');}}
     });
   }
   fetch('https://markmark5.github.io/Drift/drift-index.json?t='+Date.now())
