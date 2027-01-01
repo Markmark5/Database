@@ -273,6 +273,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 .rns-date{font-family:var(--mono);font-size:9px;color:var(--text-dim);}
 .sc-ye{font-family:var(--mono);font-size:9px;color:var(--text-dim);margin-top:2px;letter-spacing:.02em;}
 .sc-yel{display:flex;gap:6px;align-items:center;margin-top:2px}.sc-yel .sc-ye{margin-top:0}
+@media not all and (max-width:700px){.row-wrap[data-id="GTC_2026_12_29"] .sc-ye{display:none}} /* trial: YE date off on desktop, phones keep it */
 .lp{display:inline-block;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.04em;border-radius:9px;padding:1px 7px;line-height:14px;border:1px solid}
 .lp.s{color:#4a9eff;border-color:#4a9eff66;background:#4a9eff14}.lp.q{color:#ff4757;border-color:#ff475766;background:#ff475714}
 .pill-row{display:flex;gap:4px;align-items:center;margin-top:5px;flex-wrap:nowrap;}
@@ -3609,7 +3610,7 @@ function buildRow(rec){
     +'<div class="cell-ticker">'+wlStar(rec.ticker)+'<div class="ticker-block"><div class="ticker-top-row"><div class="ticker-sym-group"><div class="ticker-sym">'+rec.ticker+'</div><div class="index-nm">'+(rec.index||'')+'</div></div><div class="score-cluster"><div class="score-line"><div class="score-big">'+rec.score+'</div><div class="score-denom">/100</div></div></div></div>'
     +'<div class="company-nm">'+(rec.company||'')+'</div>'+nrChip(rec)
     +'<div class="verdict-row"><div class="verdict">'+(rec.verdict||bandVerdict(rec.score))+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill dblm">📈🔥 Double</div>':'')+'<span class="ep-chip" id="ep-'+uid+'" onclick="event.stopPropagation();epEdit(\''+rec.id+'\',\''+uid+'\')" title="Entry price — click to set">'+(rec.entryPrice?epFmt(rec.entryPrice)+'p':'+ ep')+'</span><div class="rns-date">'+fmtDate(rec.date)+'</div></div>'
-    +(function(){var ye=rec.id==='GTC_2026_12_29'?'':lookupYE(rec.ticker),lp=lsePill(rec.ticker);if(!ye&&!lp)return '';return '<div class="sc-yel">'+(ye?'<div class="sc-ye">YE '+ye+'</div>':'')+lp+'</div>';})()
+    +(function(){var ye=lookupYE(rec.ticker),lp=lsePill(rec.ticker);if(!ye&&!lp)return '';return '<div class="sc-yel">'+(ye?'<div class="sc-ye">YE '+ye+'</div>':'')+lp+'</div>';})()
     +'<div class="pill-row"><div class="rns-pill">'+(rec.rnsType||'RNS')+'</div><div class="mode-pill">'+(rec.mode||'')+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill dbl">📈🔥 Double</div>':'')
     +'<button style="font-family:var(--mono);font-size:8px;padding:2px 5px;border-radius:3px;background:var(--red-dim);color:var(--red);border:1px solid var(--red-mid);cursor:pointer;margin-left:auto;" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕</button>'
     +'</div></div></div>'
