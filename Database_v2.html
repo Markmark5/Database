@@ -1226,7 +1226,7 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 @media(max-width:900px){.bkc-two{grid-template-columns:1fr}}
 
 /* ── MOBILE LAYOUT (phones only, <700px) ── */
-.mdrw,.mdel,.fdet,.dpill,.dblm{display:none}
+.mdrw,.mdel,.fdet,.dpill,.dblm,.dcm{display:none}
 @media (max-width:700px){
 html,body{overflow-x:hidden}
 .db-navrow1{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
@@ -1356,9 +1356,25 @@ html,body{overflow-x:hidden}
 #pp-ov .pmr button{padding:3px 7px}
 #pp-ov .pmp{gap:5px}
 .db-navrow2>:last-child:nth-child(3n+1){grid-column:1/-1}
-.row-wrap .drift-strip{display:flex;flex-wrap:wrap;gap:6px 8px;height:auto;max-width:100%;padding:8px 12px}
-.row-wrap .drift-strip .drns{white-space:normal}
-.row-wrap .drift-strip .dgo{margin-left:auto}
+/* drift verdict in the opened card: same look as the Drift cards (banner, verdict, Why this call) */
+.row-wrap .drift-strip{display:block;max-width:100%;width:auto;padding:0;margin-top:8px;border:2px solid var(--dir);border-radius:12px;overflow:hidden;background:#1a1917!important;letter-spacing:0;--dir:#b87d0c;--tint:#3d2f10;--call:#ffc95f}
+.row-wrap .drift-strip.dc-up{--dir:#2f9e5c;--tint:#1d3527;--call:#6fe09a}
+.row-wrap .drift-strip.dc-down{--dir:#d94436;--tint:#43211e;--call:#ff9a92}
+.drift-strip>span{display:none!important}
+.dcm{display:block;color:#f3f1ea;font-family:Inter,sans-serif}
+.dch{display:flex;align-items:center;gap:9px;background:var(--dir);color:#fff;padding:7px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.dch .bdg{width:26px;height:26px;box-sizing:border-box;border-radius:50%;border:1.5px solid #fff;display:flex;align-items:center;justify-content:center;flex:none}
+.dch svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.drift-strip .dch .dpips{margin-left:auto}
+.drift-strip .dch .dpips i{background:#ffffff40}
+.drift-strip .dch .dpips i.on{background:#fff}
+.dcb{padding:12px 13px 11px;cursor:auto}
+.dcb h4{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.3;letter-spacing:-.005em;text-wrap:pretty}
+.dcb .dwhy{margin:0 0 10px;font-size:12.5px;line-height:1.5;background:var(--tint);border-radius:8px;padding:9px 11px}
+.dcb .dwhy b{color:var(--call);margin-right:5px}
+.dcf{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.dcf .pl{background:#2b2a26;border:1px solid #45423b;border-radius:99px;padding:4px 10px;font-size:10.5px;color:#b5b1a6;white-space:nowrap}
+.drift-strip .dcf .dgo{margin:0 0 0 auto;padding:4px 0;font-size:11px;cursor:pointer}
 /* card drawer: header + forecasts always show, the rest opens on tap */
 .mdrw{display:flex;align-items:center;justify-content:center;gap:7px;grid-column:1/-1;grid-row:3;width:100%;height:26px;background:#ffffff08;border:none;border-top:1px solid var(--border);color:var(--text-secondary);font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.04em;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .mdrw::before{content:'Show details'}
@@ -9074,6 +9090,34 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function fmt(d){var p=String(d||'').split('-');
     return p.length===3?(p[2]+' '+MON[+p[1]-1]+' '+p[0].slice(2)):(d||'');}
+  /* Phones: verdict block. The verdict is in drift-index.json; "Why this call" is read from the ticker's public drift page when the card is opened. */
+  var ICO={up:'<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>',
+           down:'<polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/>',
+           watch:'<line x1="2" y1="12" x2="22" y2="12"/>'},WHY={},STAMP='';
+  function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;}
+  function verdict(t,c,f,fo){
+    var m=el('div','dcm'),h=el('div','dch'),b=el('div','dcb'),pp=el('span','dpips'),g=el('span','bdg'),ft=el('div','dcf');
+    g.innerHTML='<svg viewBox="0 0 24 24">'+(ICO[t.direction]||ICO.watch)+'</svg>';
+    for(var i=0;i<fo;i++)pp.appendChild(el('i',i<f?'on':''));
+    h.append(g,el('span','','Drift \u00b7 '+c[3]+(t.tier1===true?' \u00b7 \u26D4 Tier-1':'')),pp);
+    if(t.headline)b.appendChild(el('h4','',t.headline));
+    var y=el('p','dwhy');y.hidden=true;y.dataset.url=t.url;b.appendChild(y);
+    ft.append(el('span','pl','\u2B50 '+(t.rns_type||'')+' \u00b7 '+fmt(t.rns_date)),el('span','dgo','Open drift dashboard \u2197'));b.appendChild(ft);
+    b.onclick=function(ev){if(!ev.target.closest('.dgo'))ev.stopPropagation();};   /* reading the text doesn't open the dashboard */
+    m.append(h,b);return m;
+  }
+  function why(d){
+    var y=d&&d.querySelector('.dwhy');if(!y||y.dataset.on||!d.querySelector('.dcm').offsetWidth)return;
+    y.dataset.on=1;y.hidden=false;y.replaceChildren(el('b','','Why this call'),'Loading\u2026');
+    var u=y.dataset.url;
+    WHY[u]=WHY[u]||fetch('https://markmark5.github.io/Drift/'+u+'?v='+STAMP).then(function(r){if(!r.ok)throw 0;return r.text();})
+      .then(function(x){var p=new DOMParser().parseFromString(x,'text/html').querySelector('p.why');if(!p)throw 0;
+        return p.textContent.replace(/^\s*Why this call\s*/,'').trim();});
+    WHY[u].then(function(x){y.replaceChildren(el('b','','Why this call'),x);},
+      function(){delete WHY[u];delete y.dataset.on;y.hidden=true;});   /* couldn't load: verdict still shows, next open tries again */
+  }
+  document.addEventListener('click',function(ev){var m=ev.target.closest&&ev.target.closest('.mdrw');if(!m)return;
+    setTimeout(function(){var w=m.closest('.row-wrap');if(w&&w.classList.contains('mopen'))why(w.querySelector('.drift-strip'));},0);},true);
   function shortRns(t){t=String(t||'').trim();
     if(/^(pre-fy|year-end) (trading )?upd(ate)?\.?$/i.test(t))return 'Pre-FY TU';
     if(/^pre-h1 (trading )?upd(ate)?\.?$/i.test(t))return 'Pre-H1 TU';
@@ -9103,7 +9147,9 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
       d.onclick=function(ev){ev.stopPropagation();
         window.open('https://markmark5.github.io/Drift/'+t.url+'?t='+Date.now(),
           'd_'+t.ticker,'width=1500,height=950,scrollbars=yes');};
+      d.classList.add('dc-'+(C[t.direction]?t.direction:'watch')); d.appendChild(verdict(t,c,f,fo));
       w.appendChild(d);
+      if(w.classList.contains('mopen'))why(d);
       var tb=w.querySelector('.ticker-block');   /* phones: pill on the closed card, opens the same dashboard */
       if(tb){var b=document.createElement('button');b.type='button';b.className='dpill';b.title='Open drift dashboard';
         b.innerHTML='<span class="dt">\uD83C\uDFAF</span><span class="dw">Drift</span>';b.onclick=d.onclick;tb.appendChild(b);
@@ -9117,7 +9163,7 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
     .then(function(r){return r.json();})
     .then(function(j){
       MAP={}; j.tickers.forEach(function(t){if(t.kind!=='sector')MAP[t.ticker.toUpperCase()]=t;});
-      window.DRIFTMAP=MAP;
+      window.DRIFTMAP=MAP;STAMP=encodeURIComponent(j.updated||'')+'-'+new Date().getHours();
       paint();
       new MutationObserver(function(){clearTimeout(TIMER);TIMER=setTimeout(paint,120);})
         .observe(document.body,{childList:true,subtree:true});
