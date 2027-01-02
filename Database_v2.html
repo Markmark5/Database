@@ -1383,9 +1383,9 @@ html,body{overflow-x:hidden}
 #pp-ov .pmp{gap:5px}
 .db-navrow2>:last-child:nth-child(3n+1){grid-column:1/-1}
 /* drift verdict in the opened card: same look as the Drift cards (banner, verdict, Why this call) */
-.row-wrap .drift-strip{display:block;max-width:100%;width:auto;padding:0;margin-top:8px;border:2px solid var(--dir);border-radius:12px;overflow:hidden;background:#1a1917!important;letter-spacing:0;--dir:#b87d0c;--tint:#3d2f10;--call:#ffc95f}
-.row-wrap .drift-strip.dc-up{--dir:#2f9e5c;--tint:#1d3527;--call:#6fe09a}
-.row-wrap .drift-strip.dc-down{--dir:#d94436;--tint:#43211e;--call:#ff9a92}
+.row-wrap .drift-strip{display:block;max-width:100%;width:auto;padding:0;margin-top:8px;border:2px solid var(--dir);border-radius:12px;overflow:hidden;background:#1a1917!important;letter-spacing:0;--dir:#ffc400;--tint:#332a08;--call:#ffc400}
+.row-wrap .drift-strip.dc-up{--dir:#00c814;--tint:#0d2b11;--call:#00c814}
+.row-wrap .drift-strip.dc-down{--dir:#e02525;--tint:#3b1515;--call:#ff9a92}
 .drift-strip>span{display:none!important}
 .dcm{display:block;color:#f3f1ea;font-family:Inter,sans-serif}
 .dch{display:flex;align-items:center;gap:9px;background:var(--dir);color:#fff;padding:7px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
@@ -1394,6 +1394,11 @@ html,body{overflow-x:hidden}
 .drift-strip .dch .dpips{margin-left:auto}
 .drift-strip .dch .dpips i{background:#ffffff40}
 .drift-strip .dch .dpips i.on{background:#fff}
+.drift-strip:not(.dc-down) .dch{color:#0a0a0a} /* black on green and amber, white on red */
+.drift-strip:not(.dc-down) .dch .bdg{border-color:#0a0a0a}
+.drift-strip:not(.dc-down) .dch svg{stroke:#0a0a0a}
+.drift-strip:not(.dc-down) .dch .dpips i{background:#0000003d}
+.drift-strip:not(.dc-down) .dch .dpips i.on{background:#0a0a0a}
 .dcb{padding:12px 13px 11px;cursor:auto}
 .dcb h4{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.3;letter-spacing:-.005em;text-wrap:pretty}
 .dcb .dwhy{margin:0 0 10px;font-size:12.5px;line-height:1.5;background:var(--tint);border-radius:8px;padding:9px 11px}
@@ -9117,9 +9122,9 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
 /* DRIFT STRIP - additive, safe to delete */
 (function(){
   var MAP=null,TIMER=null;
-  var C={up:['#00d97e14','#00d97e','\u25B2','TURNING UP'],
-         down:['#ff475714','#ff4757','\u25BC','TURNING DOWN'],
-         watch:['#ffb34714','#ffb347','\u2014','STABLE \u2014 WATCH']};
+  var C={up:['#00c81414','#00c814','\u25B2','TURNING UP'],
+         down:['#e0252514','#e02525','\u25BC','TURNING DOWN'],
+         watch:['#ffc40014','#ffc400','\u2014','STABLE \u2014 WATCH']};
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function fmt(d){var p=String(d||'').split('-');
     return p.length===3?(p[2]+' '+MON[+p[1]-1]+' '+p[0].slice(2)):(d||'');}
@@ -9322,7 +9327,7 @@ html.calframe #pp-ov,html.calframe [id$="-tip"]{visibility:visible}
   if(typeof window.DriftChart!=='object')return;
   var PPFC={};
   var DC=window.DriftChart, BASE='https://markmark5.github.io/Drift/', CACHE={}, HT=null, HIDE=null, CUR=null;
-  var DIRC={up:['#00d97e','Turning up'],down:['#ff4757','Turning down'],watch:['#ffb347','Stable — watch']};
+  var DIRC={up:['#00c814','Turning up'],down:['#e02525','Turning down'],watch:['#ffc400','Stable — watch']};
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function fd(iso){var p=String(iso||'').split('-');return p.length===3?(+p[2]+' '+MON[+p[1]-1]+' '+p[0]):'';}
   function rows4(){return (typeof exState!=='undefined'&&exState.rows4)||[];}
