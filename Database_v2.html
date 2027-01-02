@@ -273,7 +273,18 @@ body.due-on #rns-fs-content .col-headers{padding-right:22px;}
 .rns-date{font-family:var(--mono);font-size:9px;color:var(--text-dim);}
 .sc-ye{font-family:var(--mono);font-size:9px;color:var(--text-dim);margin-top:2px;letter-spacing:.02em;}
 .sc-yel{display:flex;gap:6px;align-items:center;margin-top:2px}.sc-yel .sc-ye{margin-top:0}
-@media not all and (max-width:700px){.sc-ye,.sc-yel:not(:has(.lp)){display:none}} /* YE date off on desktop scorecards, phones keep it */
+@media not all and (max-width:700px){.sc-ye,.sc-yel:not(:has(.lp,.dpd)){display:none}} /* YE date off on desktop scorecards, phones keep it */
+/* Desktop: Drift pill on the SETS line replaces the drift row; fixed left so pills line up down every card (clears the wider SETSqx). Small delete button. */
+.dpd,.sc-yel.dpd-only{display:none}
+@media not all and (max-width:700px){
+.row-wrap>.drift-strip{display:none}
+.sc-yel:has(.dpd){display:flex;position:relative;min-height:18px}
+.dpd{display:inline-flex;align-items:center;gap:4px;position:absolute;left:60px;top:-1px;height:20px;box-sizing:border-box;padding:0 5px;background:#1a0010;border:1px solid #ff0a7899;border-radius:4px;white-space:nowrap;cursor:pointer}
+.dpd:hover{border-color:#ff0a78;background:#33001a}
+.dpd .dt{font-size:11px;line-height:1}
+.dpd .dw{font-family:'CaveatDrift',cursive;font-size:15px;line-height:1;color:#fff;letter-spacing:.02em;padding:0 4px 2px;background:linear-gradient(90deg,#ff0a78 0%,#ff0a78 62%,#ff0a7800 100%) no-repeat 0 100%/100% 45%}
+.pill-row>.xdel{font-size:6px!important;line-height:8px;padding:1px 3px!important;border-radius:2px!important}
+}
 .lp{display:inline-block;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.04em;border-radius:9px;padding:1px 7px;line-height:14px;border:1px solid}
 .lp.s{color:#4a9eff;border-color:#4a9eff66;background:#4a9eff14}.lp.q{color:#ff4757;border-color:#ff475766;background:#ff475714}
 .pill-row{display:flex;gap:4px;align-items:center;margin-top:5px;flex-wrap:nowrap;}
@@ -3612,7 +3623,7 @@ function buildRow(rec){
     +'<div class="verdict-row"><div class="verdict">'+(rec.verdict||bandVerdict(rec.score))+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill dblm">📈🔥 Double</div>':'')+'<span class="ep-chip" id="ep-'+uid+'" onclick="event.stopPropagation();epEdit(\''+rec.id+'\',\''+uid+'\')" title="Entry price — click to set">'+(rec.entryPrice?epFmt(rec.entryPrice)+'p':'+ ep')+'</span><div class="rns-date">'+fmtDate(rec.date)+'</div></div>'
     +(function(){var ye=lookupYE(rec.ticker),lp=lsePill(rec.ticker);if(!ye&&!lp)return '';return '<div class="sc-yel">'+(ye?'<div class="sc-ye">YE '+ye+'</div>':'')+lp+'</div>';})()
     +'<div class="pill-row"><div class="rns-pill">'+(rec.rnsType||'RNS')+'</div><div class="mode-pill">'+(rec.mode||'')+'</div>'+(rec.calData&&rec.calData.double?'<div class="mode-pill dbl">📈🔥 Double</div>':'')
-    +'<button style="font-family:var(--mono);font-size:8px;padding:2px 5px;border-radius:3px;background:var(--red-dim);color:var(--red);border:1px solid var(--red-mid);cursor:pointer;margin-left:auto;" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕</button>'
+    +'<button class="xdel" title="Delete card" style="font-family:var(--mono);font-size:8px;padding:2px 5px;border-radius:3px;background:var(--red-dim);color:var(--red);border:1px solid var(--red-mid);cursor:pointer;margin-left:auto;" onclick="event.stopPropagation();deleteRec(\''+rec.id+'\')">✕</button>'
     +'</div></div></div>'
     +'<div class="cell"><div class="signals">'+(sigHtml||'<span style="font-family:var(--mono);font-size:9px;color:var(--text-dim);">No signals captured</span>')+'</div></div>'
     +'<div class="cell"><div class="revisions">'+(revHtml||'<span style="font-family:var(--mono);font-size:9px;color:var(--text-dim);">No data</span>')+'</div></div>'
@@ -9172,6 +9183,10 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape') closeWebPopup
       d.classList.add('dc-'+(C[t.direction]?t.direction:'watch')); d.appendChild(verdict(t,c,f,fo));
       w.appendChild(d);
       if(w.classList.contains('mopen'))why(d);
+      var yl=w.querySelector('.sc-yel'),pr=w.querySelector('.pill-row');   /* desktop: pill on the SETS line; hover shows what the drift row used to say */
+      if(!yl&&pr){yl=el('div','sc-yel dpd-only');pr.before(yl);}
+      if(yl){var k=el('button','dpd');k.type='button';k.append(el('span','dt','\uD83C\uDFAF'),el('span','dw','Drift'));k.onclick=d.onclick;
+        k.title=c[3].charAt(0)+c[3].slice(1).toLowerCase()+' \u00b7 '+f+' of '+fo+(t.tier1===true?' \u00b7 \u26D4 Tier-1':'')+' \u00b7 '+(t.rns_type||'')+' '+fmt(t.rns_date)+'\nOpen drift dashboard';yl.appendChild(k);}
       var tb=w.querySelector('.ticker-block');   /* phones: pill on the closed card, opens the same dashboard */
       if(tb){var b=document.createElement('button');b.type='button';b.className='dpill';b.title='Open drift dashboard';
         b.innerHTML='<span class="dt">\uD83C\uDFAF</span><span class="dw">Drift</span>';b.onclick=d.onclick;tb.appendChild(b);
